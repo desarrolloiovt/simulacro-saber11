@@ -6,6 +6,7 @@ Funciona sin conexión. Proyecto personal y gratuito.
 - **Web:** https://banco-saber11.web.app
 - **Guías y preguntas explicadas:** https://banco-saber11.web.app/contenido/index.html
 - **Descarga:** https://github.com/desarrolloiovt/simulacro-saber11/releases/latest
+- **Enlace directo al APK:** https://github.com/desarrolloiovt/simulacro-saber11/releases/latest/download/Simulacro-Saber11.apk
 
 ## Qué es
 
@@ -22,3 +23,10 @@ No es un servicio oficial del ICFES ni de ninguna institución educativa.
 ## Privacidad
 
 https://banco-saber11.web.app/privacidad.html
+
+## Actualizaciones
+
+La app consulta al abrir (y al volver a primer plano) la última versión publicada aquí.
+Si hay una versión más nueva, **deja de funcionar** y muestra un botón para descargarla.
+Sin conexión la app funciona con normalidad: la comprobación necesita internet.
+El botón «Buscar actualización» del pie de la app hace la misma comprobación a mano.
