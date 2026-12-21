@@ -1,0 +1,3930 @@
+[
+ {
+  "titulo": "Área del terreno rectangular",
+  "contexto": "Una familia quiere cercar y sembrar un terreno cuya forma se muestra en la figura; todas las medidas están dadas en metros y corresponden a lo que midieron con cinta métrica en el lote.",
+  "enunciado": "¿Cuál es el área de la figura?",
+  "opciones": {
+   "A": "40",
+   "B": "26",
+   "C": "13",
+   "D": "20"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área de un rectángulo es base por altura: 8 m × 5 m = 40 m². Las medidas están rotuladas en la figura.",
+  "distractores": {
+   "B": "Suma solo dos lados en lugar de usar la fórmula completa.",
+   "C": "Confunde perímetro con área o suma longitudes sin repetir los lados iguales.",
+   "D": "Divide entre dos cuando la fórmula no lo pide."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(8,0))",
+   "sBC=Segment((8,0),(8,5))",
+   "sCD=Segment((8,5),(0,5))",
+   "sDA=Segment((0,5),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "8 m"
+   ],
+   [
+    "sBC",
+    "5 m"
+   ],
+   [
+    "sCD",
+    "8 m"
+   ],
+   [
+    "sDA",
+    "5 m"
+   ]
+  ],
+  "ventana": [
+   -1.3599999999999999,
+   9.36,
+   -1.0,
+   6.0
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g5-01",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Perímetro del salón",
+  "contexto": "En el colegio se va a instalar un nuevo piso en un salón cuya forma aparece en la figura; las medidas se tomaron con una cinta métrica y se expresan en metros para comprar el material exacto.",
+  "enunciado": "¿Cuál es el perímetro de la figura?",
+  "opciones": {
+   "B": "30",
+   "A": "54",
+   "C": "15",
+   "D": "24"
+  },
+  "clave_resp": "B",
+  "justificacion": "El perímetro es la suma de los cuatro lados: 9 + 6 + 9 + 6 = 30 m. Las medidas están rotuladas en la figura.",
+  "distractores": {
+   "A": "Suma solo dos lados en lugar de usar la fórmula completa.",
+   "C": "Confunde perímetro con área o suma longitudes sin repetir los lados iguales.",
+   "D": "Divide entre dos cuando la fórmula no lo pide."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(9,0))",
+   "sBC=Segment((9,0),(9,6))",
+   "sCD=Segment((9,6),(0,6))",
+   "sDA=Segment((0,6),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "9 m"
+   ],
+   [
+    "sBC",
+    "6 m"
+   ],
+   [
+    "sCD",
+    "9 m"
+   ],
+   [
+    "sDA",
+    "6 m"
+   ]
+  ],
+  "ventana": [
+   -1.48,
+   10.48,
+   -1.12,
+   7.12
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g5-02",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del jardín cuadrado",
+  "contexto": "En el proyecto de jardinería escolar los estudiantes diseñaron un jardín con la forma de la figura y anotaron las medidas en metros para comprar abono y tierra en la ferretería.",
+  "enunciado": "¿Cuál es el área de la figura?",
+  "opciones": {
+   "C": "49",
+   "A": "28",
+   "B": "14",
+   "D": "24,5"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área de un rectángulo es base por altura: 7 m × 7 m = 49 m². Las medidas están rotuladas en la figura.",
+  "distractores": {
+   "A": "Suma solo dos lados en lugar de usar la fórmula completa.",
+   "B": "Confunde perímetro con área o suma longitudes sin repetir los lados iguales.",
+   "D": "Divide entre dos cuando la fórmula no lo pide."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(7,0))",
+   "sBC=Segment((7,0),(7,7))",
+   "sCD=Segment((7,7),(0,7))",
+   "sDA=Segment((0,7),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "7 m"
+   ],
+   [
+    "sBC",
+    "7 m"
+   ],
+   [
+    "sCD",
+    "7 m"
+   ],
+   [
+    "sDA",
+    "7 m"
+   ]
+  ],
+  "ventana": [
+   -1.24,
+   8.24,
+   -1.24,
+   8.24
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g5-03",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Perímetro del letrero cuadrado",
+  "contexto": "Una empresa va a mandar a hacer un letrero con la forma de la figura; el diseñador entregó el dibujo con las medidas en metros para calcular el material y el costo del trabajo.",
+  "enunciado": "¿Cuál es el perímetro de la figura?",
+  "opciones": {
+   "D": "24",
+   "A": "36",
+   "B": "12",
+   "C": "18"
+  },
+  "clave_resp": "D",
+  "justificacion": "El perímetro es la suma de los cuatro lados: 6 + 6 + 6 + 6 = 24 m. Las medidas están rotuladas en la figura.",
+  "distractores": {
+   "A": "Suma solo dos lados en lugar de usar la fórmula completa.",
+   "B": "Confunde perímetro con área o suma longitudes sin repetir los lados iguales.",
+   "C": "Divide entre dos cuando la fórmula no lo pide."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(6,0))",
+   "sBC=Segment((6,0),(6,6))",
+   "sCD=Segment((6,6),(0,6))",
+   "sDA=Segment((0,6),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "6 m"
+   ],
+   [
+    "sBC",
+    "6 m"
+   ],
+   [
+    "sCD",
+    "6 m"
+   ],
+   [
+    "sDA",
+    "6 m"
+   ]
+  ],
+  "ventana": [
+   -1.12,
+   7.12,
+   -1.12,
+   7.12
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g5-04",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Perímetro de la zona triangular",
+  "contexto": "En el barrio se adecuó una zona deportiva con la forma que muestra la figura; el comité necesita conocer sus medidas para calcular el material de la malla que se va a instalar.",
+  "enunciado": "¿Cuál es el perímetro del triángulo de la figura?",
+  "opciones": {
+   "A": "24",
+   "B": "48",
+   "C": "10",
+   "D": "12"
+  },
+  "clave_resp": "A",
+  "justificacion": "El perímetro es la suma de los tres lados: 6 + 8 + 10 = 24 m, tal como aparecen rotulados en la figura.",
+  "distractores": {
+   "B": "Multiplica dos lados como si la figura fuera un rectángulo.",
+   "C": "Toma solo el lado mayor y olvida los otros dos.",
+   "D": "Calcula el semiperímetro y lo presenta como perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(10,0))",
+   "sBC=Segment((10,0),(6.4,4.8))",
+   "sCA=Segment((6.4,4.8),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "10 m"
+   ],
+   [
+    "sBC",
+    "6 m"
+   ],
+   [
+    "sCA",
+    "8 m"
+   ]
+  ],
+  "ventana": [
+   -1.6,
+   11.6,
+   -0.9759999999999999,
+   5.775999999999999
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g5-05",
+  "grado": 5,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la pieza de tela",
+  "contexto": "En el taller de costura se va a cortar una pieza de tela con la forma de la figura; la modista anotó en metros cada medida para calcular cuánta tela necesita comprar.",
+  "enunciado": "¿Cuál es el área de la figura?",
+  "opciones": {
+   "B": "50",
+   "A": "30",
+   "C": "15",
+   "D": "25"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área de un rectángulo es base por altura: 10 m × 5 m = 50 m². Las medidas están rotuladas en la figura.",
+  "distractores": {
+   "A": "Suma solo dos lados en lugar de usar la fórmula completa.",
+   "C": "Confunde perímetro con área o suma longitudes sin repetir los lados iguales.",
+   "D": "Divide entre dos cuando la fórmula no lo pide."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(10,0))",
+   "sBC=Segment((10,0),(10,5))",
+   "sCD=Segment((10,5),(0,5))",
+   "sDA=Segment((0,5),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "10 m"
+   ],
+   [
+    "sBC",
+    "5 m"
+   ],
+   [
+    "sCD",
+    "10 m"
+   ],
+   [
+    "sDA",
+    "5 m"
+   ]
+  ],
+  "ventana": [
+   -1.6,
+   11.6,
+   -1.0,
+   6.0
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g5-06",
+  "grado": 5,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Perímetro del azulejo cuadrado",
+  "contexto": "En la remodelación del baño se van a cortar azulejos con la forma de la figura; el maestro anotó las medidas en metros para calcular la cantidad exacta de material.",
+  "enunciado": "¿Cuál es el perímetro de la figura?",
+  "opciones": {
+   "C": "36",
+   "A": "81",
+   "B": "18",
+   "D": "27"
+  },
+  "clave_resp": "C",
+  "justificacion": "El perímetro es la suma de los cuatro lados: 9 + 9 + 9 + 9 = 36 m. Las medidas están rotuladas en la figura.",
+  "distractores": {
+   "A": "Suma solo dos lados en lugar de usar la fórmula completa.",
+   "B": "Confunde perímetro con área o suma longitudes sin repetir los lados iguales.",
+   "D": "Divide entre dos cuando la fórmula no lo pide."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(9,0))",
+   "sBC=Segment((9,0),(9,9))",
+   "sCD=Segment((9,9),(0,9))",
+   "sDA=Segment((0,9),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "9 m"
+   ],
+   [
+    "sBC",
+    "9 m"
+   ],
+   [
+    "sCD",
+    "9 m"
+   ],
+   [
+    "sDA",
+    "9 m"
+   ]
+  ],
+  "ventana": [
+   -1.48,
+   10.48,
+   -1.48,
+   10.48
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g5-07",
+  "grado": 5,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Perímetro de la piscina",
+  "contexto": "En la unidad residencial se construirá una piscina infantil con la forma de la figura; el administrador necesita las medidas exactas, tomadas en metros, para cotizar los materiales.",
+  "enunciado": "¿Cuál es el perímetro de la figura?",
+  "opciones": {
+   "D": "34",
+   "A": "70",
+   "B": "17",
+   "C": "27"
+  },
+  "clave_resp": "D",
+  "justificacion": "El perímetro es la suma de los cuatro lados: 10 + 7 + 10 + 7 = 34 m. Las medidas están rotuladas en la figura.",
+  "distractores": {
+   "A": "Suma solo dos lados en lugar de usar la fórmula completa.",
+   "B": "Confunde perímetro con área o suma longitudes sin repetir los lados iguales.",
+   "C": "Divide entre dos cuando la fórmula no lo pide."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(10,0))",
+   "sBC=Segment((10,0),(10,7))",
+   "sCD=Segment((10,7),(0,7))",
+   "sDA=Segment((0,7),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "10 m"
+   ],
+   [
+    "sBC",
+    "7 m"
+   ],
+   [
+    "sCD",
+    "10 m"
+   ],
+   [
+    "sDA",
+    "7 m"
+   ]
+  ],
+  "ventana": [
+   -1.6,
+   11.6,
+   -1.24,
+   8.24
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g5-08",
+  "grado": 5,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Perímetro de la huerta triangular",
+  "contexto": "Los estudiantes del grado once diseñaron una huerta con la forma de la figura y registraron cada medida en metros para repartir el terreno entre los grupos del proyecto ambiental.",
+  "enunciado": "¿Cuál es el perímetro del triángulo de la figura?",
+  "opciones": {
+   "A": "16",
+   "B": "25",
+   "C": "6",
+   "D": "8"
+  },
+  "clave_resp": "A",
+  "justificacion": "El perímetro es la suma de los tres lados: 5 + 5 + 6 = 16 m, tal como aparecen rotulados en la figura.",
+  "distractores": {
+   "B": "Multiplica dos lados como si la figura fuera un rectángulo.",
+   "C": "Toma solo el lado mayor y olvida los otros dos.",
+   "D": "Calcula el semiperímetro y lo presenta como perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(6,0))",
+   "sBC=Segment((6,0),(3,4))",
+   "sCA=Segment((3,4),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "6 m"
+   ],
+   [
+    "sBC",
+    "5 m"
+   ],
+   [
+    "sCA",
+    "5 m"
+   ]
+  ],
+  "ventana": [
+   -1.12,
+   7.12,
+   -0.88,
+   4.88
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g5-09",
+  "grado": 5,
+  "dificultad": "media",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del vidrio rectangular",
+  "contexto": "Un vidriero debe reponer el vidrio de una ventana con la forma de la figura; el dueño de la casa tomó las medidas en metros y las anotó sobre el dibujo para evitar errores en el pedido.",
+  "enunciado": "¿Cuál es el área de la figura?",
+  "opciones": {
+   "B": "45",
+   "A": "28",
+   "C": "14",
+   "D": "22,5"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área de un rectángulo es base por altura: 9 m × 5 m = 45 m². Las medidas están rotuladas en la figura.",
+  "distractores": {
+   "A": "Suma solo dos lados en lugar de usar la fórmula completa.",
+   "C": "Confunde perímetro con área o suma longitudes sin repetir los lados iguales.",
+   "D": "Divide entre dos cuando la fórmula no lo pide."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(9,0))",
+   "sBC=Segment((9,0),(9,5))",
+   "sCD=Segment((9,5),(0,5))",
+   "sDA=Segment((0,5),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "9 m"
+   ],
+   [
+    "sBC",
+    "5 m"
+   ],
+   [
+    "sCD",
+    "9 m"
+   ],
+   [
+    "sDA",
+    "5 m"
+   ]
+  ],
+  "ventana": [
+   -1.48,
+   10.48,
+   -1.0,
+   6.0
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g5-10",
+  "grado": 5,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la zona triangular",
+  "contexto": "En el barrio se adecuó una zona deportiva con la forma que muestra la figura; el comité necesita conocer sus medidas para calcular el material de la malla que se va a instalar.",
+  "enunciado": "¿Cuál es el área del triángulo de la figura?",
+  "opciones": {
+   "C": "20",
+   "A": "40",
+   "B": "13",
+   "D": "13,33"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área de un triángulo es base por altura dividido entre dos: 8 × 5 ÷ 2 = 20 m². La altura está marcada con línea punteada en la figura.",
+  "distractores": {
+   "A": "Calcula base por altura y olvida dividir entre dos.",
+   "B": "Suma la base y la altura en lugar de multiplicarlas.",
+   "D": "Divide entre tres en lugar de entre dos."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(8,0))",
+   "sBC=Segment((8,0),(2.8,5))",
+   "sCA=Segment((2.8,5),(0,0))",
+   "sAltura=Segment((2.8,5),(2.8,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "8 m"
+   ],
+   [
+    "sAltura",
+    "5 m"
+   ]
+  ],
+  "ventana": [
+   -1.3599999999999999,
+   9.36,
+   -1.0,
+   6.0
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g6-01",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del jardín triangular",
+  "contexto": "En el proyecto de jardinería escolar los estudiantes diseñaron un jardín con la forma de la figura y anotaron las medidas en metros para comprar abono y tierra en la ferretería.",
+  "enunciado": "¿Cuál es el área del triángulo de la figura?",
+  "opciones": {
+   "D": "30",
+   "A": "60",
+   "B": "16",
+   "C": "20"
+  },
+  "clave_resp": "D",
+  "justificacion": "El área de un triángulo es base por altura dividido entre dos: 10 × 6 ÷ 2 = 30 m². La altura está marcada con línea punteada en la figura.",
+  "distractores": {
+   "A": "Calcula base por altura y olvida dividir entre dos.",
+   "B": "Suma la base y la altura en lugar de multiplicarlas.",
+   "C": "Divide entre tres en lugar de entre dos."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(10,0))",
+   "sBC=Segment((10,0),(3.5,6))",
+   "sCA=Segment((3.5,6),(0,0))",
+   "sAltura=Segment((3.5,6),(3.5,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "10 m"
+   ],
+   [
+    "sAltura",
+    "6 m"
+   ]
+  ],
+  "ventana": [
+   -1.6,
+   11.6,
+   -1.12,
+   7.12
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g6-02",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del terreno en forma de paralelogramo",
+  "contexto": "Una familia quiere cercar y sembrar un terreno cuya forma se muestra en la figura; todas las medidas están dadas en metros y corresponden a lo que midieron con cinta métrica en el lote.",
+  "enunciado": "¿Cuál es el área del paralelogramo de la figura?",
+  "opciones": {
+   "A": "54",
+   "B": "27",
+   "C": "15",
+   "D": "72"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área del paralelogramo es base por altura: 9 × 6 = 54 m². La altura es el segmento punteado, no el lado inclinado.",
+  "distractores": {
+   "B": "Usa el lado inclinado como altura o divide entre dos.",
+   "C": "Suma longitudes en lugar de multiplicar base por altura.",
+   "D": "Combina medidas que no corresponden a la fórmula."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(9,0))",
+   "sBC=Segment((9,0),(11,6))",
+   "sCD=Segment((11,6),(2,6))",
+   "sDA=Segment((2,6),(0,0))",
+   "sAltura=Segment((2,6),(2,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "9 m"
+   ],
+   [
+    "sAltura",
+    "6 m"
+   ]
+  ],
+  "ventana": [
+   -1.7199999999999998,
+   12.719999999999999,
+   -1.12,
+   7.12
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g6-03",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del piso del salón",
+  "contexto": "En el colegio se va a instalar un nuevo piso en un salón cuya forma aparece en la figura; las medidas se tomaron con una cinta métrica y se expresan en metros para comprar el material exacto.",
+  "enunciado": "¿Cuál es el área de la figura?",
+  "opciones": {
+   "B": "112",
+   "A": "44",
+   "C": "22",
+   "D": "56"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área de un rectángulo es base por altura: 14 m × 8 m = 112 m². Las medidas están rotuladas en la figura.",
+  "distractores": {
+   "A": "Suma solo dos lados en lugar de usar la fórmula completa.",
+   "C": "Confunde perímetro con área o suma longitudes sin repetir los lados iguales.",
+   "D": "Divide entre dos cuando la fórmula no lo pide."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(14,0))",
+   "sBC=Segment((14,0),(14,8))",
+   "sCD=Segment((14,8),(0,8))",
+   "sDA=Segment((0,8),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "14 m"
+   ],
+   [
+    "sBC",
+    "8 m"
+   ],
+   [
+    "sCD",
+    "14 m"
+   ],
+   [
+    "sDA",
+    "8 m"
+   ]
+  ],
+  "ventana": [
+   -2.08,
+   16.08,
+   -1.3599999999999999,
+   9.36
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g6-04",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Longitud del borde de la piscina circular",
+  "contexto": "En la unidad residencial se construirá una piscina infantil con la forma de la figura; el administrador necesita las medidas exactas, tomadas en metros, para cotizar los materiales.",
+  "enunciado": "¿Cuál es la longitud de la circunferencia de la figura? (usa π = 3,14)",
+  "opciones": {
+   "C": "31,4",
+   "A": "78,5",
+   "B": "15,7",
+   "D": "157"
+  },
+  "clave_resp": "C",
+  "justificacion": "La longitud de la circunferencia es 2 × π × r = 2 × 3,14 × 5 = 31,4 m.",
+  "distractores": {
+   "A": "Confunde el área con el perímetro o el radio.",
+   "B": "Usa el radio sin elevarlo al cuadrado.",
+   "D": "Aplica la fórmula del otro cálculo (área por perímetro)."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "M=(0,0)",
+   "c=Circle(M,5)",
+   "sRadio=Segment(M,(5,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "r = 5 m"
+   ]
+  ],
+  "ventana": [
+   -6.6,
+   6.6,
+   -6.6,
+   6.6
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g6-05",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la huerta en forma de L",
+  "contexto": "Los estudiantes del grado once diseñaron una huerta con la forma de la figura y registraron cada medida en metros para repartir el terreno entre los grupos del proyecto ambiental.",
+  "enunciado": "¿Cuál es el área de la figura compuesta que aparece en el dibujo?",
+  "opciones": {
+   "D": "42",
+   "A": "48",
+   "B": "28",
+   "C": "54"
+  },
+  "clave_resp": "D",
+  "justificacion": "La figura se puede ver como un rectángulo de 8 × 6 = 48 m² al que se le quita el rectángulo de 3 × 2 = 6 m². El área es 48 − 6 = 42 m².",
+  "distractores": {
+   "A": "Calcula el área del rectángulo completo y no resta la parte faltante.",
+   "B": "Suma todas las longitudes rotuladas como si fuera un perímetro.",
+   "C": "Suma el área de la parte faltante en lugar de restarla."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "s1=Segment((0,0),(8,0))",
+   "s2=Segment((8,0),(8,4))",
+   "s3=Segment((8,4),(5,4))",
+   "s4=Segment((5,4),(5,6))",
+   "s5=Segment((5,6),(0,6))",
+   "s6=Segment((0,6),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "s1",
+    "8 m"
+   ],
+   [
+    "s2",
+    "4 m"
+   ],
+   [
+    "s3",
+    "3 m"
+   ],
+   [
+    "s4",
+    "2 m"
+   ],
+   [
+    "s5",
+    "5 m"
+   ],
+   [
+    "s6",
+    "6 m"
+   ]
+  ],
+  "ventana": [
+   -1.3599999999999999,
+   9.36,
+   -1.12,
+   7.12
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g6-06",
+  "grado": 6,
+  "dificultad": "alta",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Perímetro de la pieza rectangular",
+  "contexto": "En el taller de costura se va a cortar una pieza de tela con la forma de la figura; la modista anotó en metros cada medida para calcular cuánta tela necesita comprar.",
+  "enunciado": "¿Cuál es el perímetro de la figura?",
+  "opciones": {
+   "A": "26",
+   "B": "36",
+   "C": "13",
+   "D": "22"
+  },
+  "clave_resp": "A",
+  "justificacion": "El perímetro es la suma de los cuatro lados: 9 + 4 + 9 + 4 = 26 m. Las medidas están rotuladas en la figura.",
+  "distractores": {
+   "B": "Suma solo dos lados en lugar de usar la fórmula completa.",
+   "C": "Confunde perímetro con área o suma longitudes sin repetir los lados iguales.",
+   "D": "Divide entre dos cuando la fórmula no lo pide."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(9,0))",
+   "sBC=Segment((9,0),(9,4))",
+   "sCD=Segment((9,4),(0,4))",
+   "sDA=Segment((0,4),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "9 m"
+   ],
+   [
+    "sBC",
+    "4 m"
+   ],
+   [
+    "sCD",
+    "9 m"
+   ],
+   [
+    "sDA",
+    "4 m"
+   ]
+  ],
+  "ventana": [
+   -1.48,
+   10.48,
+   -0.88,
+   4.88
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g6-07",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Perímetro del letrero triangular",
+  "contexto": "Una empresa va a mandar a hacer un letrero con la forma de la figura; el diseñador entregó el dibujo con las medidas en metros para calcular el material y el costo del trabajo.",
+  "enunciado": "¿Cuál es el perímetro del triángulo de la figura?",
+  "opciones": {
+   "B": "18",
+   "A": "49",
+   "C": "7",
+   "D": "9"
+  },
+  "clave_resp": "B",
+  "justificacion": "El perímetro es la suma de los tres lados: 7 + 7 + 4 = 18 m, tal como aparecen rotulados en la figura.",
+  "distractores": {
+   "A": "Multiplica dos lados como si la figura fuera un rectángulo.",
+   "C": "Toma solo el lado mayor y olvida los otros dos.",
+   "D": "Calcula el semiperímetro y lo presenta como perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(4,0))",
+   "sBC=Segment((4,0),(2,6.7082))",
+   "sCA=Segment((2,6.7082),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "4 m"
+   ],
+   [
+    "sBC",
+    "7 m"
+   ],
+   [
+    "sCA",
+    "7 m"
+   ]
+  ],
+  "ventana": [
+   -0.88,
+   4.88,
+   -1.2049844718999243,
+   7.9131884043992935
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g6-08",
+  "grado": 6,
+  "dificultad": "baja",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del azulejo cuadrado",
+  "contexto": "En la remodelación del baño se van a cortar azulejos con la forma de la figura; el maestro anotó las medidas en metros para calcular la cantidad exacta de material.",
+  "enunciado": "¿Cuál es el área de la figura?",
+  "opciones": {
+   "C": "64",
+   "A": "32",
+   "B": "16",
+   "D": "65"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área de un rectángulo es base por altura: 8 m × 8 m = 64 m². Las medidas están rotuladas en la figura.",
+  "distractores": {
+   "A": "Suma solo dos lados en lugar de usar la fórmula completa.",
+   "B": "Confunde perímetro con área o suma longitudes sin repetir los lados iguales.",
+   "D": "Divide entre dos cuando la fórmula no lo pide."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(8,0))",
+   "sBC=Segment((8,0),(8,8))",
+   "sCD=Segment((8,8),(0,8))",
+   "sDA=Segment((0,8),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "8 m"
+   ],
+   [
+    "sBC",
+    "8 m"
+   ],
+   [
+    "sCD",
+    "8 m"
+   ],
+   [
+    "sDA",
+    "8 m"
+   ]
+  ],
+  "ventana": [
+   -1.3599999999999999,
+   9.36,
+   -1.3599999999999999,
+   9.36
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g6-09",
+  "grado": 6,
+  "dificultad": "baja",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del terreno triangular",
+  "contexto": "Una familia quiere cercar y sembrar un terreno cuya forma se muestra en la figura; todas las medidas están dadas en metros y corresponden a lo que midieron con cinta métrica en el lote.",
+  "enunciado": "¿Cuál es el área del triángulo de la figura?",
+  "opciones": {
+   "D": "42",
+   "A": "84",
+   "B": "19",
+   "C": "28"
+  },
+  "clave_resp": "D",
+  "justificacion": "El área de un triángulo es base por altura dividido entre dos: 12 × 7 ÷ 2 = 42 m². La altura está marcada con línea punteada en la figura.",
+  "distractores": {
+   "A": "Calcula base por altura y olvida dividir entre dos.",
+   "B": "Suma la base y la altura en lugar de multiplicarlas.",
+   "C": "Divide entre tres en lugar de entre dos."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(12,0))",
+   "sBC=Segment((12,0),(4.2,7))",
+   "sCA=Segment((4.2,7),(0,0))",
+   "sAltura=Segment((4.2,7),(4.2,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "12 m"
+   ],
+   [
+    "sAltura",
+    "7 m"
+   ]
+  ],
+  "ventana": [
+   -1.8399999999999999,
+   13.84,
+   -1.24,
+   8.24
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g6-10",
+  "grado": 6,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del terreno en forma de trapecio",
+  "contexto": "Una familia quiere cercar y sembrar un terreno cuya forma se muestra en la figura; todas las medidas están dadas en metros y corresponden a lo que midieron con cinta métrica en el lote.",
+  "enunciado": "¿Cuál es el área del trapecio de la figura?",
+  "opciones": {
+   "A": "47,5",
+   "B": "60",
+   "C": "12,5",
+   "D": "24"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área del trapecio es (base mayor + base menor) × altura ÷ 2 = (12 + 7) × 5 ÷ 2 = 47,5 m².",
+  "distractores": {
+   "B": "Multiplica solo la base mayor por la altura.",
+   "C": "Resta las bases en lugar de sumarlas.",
+   "D": "Suma las longitudes como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(12,0))",
+   "sBC=Segment((12,0),(9.5,5))",
+   "sCD=Segment((9.5,5),(2.5,5))",
+   "sDA=Segment((2.5,5),(0,0))",
+   "sAltura=Segment((2.5,5),(2.5,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "12 m"
+   ],
+   [
+    "sCD",
+    "7 m"
+   ],
+   [
+    "sAltura",
+    "5 m"
+   ]
+  ],
+  "ventana": [
+   -1.8399999999999999,
+   13.84,
+   -1.0,
+   6.0
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g7-01",
+  "grado": 7,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del jardín circular",
+  "contexto": "En el proyecto de jardinería escolar los estudiantes diseñaron un jardín con la forma de la figura y anotaron las medidas en metros para comprar abono y tierra en la ferretería.",
+  "enunciado": "¿Cuál es el área del círculo de la figura? (usa π = 3,14)",
+  "opciones": {
+   "B": "113,04",
+   "A": "37,68",
+   "C": "18,84",
+   "D": "56,52"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área del círculo es π × r² = 3,14 × 6² = 3,14 × 36 = 113,04 m².",
+  "distractores": {
+   "A": "Confunde el área con el perímetro o el radio.",
+   "C": "Usa el radio sin elevarlo al cuadrado.",
+   "D": "Aplica la fórmula del otro cálculo (área por perímetro)."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "M=(0,0)",
+   "c=Circle(M,6)",
+   "sRadio=Segment(M,(6,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "r = 6 m"
+   ]
+  ],
+  "ventana": [
+   -7.84,
+   7.84,
+   -7.84,
+   7.84
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g7-02",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del letrero en forma de rombo",
+  "contexto": "Una empresa va a mandar a hacer un letrero con la forma de la figura; el diseñador entregó el dibujo con las medidas en metros para calcular el material y el costo del trabajo.",
+  "enunciado": "¿Cuál es el área del rombo de la figura?",
+  "opciones": {
+   "C": "30",
+   "A": "60",
+   "B": "8",
+   "D": "16"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área del rombo es diagonal mayor por diagonal menor dividido entre dos: 10 × 6 ÷ 2 = 30 m².",
+  "distractores": {
+   "A": "Multiplica las diagonales y olvida dividir entre dos.",
+   "B": "Promedia las diagonales en lugar de multiplicarlas.",
+   "D": "Suma las diagonales como si fueran lados."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((-5,0),(0,3))",
+   "sBC=Segment((0,3),(5,0))",
+   "sCD=Segment((5,0),(0,-3))",
+   "sDA=Segment((0,-3),(-5,0))",
+   "sDiagMayor=Segment((-5,0),(5,0))",
+   "sDiagMenor=Segment((0,3),(0,-3))"
+  ],
+  "etiquetas": [
+   [
+    "sDiagMayor",
+    "10 m"
+   ],
+   [
+    "sDiagMenor",
+    "6 m"
+   ]
+  ],
+  "ventana": [
+   -6.6,
+   6.6,
+   -4.12,
+   4.12
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g7-03",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del salón en forma de L",
+  "contexto": "En el colegio se va a instalar un nuevo piso en un salón cuya forma aparece en la figura; las medidas se tomaron con una cinta métrica y se expresan en metros para comprar el material exacto.",
+  "enunciado": "¿Cuál es el área de la figura compuesta que aparece en el dibujo?",
+  "opciones": {
+   "D": "58",
+   "A": "70",
+   "B": "34",
+   "C": "82"
+  },
+  "clave_resp": "D",
+  "justificacion": "La figura se puede ver como un rectángulo de 10 × 7 = 70 m² al que se le quita el rectángulo de 4 × 3 = 12 m². El área es 70 − 12 = 58 m².",
+  "distractores": {
+   "A": "Calcula el área del rectángulo completo y no resta la parte faltante.",
+   "B": "Suma todas las longitudes rotuladas como si fuera un perímetro.",
+   "C": "Suma el área de la parte faltante en lugar de restarla."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "s1=Segment((0,0),(10,0))",
+   "s2=Segment((10,0),(10,4))",
+   "s3=Segment((10,4),(6,4))",
+   "s4=Segment((6,4),(6,7))",
+   "s5=Segment((6,7),(0,7))",
+   "s6=Segment((0,7),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "s1",
+    "10 m"
+   ],
+   [
+    "s2",
+    "4 m"
+   ],
+   [
+    "s3",
+    "4 m"
+   ],
+   [
+    "s4",
+    "3 m"
+   ],
+   [
+    "s5",
+    "6 m"
+   ],
+   [
+    "s6",
+    "7 m"
+   ]
+  ],
+  "ventana": [
+   -1.6,
+   11.6,
+   -1.24,
+   8.24
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g7-04",
+  "grado": 7,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Perímetro de la zona en forma de paralelogramo",
+  "contexto": "En el barrio se adecuó una zona deportiva con la forma que muestra la figura; el comité necesita conocer sus medidas para calcular el material de la malla que se va a instalar.",
+  "enunciado": "¿Cuál es el perímetro del paralelogramo de la figura?",
+  "opciones": {
+   "A": "35,42",
+   "B": "66",
+   "C": "28",
+   "D": "23"
+  },
+  "clave_resp": "A",
+  "justificacion": "Cada lado inclinado mide 6,71 m. El perímetro es 11 + 6,71 + 11 + 6,71 = 35,42 m.",
+  "distractores": {
+   "B": "Usa el lado inclinado como altura o divide entre dos.",
+   "C": "Suma longitudes en lugar de multiplicar base por altura.",
+   "D": "Combina medidas que no corresponden a la fórmula."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(11,0))",
+   "sBC=Segment((11,0),(14,6))",
+   "sCD=Segment((14,6),(3,6))",
+   "sDA=Segment((3,6),(0,0))",
+   "sAltura=Segment((3,6),(3,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "11 m"
+   ],
+   [
+    "sAltura",
+    "6 m"
+   ]
+  ],
+  "ventana": [
+   -2.08,
+   16.08,
+   -1.12,
+   7.12
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g7-05",
+  "grado": 7,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Longitud del borde de la piscina circular",
+  "contexto": "En la unidad residencial se construirá una piscina infantil con la forma de la figura; el administrador necesita las medidas exactas, tomadas en metros, para cotizar los materiales.",
+  "enunciado": "¿Cuál es la longitud de la circunferencia de la figura? (usa π = 3,14)",
+  "opciones": {
+   "B": "62,8",
+   "A": "314",
+   "C": "31,4",
+   "D": "628"
+  },
+  "clave_resp": "B",
+  "justificacion": "La longitud de la circunferencia es 2 × π × r = 2 × 3,14 × 10 = 62,8 m.",
+  "distractores": {
+   "A": "Confunde el área con el perímetro o el radio.",
+   "C": "Usa el radio sin elevarlo al cuadrado.",
+   "D": "Aplica la fórmula del otro cálculo (área por perímetro)."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "M=(0,0)",
+   "c=Circle(M,10)",
+   "sRadio=Segment(M,(10,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "r = 10 m"
+   ]
+  ],
+  "ventana": [
+   -12.8,
+   12.8,
+   -12.8,
+   12.8
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g7-06",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la pieza en forma de trapecio",
+  "contexto": "En el taller de costura se va a cortar una pieza de tela con la forma de la figura; la modista anotó en metros cada medida para calcular cuánta tela necesita comprar.",
+  "enunciado": "¿Cuál es el área del trapecio de la figura?",
+  "opciones": {
+   "C": "28",
+   "A": "36",
+   "B": "8",
+   "D": "18"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área del trapecio es (base mayor + base menor) × altura ÷ 2 = (9 + 5) × 4 ÷ 2 = 28 m².",
+  "distractores": {
+   "A": "Multiplica solo la base mayor por la altura.",
+   "B": "Resta las bases en lugar de sumarlas.",
+   "D": "Suma las longitudes como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(9,0))",
+   "sBC=Segment((9,0),(7,4))",
+   "sCD=Segment((7,4),(2,4))",
+   "sDA=Segment((2,4),(0,0))",
+   "sAltura=Segment((2,4),(2,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "9 m"
+   ],
+   [
+    "sCD",
+    "5 m"
+   ],
+   [
+    "sAltura",
+    "4 m"
+   ]
+  ],
+  "ventana": [
+   -1.48,
+   10.48,
+   -0.88,
+   4.88
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g7-07",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la huerta compuesta",
+  "contexto": "Los estudiantes del grado once diseñaron una huerta con la forma de la figura y registraron cada medida en metros para repartir el terreno entre los grupos del proyecto ambiental.",
+  "enunciado": "¿Cuál es el área de la figura compuesta que aparece en el dibujo?",
+  "opciones": {
+   "D": "57",
+   "A": "72",
+   "B": "34",
+   "C": "87"
+  },
+  "clave_resp": "D",
+  "justificacion": "La figura se puede ver como un rectángulo de 9 × 8 = 72 m² al que se le quita el rectángulo de 5 × 3 = 15 m². El área es 72 − 15 = 57 m².",
+  "distractores": {
+   "A": "Calcula el área del rectángulo completo y no resta la parte faltante.",
+   "B": "Suma todas las longitudes rotuladas como si fuera un perímetro.",
+   "C": "Suma el área de la parte faltante en lugar de restarla."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "s1=Segment((0,0),(9,0))",
+   "s2=Segment((9,0),(9,5))",
+   "s3=Segment((9,5),(4,5))",
+   "s4=Segment((4,5),(4,8))",
+   "s5=Segment((4,8),(0,8))",
+   "s6=Segment((0,8),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "s1",
+    "9 m"
+   ],
+   [
+    "s2",
+    "5 m"
+   ],
+   [
+    "s3",
+    "5 m"
+   ],
+   [
+    "s4",
+    "3 m"
+   ],
+   [
+    "s5",
+    "4 m"
+   ],
+   [
+    "s6",
+    "8 m"
+   ]
+  ],
+  "ventana": [
+   -1.48,
+   10.48,
+   -1.3599999999999999,
+   9.36
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g7-08",
+  "grado": 7,
+  "dificultad": "alta",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del azulejo romboidal",
+  "contexto": "En la remodelación del baño se van a cortar azulejos con la forma de la figura; el maestro anotó las medidas en metros para calcular la cantidad exacta de material.",
+  "enunciado": "¿Cuál es el área del rombo de la figura?",
+  "opciones": {
+   "A": "56",
+   "B": "112",
+   "C": "11",
+   "D": "22"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área del rombo es diagonal mayor por diagonal menor dividido entre dos: 14 × 8 ÷ 2 = 56 m².",
+  "distractores": {
+   "B": "Multiplica las diagonales y olvida dividir entre dos.",
+   "C": "Promedia las diagonales en lugar de multiplicarlas.",
+   "D": "Suma las diagonales como si fueran lados."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((-7,0),(0,4))",
+   "sBC=Segment((0,4),(7,0))",
+   "sCD=Segment((7,0),(0,-4))",
+   "sDA=Segment((0,-4),(-7,0))",
+   "sDiagMayor=Segment((-7,0),(7,0))",
+   "sDiagMenor=Segment((0,4),(0,-4))"
+  ],
+  "etiquetas": [
+   [
+    "sDiagMayor",
+    "14 m"
+   ],
+   [
+    "sDiagMenor",
+    "8 m"
+   ]
+  ],
+  "ventana": [
+   -9.08,
+   9.08,
+   -5.359999999999999,
+   5.359999999999999
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g7-09",
+  "grado": 7,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del vidrio rectangular",
+  "contexto": "Un vidriero debe reponer el vidrio de una ventana con la forma de la figura; el dueño de la casa tomó las medidas en metros y las anotó sobre el dibujo para evitar errores en el pedido.",
+  "enunciado": "¿Cuál es el área de la figura?",
+  "opciones": {
+   "B": "84",
+   "A": "38",
+   "C": "19",
+   "D": "42"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área de un rectángulo es base por altura: 12 m × 7 m = 84 m². Las medidas están rotuladas en la figura.",
+  "distractores": {
+   "A": "Suma solo dos lados en lugar de usar la fórmula completa.",
+   "C": "Confunde perímetro con área o suma longitudes sin repetir los lados iguales.",
+   "D": "Divide entre dos cuando la fórmula no lo pide."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(12,0))",
+   "sBC=Segment((12,0),(12,7))",
+   "sCD=Segment((12,7),(0,7))",
+   "sDA=Segment((0,7),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "12 m"
+   ],
+   [
+    "sBC",
+    "7 m"
+   ],
+   [
+    "sCD",
+    "12 m"
+   ],
+   [
+    "sDA",
+    "7 m"
+   ]
+  ],
+  "ventana": [
+   -1.8399999999999999,
+   13.84,
+   -1.24,
+   8.24
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g7-10",
+  "grado": 7,
+  "dificultad": "baja",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Diagonal del área de juego",
+  "contexto": "En el barrio se adecuó una zona deportiva con la forma que muestra la figura; el comité necesita conocer sus medidas para calcular el material de la malla que se va a instalar.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el lado marcado con el signo de interrogación?",
+  "opciones": {
+   "C": "5",
+   "A": "7",
+   "B": "6",
+   "D": "10"
+  },
+  "clave_resp": "C",
+  "justificacion": "Por el teorema de Pitágoras, la hipotenusa al cuadrado es la suma de los cuadrados de los cateto: 3² + 4² = 9 + 16 = 25, y su raíz es 5 m.",
+  "distractores": {
+   "A": "Suma los catetos como si la figura fuera una línea recta.",
+   "B": "Calcula el área del triángulo en lugar del lado faltante.",
+   "D": "Duplica la hipotenusa."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(3,0))",
+   "sCA=Segment((0,4),(0,0))",
+   "sBC=Segment((3,0),(0,4))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "3 m"
+   ],
+   [
+    "sCA",
+    "4 m"
+   ],
+   [
+    "sBC",
+    "?"
+   ]
+  ],
+  "ventana": [
+   -0.76,
+   3.76,
+   -0.88,
+   4.88
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g8-01",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Diagonal del terreno rectangular",
+  "contexto": "Una familia quiere cercar y sembrar un terreno cuya forma se muestra en la figura; todas las medidas están dadas en metros y corresponden a lo que midieron con cinta métrica en el lote.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el lado marcado con el signo de interrogación?",
+  "opciones": {
+   "D": "10",
+   "A": "14",
+   "B": "24",
+   "C": "20"
+  },
+  "clave_resp": "D",
+  "justificacion": "Por el teorema de Pitágoras, la hipotenusa al cuadrado es la suma de los cuadrados de los cateto: 6² + 8² = 36 + 64 = 100, y su raíz es 10 m.",
+  "distractores": {
+   "A": "Suma los catetos como si la figura fuera una línea recta.",
+   "B": "Calcula el área del triángulo en lugar del lado faltante.",
+   "C": "Duplica la hipotenusa."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(6,0))",
+   "sCA=Segment((0,8),(0,0))",
+   "sBC=Segment((6,0),(0,8))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "6 m"
+   ],
+   [
+    "sCA",
+    "8 m"
+   ],
+   [
+    "sBC",
+    "?"
+   ]
+  ],
+  "ventana": [
+   -1.12,
+   7.12,
+   -1.3599999999999999,
+   9.36
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g8-02",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Cateto que falta en el salón",
+  "contexto": "En el colegio se va a instalar un nuevo piso en un salón cuya forma aparece en la figura; las medidas se tomaron con una cinta métrica y se expresan en metros para comprar el material exacto.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el cateto marcado con el signo de interrogación?",
+  "opciones": {
+   "A": "12",
+   "B": "6",
+   "C": "24",
+   "D": "144"
+  },
+  "clave_resp": "A",
+  "justificacion": "Por el teorema de Pitágoras, el cateto que falta es la raíz de la hipotenusa al cuadrado menos el cateto conocido: raíz de 15² − 9² = raíz de 225 − 81 = raíz de 144 = 12 m.",
+  "distractores": {
+   "B": "Resta los lados directamente en lugar de usar sus cuadrados.",
+   "C": "Suma la hipotenusa y el cateto.",
+   "D": "Se queda en la diferencia de cuadrados y no extrae la raíz."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(12,0))",
+   "sCA=Segment((0,9),(0,0))",
+   "sBC=Segment((12,0),(0,9))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "?"
+   ],
+   [
+    "sCA",
+    "9 m"
+   ],
+   [
+    "sBC",
+    "15 m"
+   ]
+  ],
+  "ventana": [
+   -1.8399999999999999,
+   13.84,
+   -1.48,
+   10.48
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g8-03",
+  "grado": 8,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del rombo del letrero",
+  "contexto": "Una empresa va a mandar a hacer un letrero con la forma de la figura; el diseñador entregó el dibujo con las medidas en metros para calcular el material y el costo del trabajo.",
+  "enunciado": "¿Cuál es el área del rombo de la figura?",
+  "opciones": {
+   "B": "60",
+   "A": "120",
+   "C": "11",
+   "D": "22"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área del rombo es diagonal mayor por diagonal menor dividido entre dos: 12 × 10 ÷ 2 = 60 m².",
+  "distractores": {
+   "A": "Multiplica las diagonales y olvida dividir entre dos.",
+   "C": "Promedia las diagonales en lugar de multiplicarlas.",
+   "D": "Suma las diagonales como si fueran lados."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((-6,0),(0,5))",
+   "sBC=Segment((0,5),(6,0))",
+   "sCD=Segment((6,0),(0,-5))",
+   "sDA=Segment((0,-5),(-6,0))",
+   "sDiagMayor=Segment((-6,0),(6,0))",
+   "sDiagMenor=Segment((0,5),(0,-5))"
+  ],
+  "etiquetas": [
+   [
+    "sDiagMayor",
+    "12 m"
+   ],
+   [
+    "sDiagMenor",
+    "10 m"
+   ]
+  ],
+  "ventana": [
+   -7.84,
+   7.84,
+   -6.6,
+   6.6
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g8-04",
+  "grado": 8,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del jardín trapezoidal",
+  "contexto": "En el proyecto de jardinería escolar los estudiantes diseñaron un jardín con la forma de la figura y anotaron las medidas en metros para comprar abono y tierra en la ferretería.",
+  "enunciado": "¿Cuál es el área del trapecio de la figura?",
+  "opciones": {
+   "C": "66",
+   "A": "84",
+   "B": "18",
+   "D": "28"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área del trapecio es (base mayor + base menor) × altura ÷ 2 = (14 + 8) × 6 ÷ 2 = 66 m².",
+  "distractores": {
+   "A": "Multiplica solo la base mayor por la altura.",
+   "B": "Resta las bases en lugar de sumarlas.",
+   "D": "Suma las longitudes como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(14,0))",
+   "sBC=Segment((14,0),(11,6))",
+   "sCD=Segment((11,6),(3,6))",
+   "sDA=Segment((3,6),(0,0))",
+   "sAltura=Segment((3,6),(3,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "14 m"
+   ],
+   [
+    "sCD",
+    "8 m"
+   ],
+   [
+    "sAltura",
+    "6 m"
+   ]
+  ],
+  "ventana": [
+   -2.08,
+   16.08,
+   -1.12,
+   7.12
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g8-05",
+  "grado": 8,
+  "dificultad": "alta",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la huerta en L",
+  "contexto": "Los estudiantes del grado once diseñaron una huerta con la forma de la figura y registraron cada medida en metros para repartir el terreno entre los grupos del proyecto ambiental.",
+  "enunciado": "¿Cuál es el área de la figura compuesta que aparece en el dibujo?",
+  "opciones": {
+   "D": "88",
+   "A": "108",
+   "B": "42",
+   "C": "128"
+  },
+  "clave_resp": "D",
+  "justificacion": "La figura se puede ver como un rectángulo de 12 × 9 = 108 m² al que se le quita el rectángulo de 5 × 4 = 20 m². El área es 108 − 20 = 88 m².",
+  "distractores": {
+   "A": "Calcula el área del rectángulo completo y no resta la parte faltante.",
+   "B": "Suma todas las longitudes rotuladas como si fuera un perímetro.",
+   "C": "Suma el área de la parte faltante en lugar de restarla."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "s1=Segment((0,0),(12,0))",
+   "s2=Segment((12,0),(12,5))",
+   "s3=Segment((12,5),(7,5))",
+   "s4=Segment((7,5),(7,9))",
+   "s5=Segment((7,9),(0,9))",
+   "s6=Segment((0,9),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "s1",
+    "12 m"
+   ],
+   [
+    "s2",
+    "5 m"
+   ],
+   [
+    "s3",
+    "5 m"
+   ],
+   [
+    "s4",
+    "4 m"
+   ],
+   [
+    "s5",
+    "7 m"
+   ],
+   [
+    "s6",
+    "9 m"
+   ]
+  ],
+  "ventana": [
+   -1.8399999999999999,
+   13.84,
+   -1.48,
+   10.48
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g8-06",
+  "grado": 8,
+  "dificultad": "alta",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la piscina circular",
+  "contexto": "En la unidad residencial se construirá una piscina infantil con la forma de la figura; el administrador necesita las medidas exactas, tomadas en metros, para cotizar los materiales.",
+  "enunciado": "¿Cuál es el área del círculo de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "153,86",
+   "B": "43,96",
+   "C": "21,98",
+   "D": "76,93"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área del círculo es π × r² = 3,14 × 7² = 3,14 × 49 = 153,86 m².",
+  "distractores": {
+   "B": "Confunde el área con el perímetro o el radio.",
+   "C": "Usa el radio sin elevarlo al cuadrado.",
+   "D": "Aplica la fórmula del otro cálculo (área por perímetro)."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "M=(0,0)",
+   "c=Circle(M,7)",
+   "sRadio=Segment(M,(7,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "r = 7 m"
+   ]
+  ],
+  "ventana": [
+   -9.08,
+   9.08,
+   -9.08,
+   9.08
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g8-07",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la pieza triangular",
+  "contexto": "En el taller de costura se va a cortar una pieza de tela con la forma de la figura; la modista anotó en metros cada medida para calcular cuánta tela necesita comprar.",
+  "enunciado": "¿Cuál es el área del triángulo de la figura?",
+  "opciones": {
+   "B": "60",
+   "A": "120",
+   "C": "23",
+   "D": "40"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área de un triángulo es base por altura dividido entre dos: 15 × 8 ÷ 2 = 60 m². La altura está marcada con línea punteada en la figura.",
+  "distractores": {
+   "A": "Calcula base por altura y olvida dividir entre dos.",
+   "C": "Suma la base y la altura en lugar de multiplicarlas.",
+   "D": "Divide entre tres en lugar de entre dos."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(15,0))",
+   "sBC=Segment((15,0),(5.25,8))",
+   "sCA=Segment((5.25,8),(0,0))",
+   "sAltura=Segment((5.25,8),(5.25,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "15 m"
+   ],
+   [
+    "sAltura",
+    "8 m"
+   ]
+  ],
+  "ventana": [
+   -2.1999999999999997,
+   17.2,
+   -1.3599999999999999,
+   9.36
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g8-08",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Diagonal del azulejo",
+  "contexto": "En la remodelación del baño se van a cortar azulejos con la forma de la figura; el maestro anotó las medidas en metros para calcular la cantidad exacta de material.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el lado marcado con el signo de interrogación?",
+  "opciones": {
+   "C": "15",
+   "A": "21",
+   "B": "54",
+   "D": "30"
+  },
+  "clave_resp": "C",
+  "justificacion": "Por el teorema de Pitágoras, la hipotenusa al cuadrado es la suma de los cuadrados de los cateto: 9² + 12² = 81 + 144 = 225, y su raíz es 15 m.",
+  "distractores": {
+   "A": "Suma los catetos como si la figura fuera una línea recta.",
+   "B": "Calcula el área del triángulo en lugar del lado faltante.",
+   "D": "Duplica la hipotenusa."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(9,0))",
+   "sCA=Segment((0,12),(0,0))",
+   "sBC=Segment((9,0),(0,12))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "9 m"
+   ],
+   [
+    "sCA",
+    "12 m"
+   ],
+   [
+    "sBC",
+    "?"
+   ]
+  ],
+  "ventana": [
+   -1.48,
+   10.48,
+   -1.8399999999999999,
+   13.84
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g8-09",
+  "grado": 8,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la zona en forma de paralelogramo",
+  "contexto": "En el barrio se adecuó una zona deportiva con la forma que muestra la figura; el comité necesita conocer sus medidas para calcular el material de la malla que se va a instalar.",
+  "enunciado": "¿Cuál es el área del paralelogramo de la figura?",
+  "opciones": {
+   "D": "91",
+   "A": "45,5",
+   "B": "20",
+   "C": "143"
+  },
+  "clave_resp": "D",
+  "justificacion": "El área del paralelogramo es base por altura: 13 × 7 = 91 m². La altura es el segmento punteado, no el lado inclinado.",
+  "distractores": {
+   "A": "Usa el lado inclinado como altura o divide entre dos.",
+   "B": "Suma longitudes en lugar de multiplicar base por altura.",
+   "C": "Combina medidas que no corresponden a la fórmula."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(13,0))",
+   "sBC=Segment((13,0),(17,7))",
+   "sCD=Segment((17,7),(4,7))",
+   "sDA=Segment((4,7),(0,0))",
+   "sAltura=Segment((4,7),(4,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "13 m"
+   ],
+   [
+    "sAltura",
+    "7 m"
+   ]
+  ],
+  "ventana": [
+   -2.44,
+   19.44,
+   -1.24,
+   8.24
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g8-10",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Diagonal mayor del terreno",
+  "contexto": "Una familia quiere cercar y sembrar un terreno cuya forma se muestra en la figura; todas las medidas están dadas en metros y corresponden a lo que midieron con cinta métrica en el lote.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el lado marcado con el signo de interrogación?",
+  "opciones": {
+   "A": "29",
+   "B": "41",
+   "C": "210",
+   "D": "58"
+  },
+  "clave_resp": "A",
+  "justificacion": "Por el teorema de Pitágoras, la hipotenusa al cuadrado es la suma de los cuadrados de los cateto: 20² + 21² = 400 + 441 = 841, y su raíz es 29 m.",
+  "distractores": {
+   "B": "Suma los catetos como si la figura fuera una línea recta.",
+   "C": "Calcula el área del triángulo en lugar del lado faltante.",
+   "D": "Duplica la hipotenusa."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(20,0))",
+   "sCA=Segment((0,21),(0,0))",
+   "sBC=Segment((20,0),(0,21))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "20 m"
+   ],
+   [
+    "sCA",
+    "21 m"
+   ],
+   [
+    "sBC",
+    "?"
+   ]
+  ],
+  "ventana": [
+   -2.8,
+   22.8,
+   -2.92,
+   23.92
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g9-01",
+  "grado": 9,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Medida que falta en el letrero",
+  "contexto": "Una empresa va a mandar a hacer un letrero con la forma de la figura; el diseñador entregó el dibujo con las medidas en metros para calcular el material y el costo del trabajo.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el cateto marcado con el signo de interrogación?",
+  "opciones": {
+   "B": "20",
+   "A": "10",
+   "C": "40",
+   "D": "400"
+  },
+  "clave_resp": "B",
+  "justificacion": "Por el teorema de Pitágoras, el cateto que falta es la raíz de la hipotenusa al cuadrado menos el cateto conocido: raíz de 25² − 15² = raíz de 625 − 225 = raíz de 400 = 20 m.",
+  "distractores": {
+   "A": "Resta los lados directamente en lugar de usar sus cuadrados.",
+   "C": "Suma la hipotenusa y el cateto.",
+   "D": "Se queda en la diferencia de cuadrados y no extrae la raíz."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(20,0))",
+   "sCA=Segment((0,15),(0,0))",
+   "sBC=Segment((20,0),(0,15))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "?"
+   ],
+   [
+    "sCA",
+    "15 m"
+   ],
+   [
+    "sBC",
+    "25 m"
+   ]
+  ],
+  "ventana": [
+   -2.8,
+   22.8,
+   -2.1999999999999997,
+   17.2
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g9-02",
+  "grado": 9,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Diagonal del salón",
+  "contexto": "En el colegio se va a instalar un nuevo piso en un salón cuya forma aparece en la figura; las medidas se tomaron con una cinta métrica y se expresan en metros para comprar el material exacto.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el lado marcado con el signo de interrogación?",
+  "opciones": {
+   "C": "17",
+   "A": "23",
+   "B": "60",
+   "D": "34"
+  },
+  "clave_resp": "C",
+  "justificacion": "Por el teorema de Pitágoras, la hipotenusa al cuadrado es la suma de los cuadrados de los cateto: 15² + 8² = 225 + 64 = 289, y su raíz es 17 m.",
+  "distractores": {
+   "A": "Suma los catetos como si la figura fuera una línea recta.",
+   "B": "Calcula el área del triángulo en lugar del lado faltante.",
+   "D": "Duplica la hipotenusa."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(15,0))",
+   "sCA=Segment((0,8),(0,0))",
+   "sBC=Segment((15,0),(0,8))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "15 m"
+   ],
+   [
+    "sCA",
+    "8 m"
+   ],
+   [
+    "sBC",
+    "?"
+   ]
+  ],
+  "ventana": [
+   -2.1999999999999997,
+   17.2,
+   -1.3599999999999999,
+   9.36
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g9-03",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Distancia faltante en la cancha",
+  "contexto": "En el barrio se adecuó una zona deportiva con la forma que muestra la figura; el comité necesita conocer sus medidas para calcular el material de la malla que se va a instalar.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el cateto marcado con el signo de interrogación?",
+  "opciones": {
+   "D": "12",
+   "A": "4",
+   "B": "36",
+   "C": "144"
+  },
+  "clave_resp": "D",
+  "justificacion": "Por el teorema de Pitágoras, el cateto que falta es la raíz de la hipotenusa al cuadrado menos el cateto conocido: raíz de 20² − 16² = raíz de 400 − 256 = raíz de 144 = 12 m.",
+  "distractores": {
+   "A": "Resta los lados directamente en lugar de usar sus cuadrados.",
+   "B": "Suma la hipotenusa y el cateto.",
+   "C": "Se queda en la diferencia de cuadrados y no extrae la raíz."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(12,0))",
+   "sCA=Segment((0,16),(0,0))",
+   "sBC=Segment((12,0),(0,16))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "?"
+   ],
+   [
+    "sCA",
+    "16 m"
+   ],
+   [
+    "sBC",
+    "20 m"
+   ]
+  ],
+  "ventana": [
+   -1.8399999999999999,
+   13.84,
+   -2.32,
+   18.32
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g9-04",
+  "grado": 9,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del jardín romboidal",
+  "contexto": "En el proyecto de jardinería escolar los estudiantes diseñaron un jardín con la forma de la figura y anotaron las medidas en metros para comprar abono y tierra en la ferretería.",
+  "enunciado": "¿Cuál es el área del rombo de la figura?",
+  "opciones": {
+   "A": "96",
+   "B": "192",
+   "C": "14",
+   "D": "28"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área del rombo es diagonal mayor por diagonal menor dividido entre dos: 16 × 12 ÷ 2 = 96 m².",
+  "distractores": {
+   "B": "Multiplica las diagonales y olvida dividir entre dos.",
+   "C": "Promedia las diagonales en lugar de multiplicarlas.",
+   "D": "Suma las diagonales como si fueran lados."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((-8,0),(0,6))",
+   "sBC=Segment((0,6),(8,0))",
+   "sCD=Segment((8,0),(0,-6))",
+   "sDA=Segment((0,-6),(-8,0))",
+   "sDiagMayor=Segment((-8,0),(8,0))",
+   "sDiagMenor=Segment((0,6),(0,-6))"
+  ],
+  "etiquetas": [
+   [
+    "sDiagMayor",
+    "16 m"
+   ],
+   [
+    "sDiagMenor",
+    "12 m"
+   ]
+  ],
+  "ventana": [
+   -10.32,
+   10.32,
+   -7.84,
+   7.84
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g9-05",
+  "grado": 9,
+  "dificultad": "alta",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la huerta trapezoidal",
+  "contexto": "Los estudiantes del grado once diseñaron una huerta con la forma de la figura y registraron cada medida en metros para repartir el terreno entre los grupos del proyecto ambiental.",
+  "enunciado": "¿Cuál es el área del trapecio de la figura?",
+  "opciones": {
+   "B": "87,5",
+   "A": "112",
+   "C": "24,5",
+   "D": "32"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área del trapecio es (base mayor + base menor) × altura ÷ 2 = (16 + 9) × 7 ÷ 2 = 87,5 m².",
+  "distractores": {
+   "A": "Multiplica solo la base mayor por la altura.",
+   "C": "Resta las bases en lugar de sumarlas.",
+   "D": "Suma las longitudes como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(16,0))",
+   "sBC=Segment((16,0),(12.5,7))",
+   "sCD=Segment((12.5,7),(3.5,7))",
+   "sDA=Segment((3.5,7),(0,0))",
+   "sAltura=Segment((3.5,7),(3.5,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "16 m"
+   ],
+   [
+    "sCD",
+    "9 m"
+   ],
+   [
+    "sAltura",
+    "7 m"
+   ]
+  ],
+  "ventana": [
+   -2.32,
+   18.32,
+   -1.24,
+   8.24
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g9-06",
+  "grado": 9,
+  "dificultad": "alta",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la zona de piscina",
+  "contexto": "En la unidad residencial se construirá una piscina infantil con la forma de la figura; el administrador necesita las medidas exactas, tomadas en metros, para cotizar los materiales.",
+  "enunciado": "¿Cuál es el área de la figura compuesta que aparece en el dibujo?",
+  "opciones": {
+   "C": "110",
+   "A": "140",
+   "B": "48",
+   "D": "170"
+  },
+  "clave_resp": "C",
+  "justificacion": "La figura se puede ver como un rectángulo de 14 × 10 = 140 m² al que se le quita el rectángulo de 6 × 5 = 30 m². El área es 140 − 30 = 110 m².",
+  "distractores": {
+   "A": "Calcula el área del rectángulo completo y no resta la parte faltante.",
+   "B": "Suma todas las longitudes rotuladas como si fuera un perímetro.",
+   "D": "Suma el área de la parte faltante en lugar de restarla."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "s1=Segment((0,0),(14,0))",
+   "s2=Segment((14,0),(14,5))",
+   "s3=Segment((14,5),(8,5))",
+   "s4=Segment((8,5),(8,10))",
+   "s5=Segment((8,10),(0,10))",
+   "s6=Segment((0,10),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "s1",
+    "14 m"
+   ],
+   [
+    "s2",
+    "5 m"
+   ],
+   [
+    "s3",
+    "6 m"
+   ],
+   [
+    "s4",
+    "5 m"
+   ],
+   [
+    "s5",
+    "8 m"
+   ],
+   [
+    "s6",
+    "10 m"
+   ]
+  ],
+  "ventana": [
+   -2.08,
+   16.08,
+   -1.6,
+   11.6
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g9-07",
+  "grado": 9,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Longitud del borde del ventanal circular",
+  "contexto": "Un vidriero debe reponer el vidrio de una ventana con la forma de la figura; el dueño de la casa tomó las medidas en metros y las anotó sobre el dibujo para evitar errores en el pedido.",
+  "enunciado": "¿Cuál es la longitud de la circunferencia de la figura? (usa π = 3,14)",
+  "opciones": {
+   "D": "75,36",
+   "A": "452,16",
+   "B": "37,68",
+   "C": "904,32"
+  },
+  "clave_resp": "D",
+  "justificacion": "La longitud de la circunferencia es 2 × π × r = 2 × 3,14 × 12 = 75,36 m.",
+  "distractores": {
+   "A": "Confunde el área con el perímetro o el radio.",
+   "B": "Usa el radio sin elevarlo al cuadrado.",
+   "C": "Aplica la fórmula del otro cálculo (área por perímetro)."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "M=(0,0)",
+   "c=Circle(M,12)",
+   "sRadio=Segment(M,(12,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "r = 12 m"
+   ]
+  ],
+  "ventana": [
+   -15.28,
+   15.28,
+   -15.28,
+   15.28
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g9-08",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la pieza en forma de paralelogramo",
+  "contexto": "En el taller de costura se va a cortar una pieza de tela con la forma de la figura; la modista anotó en metros cada medida para calcular cuánta tela necesita comprar.",
+  "enunciado": "¿Cuál es el área del paralelogramo de la figura?",
+  "opciones": {
+   "A": "120",
+   "B": "60",
+   "C": "23",
+   "D": "195"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área del paralelogramo es base por altura: 15 × 8 = 120 m². La altura es el segmento punteado, no el lado inclinado.",
+  "distractores": {
+   "B": "Usa el lado inclinado como altura o divide entre dos.",
+   "C": "Suma longitudes en lugar de multiplicar base por altura.",
+   "D": "Combina medidas que no corresponden a la fórmula."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(15,0))",
+   "sBC=Segment((15,0),(20,8))",
+   "sCD=Segment((20,8),(5,8))",
+   "sDA=Segment((5,8),(0,0))",
+   "sAltura=Segment((5,8),(5,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "15 m"
+   ],
+   [
+    "sAltura",
+    "8 m"
+   ]
+  ],
+  "ventana": [
+   -2.8,
+   22.8,
+   -1.3599999999999999,
+   9.36
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g9-09",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del azulejo triangular",
+  "contexto": "En la remodelación del baño se van a cortar azulejos con la forma de la figura; el maestro anotó las medidas en metros para calcular la cantidad exacta de material.",
+  "enunciado": "¿Cuál es el área del triángulo de la figura?",
+  "opciones": {
+   "B": "81",
+   "A": "162",
+   "C": "27",
+   "D": "54"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área de un triángulo es base por altura dividido entre dos: 18 × 9 ÷ 2 = 81 m². La altura está marcada con línea punteada en la figura.",
+  "distractores": {
+   "A": "Calcula base por altura y olvida dividir entre dos.",
+   "C": "Suma la base y la altura en lugar de multiplicarlas.",
+   "D": "Divide entre tres en lugar de entre dos."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(18,0))",
+   "sBC=Segment((18,0),(6.3,9))",
+   "sCA=Segment((6.3,9),(0,0))",
+   "sAltura=Segment((6.3,9),(6.3,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "18 m"
+   ],
+   [
+    "sAltura",
+    "9 m"
+   ]
+  ],
+  "ventana": [
+   -2.56,
+   20.56,
+   -1.48,
+   10.48
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g9-10",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la piscina circular",
+  "contexto": "En la unidad residencial se construirá una piscina infantil con la forma de la figura; el administrador necesita las medidas exactas, tomadas en metros, para cotizar los materiales.",
+  "enunciado": "¿Cuál es el área del círculo de la figura? (usa π = 3,14)",
+  "opciones": {
+   "C": "254,34",
+   "A": "56,52",
+   "B": "28,26",
+   "D": "127,17"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área del círculo es π × r² = 3,14 × 9² = 3,14 × 81 = 254,34 m².",
+  "distractores": {
+   "A": "Confunde el área con el perímetro o el radio.",
+   "B": "Usa el radio sin elevarlo al cuadrado.",
+   "D": "Aplica la fórmula del otro cálculo (área por perímetro)."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "M=(0,0)",
+   "c=Circle(M,9)",
+   "sRadio=Segment(M,(9,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "r = 9 m"
+   ]
+  ],
+  "ventana": [
+   -11.56,
+   11.56,
+   -11.56,
+   11.56
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g10-01",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del terreno trapezoidal",
+  "contexto": "Una familia quiere cercar y sembrar un terreno cuya forma se muestra en la figura; todas las medidas están dadas en metros y corresponden a lo que midieron con cinta métrica en el lote.",
+  "enunciado": "¿Cuál es el área del trapecio de la figura?",
+  "opciones": {
+   "D": "144",
+   "A": "180",
+   "B": "36",
+   "C": "41"
+  },
+  "clave_resp": "D",
+  "justificacion": "El área del trapecio es (base mayor + base menor) × altura ÷ 2 = (20 + 12) × 9 ÷ 2 = 144 m².",
+  "distractores": {
+   "A": "Multiplica solo la base mayor por la altura.",
+   "B": "Resta las bases en lugar de sumarlas.",
+   "C": "Suma las longitudes como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(20,0))",
+   "sBC=Segment((20,0),(16,9))",
+   "sCD=Segment((16,9),(4,9))",
+   "sDA=Segment((4,9),(0,0))",
+   "sAltura=Segment((4,9),(4,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "20 m"
+   ],
+   [
+    "sCD",
+    "12 m"
+   ],
+   [
+    "sAltura",
+    "9 m"
+   ]
+  ],
+  "ventana": [
+   -2.8,
+   22.8,
+   -1.48,
+   10.48
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g10-02",
+  "grado": 10,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del salón en L",
+  "contexto": "En el colegio se va a instalar un nuevo piso en un salón cuya forma aparece en la figura; las medidas se tomaron con una cinta métrica y se expresan en metros para comprar el material exacto.",
+  "enunciado": "¿Cuál es el área de la figura compuesta que aparece en el dibujo?",
+  "opciones": {
+   "A": "157",
+   "B": "192",
+   "C": "56",
+   "D": "227"
+  },
+  "clave_resp": "A",
+  "justificacion": "La figura se puede ver como un rectángulo de 16 × 12 = 192 m² al que se le quita el rectángulo de 7 × 5 = 35 m². El área es 192 − 35 = 157 m².",
+  "distractores": {
+   "B": "Calcula el área del rectángulo completo y no resta la parte faltante.",
+   "C": "Suma todas las longitudes rotuladas como si fuera un perímetro.",
+   "D": "Suma el área de la parte faltante en lugar de restarla."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "s1=Segment((0,0),(16,0))",
+   "s2=Segment((16,0),(16,7))",
+   "s3=Segment((16,7),(9,7))",
+   "s4=Segment((9,7),(9,12))",
+   "s5=Segment((9,12),(0,12))",
+   "s6=Segment((0,12),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "s1",
+    "16 m"
+   ],
+   [
+    "s2",
+    "7 m"
+   ],
+   [
+    "s3",
+    "7 m"
+   ],
+   [
+    "s4",
+    "5 m"
+   ],
+   [
+    "s5",
+    "9 m"
+   ],
+   [
+    "s6",
+    "12 m"
+   ]
+  ],
+  "ventana": [
+   -2.32,
+   18.32,
+   -1.8399999999999999,
+   13.84
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g10-03",
+  "grado": 10,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Diagonal de la cancha",
+  "contexto": "En el barrio se adecuó una zona deportiva con la forma que muestra la figura; el comité necesita conocer sus medidas para calcular el material de la malla que se va a instalar.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el lado marcado con el signo de interrogación?",
+  "opciones": {
+   "B": "20",
+   "A": "28",
+   "C": "96",
+   "D": "40"
+  },
+  "clave_resp": "B",
+  "justificacion": "Por el teorema de Pitágoras, la hipotenusa al cuadrado es la suma de los cuadrados de los cateto: 12² + 16² = 144 + 256 = 400, y su raíz es 20 m.",
+  "distractores": {
+   "A": "Suma los catetos como si la figura fuera una línea recta.",
+   "C": "Calcula el área del triángulo en lugar del lado faltante.",
+   "D": "Duplica la hipotenusa."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(12,0))",
+   "sCA=Segment((0,16),(0,0))",
+   "sBC=Segment((12,0),(0,16))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "12 m"
+   ],
+   [
+    "sCA",
+    "16 m"
+   ],
+   [
+    "sBC",
+    "?"
+   ]
+  ],
+  "ventana": [
+   -1.8399999999999999,
+   13.84,
+   -2.32,
+   18.32
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g10-04",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del letrero romboidal",
+  "contexto": "Una empresa va a mandar a hacer un letrero con la forma de la figura; el diseñador entregó el dibujo con las medidas en metros para calcular el material y el costo del trabajo.",
+  "enunciado": "¿Cuál es el área del rombo de la figura?",
+  "opciones": {
+   "C": "126",
+   "A": "252",
+   "B": "16",
+   "D": "32"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área del rombo es diagonal mayor por diagonal menor dividido entre dos: 18 × 14 ÷ 2 = 126 m².",
+  "distractores": {
+   "A": "Multiplica las diagonales y olvida dividir entre dos.",
+   "B": "Promedia las diagonales en lugar de multiplicarlas.",
+   "D": "Suma las diagonales como si fueran lados."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((-9,0),(0,7))",
+   "sBC=Segment((0,7),(9,0))",
+   "sCD=Segment((9,0),(0,-7))",
+   "sDA=Segment((0,-7),(-9,0))",
+   "sDiagMayor=Segment((-9,0),(9,0))",
+   "sDiagMenor=Segment((0,7),(0,-7))"
+  ],
+  "etiquetas": [
+   [
+    "sDiagMayor",
+    "18 m"
+   ],
+   [
+    "sDiagMenor",
+    "14 m"
+   ]
+  ],
+  "ventana": [
+   -11.56,
+   11.56,
+   -9.08,
+   9.08
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g10-05",
+  "grado": 10,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Perímetro de la huerta en forma de paralelogramo",
+  "contexto": "Los estudiantes del grado once diseñaron una huerta con la forma de la figura y registraron cada medida en metros para repartir el terreno entre los grupos del proyecto ambiental.",
+  "enunciado": "¿Cuál es el perímetro del paralelogramo de la figura?",
+  "opciones": {
+   "D": "59,32",
+   "A": "180",
+   "B": "46",
+   "C": "38"
+  },
+  "clave_resp": "D",
+  "justificacion": "Cada lado inclinado mide 11,66 m. El perímetro es 18 + 11,66 + 18 + 11,66 = 59,32 m.",
+  "distractores": {
+   "A": "Usa el lado inclinado como altura o divide entre dos.",
+   "B": "Suma longitudes en lugar de multiplicar base por altura.",
+   "C": "Combina medidas que no corresponden a la fórmula."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(18,0))",
+   "sBC=Segment((18,0),(24,10))",
+   "sCD=Segment((24,10),(6,10))",
+   "sDA=Segment((6,10),(0,0))",
+   "sAltura=Segment((6,10),(6,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "18 m"
+   ],
+   [
+    "sAltura",
+    "10 m"
+   ]
+  ],
+  "ventana": [
+   -3.28,
+   27.28,
+   -1.6,
+   11.6
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g10-06",
+  "grado": 10,
+  "dificultad": "alta",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del azulejo circular",
+  "contexto": "En la remodelación del baño se van a cortar azulejos con la forma de la figura; el maestro anotó las medidas en metros para calcular la cantidad exacta de material.",
+  "enunciado": "¿Cuál es el área del círculo de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "452,16",
+   "B": "75,36",
+   "C": "37,68",
+   "D": "226,08"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área del círculo es π × r² = 3,14 × 12² = 3,14 × 144 = 452,16 m².",
+  "distractores": {
+   "B": "Confunde el área con el perímetro o el radio.",
+   "C": "Usa el radio sin elevarlo al cuadrado.",
+   "D": "Aplica la fórmula del otro cálculo (área por perímetro)."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "M=(0,0)",
+   "c=Circle(M,12)",
+   "sRadio=Segment(M,(12,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "r = 12 m"
+   ]
+  ],
+  "ventana": [
+   -15.28,
+   15.28,
+   -15.28,
+   15.28
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g10-07",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la pieza triangular",
+  "contexto": "En el taller de costura se va a cortar una pieza de tela con la forma de la figura; la modista anotó en metros cada medida para calcular cuánta tela necesita comprar.",
+  "enunciado": "¿Cuál es el área del triángulo de la figura?",
+  "opciones": {
+   "B": "110",
+   "A": "220",
+   "C": "31",
+   "D": "73,33"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área de un triángulo es base por altura dividido entre dos: 20 × 11 ÷ 2 = 110 m². La altura está marcada con línea punteada en la figura.",
+  "distractores": {
+   "A": "Calcula base por altura y olvida dividir entre dos.",
+   "C": "Suma la base y la altura en lugar de multiplicarlas.",
+   "D": "Divide entre tres en lugar de entre dos."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(20,0))",
+   "sBC=Segment((20,0),(7,11))",
+   "sCA=Segment((7,11),(0,0))",
+   "sAltura=Segment((7,11),(7,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "20 m"
+   ],
+   [
+    "sAltura",
+    "11 m"
+   ]
+  ],
+  "ventana": [
+   -2.8,
+   22.8,
+   -1.7199999999999998,
+   12.719999999999999
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g10-08",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del jardín trapezoidal",
+  "contexto": "En el proyecto de jardinería escolar los estudiantes diseñaron un jardín con la forma de la figura y anotaron las medidas en metros para comprar abono y tierra en la ferretería.",
+  "enunciado": "¿Cuál es el área del trapecio de la figura?",
+  "opciones": {
+   "C": "112",
+   "A": "144",
+   "B": "32",
+   "D": "36"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área del trapecio es (base mayor + base menor) × altura ÷ 2 = (18 + 10) × 8 ÷ 2 = 112 m².",
+  "distractores": {
+   "A": "Multiplica solo la base mayor por la altura.",
+   "B": "Resta las bases en lugar de sumarlas.",
+   "D": "Suma las longitudes como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(18,0))",
+   "sBC=Segment((18,0),(14,8))",
+   "sCD=Segment((14,8),(4,8))",
+   "sDA=Segment((4,8),(0,0))",
+   "sAltura=Segment((4,8),(4,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "18 m"
+   ],
+   [
+    "sCD",
+    "10 m"
+   ],
+   [
+    "sAltura",
+    "8 m"
+   ]
+  ],
+  "ventana": [
+   -2.56,
+   20.56,
+   -1.3599999999999999,
+   9.36
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g10-09",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Medida faltante del ventanal",
+  "contexto": "Un vidriero debe reponer el vidrio de una ventana con la forma de la figura; el dueño de la casa tomó las medidas en metros y las anotó sobre el dibujo para evitar errores en el pedido.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el cateto marcado con el signo de interrogación?",
+  "opciones": {
+   "D": "16",
+   "A": "8",
+   "B": "32",
+   "C": "256"
+  },
+  "clave_resp": "D",
+  "justificacion": "Por el teorema de Pitágoras, el cateto que falta es la raíz de la hipotenusa al cuadrado menos el cateto conocido: raíz de 20² − 12² = raíz de 400 − 144 = raíz de 256 = 16 m.",
+  "distractores": {
+   "A": "Resta los lados directamente en lugar de usar sus cuadrados.",
+   "B": "Suma la hipotenusa y el cateto.",
+   "C": "Se queda en la diferencia de cuadrados y no extrae la raíz."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(16,0))",
+   "sCA=Segment((0,12),(0,0))",
+   "sBC=Segment((16,0),(0,12))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "?"
+   ],
+   [
+    "sCA",
+    "12 m"
+   ],
+   [
+    "sBC",
+    "20 m"
+   ]
+  ],
+  "ventana": [
+   -2.32,
+   18.32,
+   -1.8399999999999999,
+   13.84
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g10-10",
+  "grado": 10,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Diagonal mayor de la zona deportiva",
+  "contexto": "En el barrio se adecuó una zona deportiva con la forma que muestra la figura; el comité necesita conocer sus medidas para calcular el material de la malla que se va a instalar.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el lado marcado con el signo de interrogación?",
+  "opciones": {
+   "A": "25",
+   "B": "35",
+   "C": "150",
+   "D": "50"
+  },
+  "clave_resp": "A",
+  "justificacion": "Por el teorema de Pitágoras, la hipotenusa al cuadrado es la suma de los cuadrados de los cateto: 15² + 20² = 225 + 400 = 625, y su raíz es 25 m.",
+  "distractores": {
+   "B": "Suma los catetos como si la figura fuera una línea recta.",
+   "C": "Calcula el área del triángulo en lugar del lado faltante.",
+   "D": "Duplica la hipotenusa."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(15,0))",
+   "sCA=Segment((0,20),(0,0))",
+   "sBC=Segment((15,0),(0,20))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "15 m"
+   ],
+   [
+    "sCA",
+    "20 m"
+   ],
+   [
+    "sBC",
+    "?"
+   ]
+  ],
+  "ventana": [
+   -2.1999999999999997,
+   17.2,
+   -2.8,
+   22.8
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g11-01",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Lado faltante del terreno",
+  "contexto": "Una familia quiere cercar y sembrar un terreno cuya forma se muestra en la figura; todas las medidas están dadas en metros y corresponden a lo que midieron con cinta métrica en el lote.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el cateto marcado con el signo de interrogación?",
+  "opciones": {
+   "B": "21",
+   "A": "9",
+   "C": "49",
+   "D": "441"
+  },
+  "clave_resp": "B",
+  "justificacion": "Por el teorema de Pitágoras, el cateto que falta es la raíz de la hipotenusa al cuadrado menos el cateto conocido: raíz de 29² − 20² = raíz de 841 − 400 = raíz de 441 = 21 m.",
+  "distractores": {
+   "A": "Resta los lados directamente en lugar de usar sus cuadrados.",
+   "C": "Suma la hipotenusa y el cateto.",
+   "D": "Se queda en la diferencia de cuadrados y no extrae la raíz."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(21,0))",
+   "sCA=Segment((0,20),(0,0))",
+   "sBC=Segment((21,0),(0,20))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "?"
+   ],
+   [
+    "sCA",
+    "20 m"
+   ],
+   [
+    "sBC",
+    "29 m"
+   ]
+  ],
+  "ventana": [
+   -2.92,
+   23.92,
+   -2.8,
+   22.8
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g11-02",
+  "grado": 11,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del letrero en forma de rombo",
+  "contexto": "Una empresa va a mandar a hacer un letrero con la forma de la figura; el diseñador entregó el dibujo con las medidas en metros para calcular el material y el costo del trabajo.",
+  "enunciado": "¿Cuál es el área del rombo de la figura?",
+  "opciones": {
+   "C": "150",
+   "A": "300",
+   "B": "17,5",
+   "D": "35"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área del rombo es diagonal mayor por diagonal menor dividido entre dos: 20 × 15 ÷ 2 = 150 m².",
+  "distractores": {
+   "A": "Multiplica las diagonales y olvida dividir entre dos.",
+   "B": "Promedia las diagonales en lugar de multiplicarlas.",
+   "D": "Suma las diagonales como si fueran lados."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((-10,0),(0,7.5))",
+   "sBC=Segment((0,7.5),(10,0))",
+   "sCD=Segment((10,0),(0,-7.5))",
+   "sDA=Segment((0,-7.5),(-10,0))",
+   "sDiagMayor=Segment((-10,0),(10,0))",
+   "sDiagMenor=Segment((0,7.5),(0,-7.5))"
+  ],
+  "etiquetas": [
+   [
+    "sDiagMayor",
+    "20 m"
+   ],
+   [
+    "sDiagMenor",
+    "15 m"
+   ]
+  ],
+  "ventana": [
+   -12.8,
+   12.8,
+   -9.7,
+   9.7
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g11-03",
+  "grado": 11,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la huerta trapezoidal",
+  "contexto": "Los estudiantes del grado once diseñaron una huerta con la forma de la figura y registraron cada medida en metros para repartir el terreno entre los grupos del proyecto ambiental.",
+  "enunciado": "¿Cuál es el área del trapecio de la figura?",
+  "opciones": {
+   "D": "190",
+   "A": "240",
+   "B": "50",
+   "C": "48"
+  },
+  "clave_resp": "D",
+  "justificacion": "El área del trapecio es (base mayor + base menor) × altura ÷ 2 = (24 + 14) × 10 ÷ 2 = 190 m².",
+  "distractores": {
+   "A": "Multiplica solo la base mayor por la altura.",
+   "B": "Resta las bases en lugar de sumarlas.",
+   "C": "Suma las longitudes como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(24,0))",
+   "sBC=Segment((24,0),(19,10))",
+   "sCD=Segment((19,10),(5,10))",
+   "sDA=Segment((5,10),(0,0))",
+   "sAltura=Segment((5,10),(5,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "24 m"
+   ],
+   [
+    "sCD",
+    "14 m"
+   ],
+   [
+    "sAltura",
+    "10 m"
+   ]
+  ],
+  "ventana": [
+   -3.28,
+   27.28,
+   -1.6,
+   11.6
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g11-04",
+  "grado": 11,
+  "dificultad": "alta",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del salón compuesto",
+  "contexto": "En el colegio se va a instalar un nuevo piso en un salón cuya forma aparece en la figura; las medidas se tomaron con una cinta métrica y se expresan en metros para comprar el material exacto.",
+  "enunciado": "¿Cuál es el área de la figura compuesta que aparece en el dibujo?",
+  "opciones": {
+   "A": "204",
+   "B": "252",
+   "C": "64",
+   "D": "300"
+  },
+  "clave_resp": "A",
+  "justificacion": "La figura se puede ver como un rectángulo de 18 × 14 = 252 m² al que se le quita el rectángulo de 8 × 6 = 48 m². El área es 252 − 48 = 204 m².",
+  "distractores": {
+   "B": "Calcula el área del rectángulo completo y no resta la parte faltante.",
+   "C": "Suma todas las longitudes rotuladas como si fuera un perímetro.",
+   "D": "Suma el área de la parte faltante en lugar de restarla."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "s1=Segment((0,0),(18,0))",
+   "s2=Segment((18,0),(18,8))",
+   "s3=Segment((18,8),(10,8))",
+   "s4=Segment((10,8),(10,14))",
+   "s5=Segment((10,14),(0,14))",
+   "s6=Segment((0,14),(0,0))"
+  ],
+  "etiquetas": [
+   [
+    "s1",
+    "18 m"
+   ],
+   [
+    "s2",
+    "8 m"
+   ],
+   [
+    "s3",
+    "8 m"
+   ],
+   [
+    "s4",
+    "6 m"
+   ],
+   [
+    "s5",
+    "10 m"
+   ],
+   [
+    "s6",
+    "14 m"
+   ]
+  ],
+  "ventana": [
+   -2.56,
+   20.56,
+   -2.08,
+   16.08
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g11-05",
+  "grado": 11,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la piscina circular",
+  "contexto": "En la unidad residencial se construirá una piscina infantil con la forma de la figura; el administrador necesita las medidas exactas, tomadas en metros, para cotizar los materiales.",
+  "enunciado": "¿Cuál es el área del círculo de la figura? (usa π = 3,14)",
+  "opciones": {
+   "B": "615,44",
+   "A": "87,92",
+   "C": "43,96",
+   "D": "307,72"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área del círculo es π × r² = 3,14 × 14² = 3,14 × 196 = 615,44 m².",
+  "distractores": {
+   "A": "Confunde el área con el perímetro o el radio.",
+   "C": "Usa el radio sin elevarlo al cuadrado.",
+   "D": "Aplica la fórmula del otro cálculo (área por perímetro)."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "M=(0,0)",
+   "c=Circle(M,14)",
+   "sRadio=Segment(M,(14,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "r = 14 m"
+   ]
+  ],
+  "ventana": [
+   -17.759999999999998,
+   17.759999999999998,
+   -17.759999999999998,
+   17.759999999999998
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g11-06",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área de la pieza en forma de paralelogramo",
+  "contexto": "En el taller de costura se va a cortar una pieza de tela con la forma de la figura; la modista anotó en metros cada medida para calcular cuánta tela necesita comprar.",
+  "enunciado": "¿Cuál es el área del paralelogramo de la figura?",
+  "opciones": {
+   "C": "240",
+   "A": "120",
+   "B": "32",
+   "D": "380"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área del paralelogramo es base por altura: 20 × 12 = 240 m². La altura es el segmento punteado, no el lado inclinado.",
+  "distractores": {
+   "A": "Usa el lado inclinado como altura o divide entre dos.",
+   "B": "Suma longitudes en lugar de multiplicar base por altura.",
+   "D": "Combina medidas que no corresponden a la fórmula."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(20,0))",
+   "sBC=Segment((20,0),(27,12))",
+   "sCD=Segment((27,12),(7,12))",
+   "sDA=Segment((7,12),(0,0))",
+   "sAltura=Segment((7,12),(7,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "20 m"
+   ],
+   [
+    "sAltura",
+    "12 m"
+   ]
+  ],
+  "ventana": [
+   -3.6399999999999997,
+   30.64,
+   -1.8399999999999999,
+   13.84
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g11-07",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del azulejo triangular",
+  "contexto": "En la remodelación del baño se van a cortar azulejos con la forma de la figura; el maestro anotó las medidas en metros para calcular la cantidad exacta de material.",
+  "enunciado": "¿Cuál es el área del triángulo de la figura?",
+  "opciones": {
+   "D": "156",
+   "A": "312",
+   "B": "37",
+   "C": "104"
+  },
+  "clave_resp": "D",
+  "justificacion": "El área de un triángulo es base por altura dividido entre dos: 24 × 13 ÷ 2 = 156 m². La altura está marcada con línea punteada en la figura.",
+  "distractores": {
+   "A": "Calcula base por altura y olvida dividir entre dos.",
+   "B": "Suma la base y la altura en lugar de multiplicarlas.",
+   "C": "Divide entre tres en lugar de entre dos."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "sAB=Segment((0,0),(24,0))",
+   "sBC=Segment((24,0),(8.4,13))",
+   "sCA=Segment((8.4,13),(0,0))",
+   "sAltura=Segment((8.4,13),(8.4,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "24 m"
+   ],
+   [
+    "sAltura",
+    "13 m"
+   ]
+  ],
+  "ventana": [
+   -3.28,
+   27.28,
+   -1.96,
+   14.96
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g11-08",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área del jardín trapezoidal",
+  "contexto": "En el proyecto de jardinería escolar los estudiantes diseñaron un jardín con la forma de la figura y anotaron las medidas en metros para comprar abono y tierra en la ferretería.",
+  "enunciado": "¿Cuál es el área del trapecio de la figura?",
+  "opciones": {
+   "A": "153",
+   "B": "198",
+   "C": "45",
+   "D": "43"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área del trapecio es (base mayor + base menor) × altura ÷ 2 = (22 + 12) × 9 ÷ 2 = 153 m².",
+  "distractores": {
+   "B": "Multiplica solo la base mayor por la altura.",
+   "C": "Resta las bases en lugar de sumarlas.",
+   "D": "Suma las longitudes como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(22,0))",
+   "sBC=Segment((22,0),(17,9))",
+   "sCD=Segment((17,9),(5,9))",
+   "sDA=Segment((5,9),(0,0))",
+   "sAltura=Segment((5,9),(5,0))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "22 m"
+   ],
+   [
+    "sCD",
+    "12 m"
+   ],
+   [
+    "sAltura",
+    "9 m"
+   ]
+  ],
+  "ventana": [
+   -3.0399999999999996,
+   25.04,
+   -1.48,
+   10.48
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g11-09",
+  "grado": 11,
+  "dificultad": "alta",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Diagonal del ventanal",
+  "contexto": "Un vidriero debe reponer el vidrio de una ventana con la forma de la figura; el dueño de la casa tomó las medidas en metros y las anotó sobre el dibujo para evitar errores en el pedido.",
+  "enunciado": "El triángulo de la figura es rectángulo. ¿Cuánto mide el lado marcado con el signo de interrogación?",
+  "opciones": {
+   "B": "35",
+   "A": "49",
+   "C": "294",
+   "D": "70"
+  },
+  "clave_resp": "B",
+  "justificacion": "Por el teorema de Pitágoras, la hipotenusa al cuadrado es la suma de los cuadrados de los cateto: 21² + 28² = 441 + 784 = 1225, y su raíz es 35 m.",
+  "distractores": {
+   "A": "Suma los catetos como si la figura fuera una línea recta.",
+   "C": "Calcula el área del triángulo en lugar del lado faltante.",
+   "D": "Duplica la hipotenusa."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "sAB=Segment((0,0),(21,0))",
+   "sCA=Segment((0,28),(0,0))",
+   "sBC=Segment((21,0),(0,28))"
+  ],
+  "etiquetas": [
+   [
+    "sAB",
+    "21 m"
+   ],
+   [
+    "sCA",
+    "28 m"
+   ],
+   [
+    "sBC",
+    "?"
+   ]
+  ],
+  "ventana": [
+   -2.92,
+   23.92,
+   -3.76,
+   31.759999999999998
+  ],
+  "cuadrado": true,
+  "modo": "figura",
+  "clave": "sit-math-fig-g11-10",
+  "grado": 11,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ }
+]

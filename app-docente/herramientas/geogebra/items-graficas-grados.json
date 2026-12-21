@@ -1,0 +1,3565 @@
+[
+ {
+  "titulo": "Ubicar la casa de un compañero",
+  "contexto": "En una salida pedagógica por el barrio los estudiantes ubicaron en un plano cartesiano la casa de cada compañero y la tienda de hidratación, con el fin de organizar el recorrido.",
+  "enunciado": "Observa los puntos ubicados en el plano cartesiano. ¿Cuál de ellos está en la posición (2, 1)?",
+  "opciones": {
+   "A": "El punto P",
+   "B": "El punto Q",
+   "C": "El punto R",
+   "D": "El punto S"
+  },
+  "clave_resp": "B",
+  "justificacion": "El punto Q tiene coordenada horizontal 2 y coordenada vertical 1, es decir, está en (2, 1). Los demás puntos tienen coordenadas diferentes y por eso no coinciden con la posición pedida.",
+  "distractores": {
+   "A": "Se queda con el punto P, que está en (1, 4): invierte o cambia una de las dos coordenadas.",
+   "C": "Se queda con el punto R, que está en (3, 3): invierte o cambia una de las dos coordenadas.",
+   "D": "Se queda con el punto S, que está en (4, 2): invierte o cambia una de las dos coordenadas."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "geometria",
+  "contenido": "Sistemas de coordenadas cartesianas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "P=(1,4)",
+   "Q=(2,1)",
+   "R=(3,3)",
+   "S=(4,2)"
+  ],
+  "estilo": {
+   "color": {
+    "P": [
+     200,
+     30,
+     60
+    ],
+    "Q": [
+     200,
+     30,
+     60
+    ],
+    "R": [
+     200,
+     30,
+     60
+    ],
+    "S": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {},
+   "punto": {
+    "P": 6,
+    "Q": 6,
+    "R": 6,
+    "S": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -0.19999999999999996,
+   5.2,
+   -0.19999999999999996,
+   5.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g5-01",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "1",
+  "proporcion": 1.0
+ },
+ {
+  "titulo": "Localizar la tienda del barrio",
+  "contexto": "En la clase de educación física los estudiantes dibujaron la cancha en un plano cartesiano, tomando como unidad un metro, para calcular recorridos y distancias entre puntos de referencia.",
+  "enunciado": "Observa los puntos ubicados en el plano cartesiano. ¿Cuál de ellos está en la posición (3, 1)?",
+  "opciones": {
+   "A": "El punto A",
+   "B": "El punto B",
+   "C": "El punto C",
+   "D": "El punto D"
+  },
+  "clave_resp": "C",
+  "justificacion": "El punto C tiene coordenada horizontal 3 y coordenada vertical 1, es decir, está en (3, 1). Los demás puntos tienen coordenadas diferentes y por eso no coinciden con la posición pedida.",
+  "distractores": {
+   "A": "Se queda con el punto A, que está en (0, 2): invierte o cambia una de las dos coordenadas.",
+   "B": "Se queda con el punto B, que está en (1, 0): invierte o cambia una de las dos coordenadas.",
+   "D": "Se queda con el punto D, que está en (2, 3): invierte o cambia una de las dos coordenadas."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "geometria",
+  "contenido": "Sistemas de coordenadas cartesianas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(0,2)",
+   "B=(1,0)",
+   "C=(3,1)",
+   "D=(2,3)"
+  ],
+  "estilo": {
+   "color": {
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ],
+    "C": [
+     200,
+     30,
+     60
+    ],
+    "D": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {},
+   "punto": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   4.2,
+   -1.2,
+   4.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g5-02",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "1",
+  "proporcion": 1.0
+ },
+ {
+  "titulo": "Ahorro semanal",
+  "contexto": "Una estudiante de grado quinto guarda cada semana una cantidad fija de dinero en su alcancía y registró en un plano cartesiano cuánto tenía acumulado después de varias semanas.",
+  "enunciado": "Según la recta de la gráfica, ¿cuántos unidades monetarias corresponden a x = 4?",
+  "opciones": {
+   "A": "12",
+   "B": "14",
+   "C": "10",
+   "D": "15"
+  },
+  "clave_resp": "A",
+  "justificacion": "En la gráfica, cuando x = 4 la recta está a la altura y = 12, porque 3 × 4 + 0 = 12. Ese es el valor que se lee en el eje vertical.",
+  "distractores": {
+   "B": "Suma dos unidades por error de lectura sobre el eje vertical.",
+   "C": "Suma la pendiente en lugar de multiplicarla por el valor de x.",
+   "D": "Resta la pendiente cuando la recta es creciente."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=3x+0"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   5.2,
+   -1.2,
+   13.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g5-03",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "1",
+  "proporcion": 2.25
+ },
+ {
+  "titulo": "Litros consumidos",
+  "contexto": "En una vivienda de Bucaramanga la familia anotó durante varias semanas el consumo de agua de la factura para revisar sus hábitos y reducir el gasto del próximo semestre.",
+  "enunciado": "Según la recta de la gráfica, ¿cuántos litros corresponden a x = 5?",
+  "opciones": {
+   "A": "7",
+   "B": "9",
+   "C": "5",
+   "D": "8"
+  },
+  "clave_resp": "A",
+  "justificacion": "En la gráfica, cuando x = 5 la recta está a la altura y = 7, porque 1 × 5 + 2 = 7. Ese es el valor que se lee en el eje vertical.",
+  "distractores": {
+   "B": "Suma dos unidades por error de lectura sobre el eje vertical.",
+   "C": "Suma la pendiente en lugar de multiplicarla por el valor de x.",
+   "D": "Resta la pendiente cuando la recta es creciente."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=1x+2"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   6.2,
+   0.8,
+   8.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g5-04",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "1",
+  "proporcion": 1.0
+ },
+ {
+  "titulo": "Ubicar el puesto de comidas",
+  "contexto": "En la feria de ciencias un equipo representó con rectas las ganancias de dos puestos de comida y discutieron qué significa que las rectas no se crucen en el plano.",
+  "enunciado": "Observa los puntos ubicados en el plano cartesiano. ¿Cuál de ellos está en la posición (4, 3)?",
+  "opciones": {
+   "A": "El punto M",
+   "B": "El punto N",
+   "C": "El punto O",
+   "D": "El punto P"
+  },
+  "clave_resp": "C",
+  "justificacion": "El punto O tiene coordenada horizontal 4 y coordenada vertical 3, es decir, está en (4, 3). Los demás puntos tienen coordenadas diferentes y por eso no coinciden con la posición pedida.",
+  "distractores": {
+   "A": "Se queda con el punto M, que está en (1, 1): invierte o cambia una de las dos coordenadas.",
+   "B": "Se queda con el punto N, que está en (2, 4): invierte o cambia una de las dos coordenadas.",
+   "D": "Se queda con el punto P, que está en (5, 0): invierte o cambia una de las dos coordenadas."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "geometria",
+  "contenido": "Sistemas de coordenadas cartesianas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "M=(1,1)",
+   "N=(2,4)",
+   "O=(4,3)",
+   "P=(5,0)"
+  ],
+  "estilo": {
+   "color": {
+    "M": [
+     200,
+     30,
+     60
+    ],
+    "N": [
+     200,
+     30,
+     60
+    ],
+    "O": [
+     200,
+     30,
+     60
+    ],
+    "P": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {},
+   "punto": {
+    "M": 6,
+    "N": 6,
+    "O": 6,
+    "P": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -0.19999999999999996,
+   6.2,
+   -1.2,
+   5.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g5-05",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "1",
+  "proporcion": 1.0
+ },
+ {
+  "titulo": "Precio total",
+  "contexto": "En la tienda del barrio la dueña registró el precio de varios productos según la cantidad comprada para explicar a sus clientes cómo cambia el total y evitar confusiones en el cobro.",
+  "enunciado": "Según la recta de la gráfica, ¿cuántos pesos corresponden a x = 4?",
+  "opciones": {
+   "A": "8",
+   "B": "10",
+   "C": "6",
+   "D": "9"
+  },
+  "clave_resp": "A",
+  "justificacion": "En la gráfica, cuando x = 4 la recta está a la altura y = 8, porque 2 × 4 + 0 = 8. Ese es el valor que se lee en el eje vertical.",
+  "distractores": {
+   "B": "Suma dos unidades por error de lectura sobre el eje vertical.",
+   "C": "Suma la pendiente en lugar de multiplicarla por el valor de x.",
+   "D": "Resta la pendiente cuando la recta es creciente."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=2x+0"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   5.2,
+   -1.2,
+   9.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g5-06",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "1",
+  "proporcion": 1.62
+ },
+ {
+  "titulo": "Puntos anotados",
+  "contexto": "En el campeonato del colegio se registró la cantidad de puntos anotados por partido y los estudiantes representaron los datos en un plano cartesiano para comparar el rendimiento.",
+  "enunciado": "Según la recta de la gráfica, ¿cuántos puntos corresponden a x = 5?",
+  "opciones": {
+   "A": "10",
+   "B": "12",
+   "C": "8",
+   "D": "11"
+  },
+  "clave_resp": "A",
+  "justificacion": "En la gráfica, cuando x = 5 la recta está a la altura y = 10, porque 2 × 5 + 0 = 10. Ese es el valor que se lee en el eje vertical.",
+  "distractores": {
+   "B": "Suma dos unidades por error de lectura sobre el eje vertical.",
+   "C": "Suma la pendiente en lugar de multiplicarla por el valor de x.",
+   "D": "Resta la pendiente cuando la recta es creciente."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=2x+0"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   6.2,
+   -1.2,
+   11.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g5-07",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "1",
+  "proporcion": 1.68
+ },
+ {
+  "titulo": "Ubicar la casa de la esquina",
+  "contexto": "En una salida pedagógica por el barrio los estudiantes ubicaron en un plano cartesiano la casa de cada compañero y la tienda de hidratación, con el fin de organizar el recorrido.",
+  "enunciado": "Observa los puntos ubicados en el plano cartesiano. ¿Cuál de ellos está en la posición (0, 3)?",
+  "opciones": {
+   "A": "El punto A",
+   "B": "El punto B",
+   "C": "El punto C",
+   "D": "El punto D"
+  },
+  "clave_resp": "A",
+  "justificacion": "El punto A tiene coordenada horizontal 0 y coordenada vertical 3, es decir, está en (0, 3). Los demás puntos tienen coordenadas diferentes y por eso no coinciden con la posición pedida.",
+  "distractores": {
+   "B": "Se queda con el punto B, que está en (2, 0): invierte o cambia una de las dos coordenadas.",
+   "C": "Se queda con el punto C, que está en (3, 4): invierte o cambia una de las dos coordenadas.",
+   "D": "Se queda con el punto D, que está en (4, 1): invierte o cambia una de las dos coordenadas."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "geometria",
+  "contenido": "Sistemas de coordenadas cartesianas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(0,3)",
+   "B=(2,0)",
+   "C=(3,4)",
+   "D=(4,1)"
+  ],
+  "estilo": {
+   "color": {
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ],
+    "C": [
+     200,
+     30,
+     60
+    ],
+    "D": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {},
+   "punto": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   5.2,
+   -1.2,
+   5.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g5-08",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "1",
+  "proporcion": 1.0
+ },
+ {
+  "titulo": "Altura de la planta",
+  "contexto": "En la huerta escolar los estudiantes midieron el crecimiento de una planta cada semana y ubicaron los datos en un plano cartesiano para comparar el desarrollo con el de otros cursos.",
+  "enunciado": "Según la recta de la gráfica, ¿cuántos centímetros corresponden a x = 2?",
+  "opciones": {
+   "A": "6",
+   "B": "8",
+   "C": "4",
+   "D": "7"
+  },
+  "clave_resp": "A",
+  "justificacion": "En la gráfica, cuando x = 2 la recta está a la altura y = 6, porque 1 × 2 + 4 = 6. Ese es el valor que se lee en el eje vertical.",
+  "distractores": {
+   "B": "Suma dos unidades por error de lectura sobre el eje vertical.",
+   "C": "Suma la pendiente en lugar de multiplicarla por el valor de x.",
+   "D": "Resta la pendiente cuando la recta es creciente."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=1x+4"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   3.2,
+   2.8,
+   7.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g5-09",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "1",
+  "proporcion": 1.0
+ },
+ {
+  "titulo": "Ubicar la tienda con coordenadas negativas",
+  "contexto": "En una salida pedagógica por el barrio los estudiantes ubicaron en un plano cartesiano la casa de cada compañero y la tienda de hidratación, con el fin de organizar el recorrido.",
+  "enunciado": "Observa los puntos ubicados en el plano cartesiano. ¿Cuál de ellos está en la posición (1, -2)?",
+  "opciones": {
+   "A": "El punto A",
+   "B": "El punto B",
+   "C": "El punto C",
+   "D": "El punto D"
+  },
+  "clave_resp": "B",
+  "justificacion": "El punto B tiene coordenada horizontal 1 y coordenada vertical -2, es decir, está en (1, -2). Los demás puntos tienen coordenadas diferentes y por eso no coinciden con la posición pedida.",
+  "distractores": {
+   "A": "Se queda con el punto A, que está en (-2, 1): invierte o cambia una de las dos coordenadas.",
+   "C": "Se queda con el punto C, que está en (2, 3): invierte o cambia una de las dos coordenadas.",
+   "D": "Se queda con el punto D, que está en (-1, -3): invierte o cambia una de las dos coordenadas."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "geometria",
+  "contenido": "Sistemas de coordenadas cartesianas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(-2,1)",
+   "B=(1,-2)",
+   "C=(2,3)",
+   "D=(-1,-3)"
+  ],
+  "estilo": {
+   "color": {
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ],
+    "C": [
+     200,
+     30,
+     60
+    ],
+    "D": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {},
+   "punto": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -3.2,
+   3.2,
+   -4.2,
+   4.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g6-01",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "1",
+  "proporcion": 1.31
+ },
+ {
+  "titulo": "Marcar la portería en el plano",
+  "contexto": "En la clase de educación física los estudiantes dibujaron la cancha en un plano cartesiano, tomando como unidad un metro, para calcular recorridos y distancias entre puntos de referencia.",
+  "enunciado": "Observa los puntos ubicados en el plano cartesiano. ¿Cuál de ellos está en la posición (-3, 2)?",
+  "opciones": {
+   "A": "El punto P",
+   "B": "El punto Q",
+   "C": "El punto R",
+   "D": "El punto S"
+  },
+  "clave_resp": "B",
+  "justificacion": "El punto Q tiene coordenada horizontal -3 y coordenada vertical 2, es decir, está en (-3, 2). Los demás puntos tienen coordenadas diferentes y por eso no coinciden con la posición pedida.",
+  "distractores": {
+   "A": "Se queda con el punto P, que está en (2, 5): invierte o cambia una de las dos coordenadas.",
+   "C": "Se queda con el punto R, que está en (-1, -4): invierte o cambia una de las dos coordenadas.",
+   "D": "Se queda con el punto S, que está en (4, -2): invierte o cambia una de las dos coordenadas."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "geometria",
+  "contenido": "Sistemas de coordenadas cartesianas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "P=(2,5)",
+   "Q=(-3,2)",
+   "R=(-1,-4)",
+   "S=(4,-2)"
+  ],
+  "estilo": {
+   "color": {
+    "P": [
+     200,
+     30,
+     60
+    ],
+    "Q": [
+     200,
+     30,
+     60
+    ],
+    "R": [
+     200,
+     30,
+     60
+    ],
+    "S": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {},
+   "punto": {
+    "P": 6,
+    "Q": 6,
+    "R": 6,
+    "S": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -4.2,
+   5.2,
+   -5.2,
+   6.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g6-02",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "1",
+  "proporcion": 1.21
+ },
+ {
+  "titulo": "Miles de pesos",
+  "contexto": "En una empresa de mensajería el costo de enviar un paquete se modela con una recta donde el eje horizontal representa los kilogramos y el vertical el costo en miles de pesos.",
+  "enunciado": "Según la recta de la gráfica, ¿cuántos miles de pesos corresponden a x = 3?",
+  "opciones": {
+   "A": "7",
+   "B": "9",
+   "C": "5",
+   "D": "8"
+  },
+  "clave_resp": "A",
+  "justificacion": "En la gráfica, cuando x = 3 la recta está a la altura y = 7, porque 2 × 3 + 1 = 7. Ese es el valor que se lee en el eje vertical.",
+  "distractores": {
+   "B": "Suma dos unidades por error de lectura sobre el eje vertical.",
+   "C": "Suma la pendiente en lugar de multiplicarla por el valor de x.",
+   "D": "Resta la pendiente cuando la recta es creciente."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=2x+1"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   4.2,
+   -0.19999999999999996,
+   8.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g6-03",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "1",
+  "proporcion": 1.56
+ },
+ {
+  "titulo": "Costo total",
+  "contexto": "En la tienda del barrio la dueña registró el precio de varios productos según la cantidad comprada para explicar a sus clientes cómo cambia el total y evitar confusiones en el cobro.",
+  "enunciado": "Según la recta de la gráfica, ¿cuántos pesos corresponden a x = 4?",
+  "opciones": {
+   "A": "12",
+   "B": "14",
+   "C": "10",
+   "D": "15"
+  },
+  "clave_resp": "A",
+  "justificacion": "En la gráfica, cuando x = 4 la recta está a la altura y = 12, porque 3 × 4 + 0 = 12. Ese es el valor que se lee en el eje vertical.",
+  "distractores": {
+   "B": "Suma dos unidades por error de lectura sobre el eje vertical.",
+   "C": "Suma la pendiente en lugar de multiplicarla por el valor de x.",
+   "D": "Resta la pendiente cuando la recta es creciente."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=3x+0"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   5.2,
+   -1.2,
+   13.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g6-04",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "1",
+  "proporcion": 2.25
+ },
+ {
+  "titulo": "Proporción del crecimiento",
+  "contexto": "En la huerta escolar los estudiantes midieron el crecimiento de una planta cada semana y ubicaron los datos en un plano cartesiano para comparar el desarrollo con el de otros cursos.",
+  "enunciado": "¿Cuál es la constante de proporcionalidad de la recta que pasa por el origen?",
+  "opciones": {
+   "A": "4",
+   "B": "8",
+   "C": "0,25",
+   "D": "5"
+  },
+  "clave_resp": "A",
+  "justificacion": "La recta pasa por (0, 0) y por (1, 4), así que cada unidad de x produce 4 unidades de y. La constante de proporcionalidad es 4.",
+  "distractores": {
+   "B": "Duplica la constante al tomar el valor de y para x = 2.",
+   "C": "Calcula el recíproco de la constante.",
+   "D": "Suma una unidad a la constante."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=4x"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   4.2,
+   -1.2,
+   13.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g6-05",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2",
+  "proporcion": 2.67
+ },
+ {
+  "titulo": "Punto medio del recorrido",
+  "contexto": "En la clase de educación física los estudiantes dibujaron la cancha en un plano cartesiano, tomando como unidad un metro, para calcular recorridos y distancias entre puntos de referencia.",
+  "enunciado": "¿Cuáles son las coordenadas del punto medio del segmento que une A y B?",
+  "opciones": {
+   "A": "(4, 3)",
+   "B": "(2, 5)",
+   "C": "(6, 1)",
+   "D": "(8, 6)"
+  },
+  "clave_resp": "A",
+  "justificacion": "El punto medio se obtiene promediando cada coordenada: (2 + 6) ÷ 2 = 4 y (1 + 5) ÷ 2 = 3. Por eso el punto medio es (4, 3).",
+  "distractores": {
+   "B": "Combina la coordenada horizontal de A con la vertical de B.",
+   "C": "Combina la coordenada horizontal de B con la vertical de A.",
+   "D": "Suma las coordenadas sin dividir entre dos."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sistemas de coordenadas cartesianas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(2,1)",
+   "B=(6,5)",
+   "s=Segment(A,B)"
+  ],
+  "estilo": {
+   "color": {
+    "s": [
+     20,
+     110,
+     180
+    ],
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "s": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   0.8,
+   7.2,
+   -0.19999999999999996,
+   6.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g6-06",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2",
+  "proporcion": 1.0
+ },
+ {
+  "titulo": "Puntos por partido",
+  "contexto": "En el campeonato del colegio se registró la cantidad de puntos anotados por partido y los estudiantes representaron los datos en un plano cartesiano para comparar el rendimiento.",
+  "enunciado": "Según la recta de la gráfica, ¿cuántos puntos corresponden a x = 4?",
+  "opciones": {
+   "A": "20",
+   "B": "22",
+   "C": "18",
+   "D": "25"
+  },
+  "clave_resp": "A",
+  "justificacion": "En la gráfica, cuando x = 4 la recta está a la altura y = 20, porque 5 × 4 + 0 = 20. Ese es el valor que se lee en el eje vertical.",
+  "distractores": {
+   "B": "Suma dos unidades por error de lectura sobre el eje vertical.",
+   "C": "Suma la pendiente en lugar de multiplicarla por el valor de x.",
+   "D": "Resta la pendiente cuando la recta es creciente."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=5x+0"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   5.2,
+   -1.2,
+   21.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g6-07",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "1",
+  "proporcion": 3.5
+ },
+ {
+  "titulo": "Panes producidos",
+  "contexto": "En la panadería del barrio se registró la cantidad de panes producidos por hora desde que se enciende el horno, para estimar la producción de las horas siguientes y programar la jornada.",
+  "enunciado": "Según la recta de la gráfica, ¿cuántos panes corresponden a x = 5?",
+  "opciones": {
+   "A": "15",
+   "B": "17",
+   "C": "13",
+   "D": "18"
+  },
+  "clave_resp": "A",
+  "justificacion": "En la gráfica, cuando x = 5 la recta está a la altura y = 15, porque 3 × 5 + 0 = 15. Ese es el valor que se lee en el eje vertical.",
+  "distractores": {
+   "B": "Suma dos unidades por error de lectura sobre el eje vertical.",
+   "C": "Suma la pendiente en lugar de multiplicarla por el valor de x.",
+   "D": "Resta la pendiente cuando la recta es creciente."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=3x+0"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   6.2,
+   -1.2,
+   16.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g6-08",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "1",
+  "proporcion": 2.35
+ },
+ {
+  "titulo": "Ubicar el puesto de artesanías",
+  "contexto": "En la feria de ciencias un equipo representó con rectas las ganancias de dos puestos de comida y discutieron qué significa que las rectas no se crucen en el plano.",
+  "enunciado": "Observa los puntos ubicados en el plano cartesiano. ¿Cuál de ellos está en la posición (5, 2)?",
+  "opciones": {
+   "A": "El punto A",
+   "B": "El punto B",
+   "C": "El punto C",
+   "D": "El punto D"
+  },
+  "clave_resp": "A",
+  "justificacion": "El punto A tiene coordenada horizontal 5 y coordenada vertical 2, es decir, está en (5, 2). Los demás puntos tienen coordenadas diferentes y por eso no coinciden con la posición pedida.",
+  "distractores": {
+   "B": "Se queda con el punto B, que está en (3, 4): invierte o cambia una de las dos coordenadas.",
+   "C": "Se queda con el punto C, que está en (1, 3): invierte o cambia una de las dos coordenadas.",
+   "D": "Se queda con el punto D, que está en (2, 1): invierte o cambia una de las dos coordenadas."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "geometria",
+  "contenido": "Sistemas de coordenadas cartesianas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(5,2)",
+   "B=(3,4)",
+   "C=(1,3)",
+   "D=(2,1)"
+  ],
+  "estilo": {
+   "color": {
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ],
+    "C": [
+     200,
+     30,
+     60
+    ],
+    "D": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {},
+   "punto": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -0.19999999999999996,
+   6.2,
+   -0.19999999999999996,
+   5.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g6-09",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "1",
+  "proporcion": 1.19
+ },
+ {
+  "titulo": "Pendiente del costo",
+  "contexto": "En una empresa de mensajería el costo de enviar un paquete se modela con una recta donde el eje horizontal representa los kilogramos y el vertical el costo en miles de pesos.",
+  "enunciado": "¿Cuál es la pendiente de la recta que aparece en la gráfica?",
+  "opciones": {
+   "A": "3",
+   "B": "-3",
+   "C": "6",
+   "D": "0,33"
+  },
+  "clave_resp": "A",
+  "justificacion": "Al avanzar 1 unidad hacia la derecha la recta sube 3 unidades, así que la pendiente es 3. También se obtiene dividiendo el cambio vertical entre el cambio horizontal entre dos puntos de la recta.",
+  "distractores": {
+   "B": "Cambia el signo e interpreta el crecimiento como descenso.",
+   "C": "Duplica el valor de la pendiente al confundirla con el cambio total.",
+   "D": "Calcula el recíproco de la pendiente."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=3x+1"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   3.2,
+   -0.19999999999999996,
+   8.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g7-01",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 1.91
+ },
+ {
+  "titulo": "Inclinación de la recta",
+  "contexto": "En la tienda del barrio la dueña registró el precio de varios productos según la cantidad comprada para explicar a sus clientes cómo cambia el total y evitar confusiones en el cobro.",
+  "enunciado": "¿Cuál es la pendiente de la recta que aparece en la gráfica?",
+  "opciones": {
+   "A": "2",
+   "B": "-2",
+   "C": "4",
+   "D": "0,5"
+  },
+  "clave_resp": "A",
+  "justificacion": "Al avanzar 1 unidad hacia la derecha la recta sube 2 unidades, así que la pendiente es 2. También se obtiene dividiendo el cambio vertical entre el cambio horizontal entre dos puntos de la recta.",
+  "distractores": {
+   "B": "Cambia el signo e interpreta el crecimiento como descenso.",
+   "C": "Duplica el valor de la pendiente al confundirla con el cambio total.",
+   "D": "Calcula el recíproco de la pendiente."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=2x-4"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   3.2,
+   -5.2,
+   1.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g7-02",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 1.45
+ },
+ {
+  "titulo": "Pendiente del consumo",
+  "contexto": "En una vivienda de Bucaramanga la familia anotó durante varias semanas el consumo de agua de la factura para revisar sus hábitos y reducir el gasto del próximo semestre.",
+  "enunciado": "¿Cuál es la pendiente de la recta que aparece en la gráfica?",
+  "opciones": {
+   "A": "1/2",
+   "B": "2/1",
+   "C": "4/1",
+   "D": "1/4"
+  },
+  "clave_resp": "A",
+  "justificacion": "Al avanzar 1 unidad hacia la derecha la recta sube 1/2 unidades, así que la pendiente es 1/2. También se obtiene dividiendo el cambio vertical entre el cambio horizontal entre dos puntos de la recta.",
+  "distractores": {
+   "B": "Cambia el signo e interpreta el crecimiento como descenso.",
+   "C": "Duplica el valor de la pendiente al confundirla con el cambio total.",
+   "D": "Calcula el recíproco de la pendiente."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=(1, 2)x+1"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   3.2,
+   -0.19999999999999996,
+   3.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g7-03",
+  "grado": 7,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2",
+  "proporcion": 1.29
+ },
+ {
+  "titulo": "Producción proporcional",
+  "contexto": "En la panadería del barrio se registró la cantidad de panes producidos por hora desde que se enciende el horno, para estimar la producción de las horas siguientes y programar la jornada.",
+  "enunciado": "¿Cuál es la constante de proporcionalidad de la recta que pasa por el origen?",
+  "opciones": {
+   "A": "6",
+   "B": "12",
+   "C": "0,17",
+   "D": "7"
+  },
+  "clave_resp": "A",
+  "justificacion": "La recta pasa por (0, 0) y por (1, 6), así que cada unidad de x produce 6 unidades de y. La constante de proporcionalidad es 6.",
+  "distractores": {
+   "B": "Duplica la constante al tomar el valor de y para x = 2.",
+   "C": "Calcula el recíproco de la constante.",
+   "D": "Suma una unidad a la constante."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=6x"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   4.2,
+   -1.2,
+   19.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g7-04",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 3.78
+ },
+ {
+  "titulo": "Puntos por partido",
+  "contexto": "En el campeonato del colegio se registró la cantidad de puntos anotados por partido y los estudiantes representaron los datos en un plano cartesiano para comparar el rendimiento.",
+  "enunciado": "¿Cuál es la constante de proporcionalidad de la recta que pasa por el origen?",
+  "opciones": {
+   "A": "8",
+   "B": "16",
+   "C": "0,12",
+   "D": "9"
+  },
+  "clave_resp": "A",
+  "justificacion": "La recta pasa por (0, 0) y por (1, 8), así que cada unidad de x produce 8 unidades de y. La constante de proporcionalidad es 8.",
+  "distractores": {
+   "B": "Duplica la constante al tomar el valor de y para x = 2.",
+   "C": "Calcula el recíproco de la constante.",
+   "D": "Suma una unidad a la constante."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=8x"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   4.2,
+   -1.2,
+   25.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g7-05",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2",
+  "proporcion": 4.89
+ },
+ {
+  "titulo": "Ecuación del costo",
+  "contexto": "En una empresa de mensajería el costo de enviar un paquete se modela con una recta donde el eje horizontal representa los kilogramos y el vertical el costo en miles de pesos.",
+  "enunciado": "¿Cuál de las siguientes ecuaciones corresponde a la recta dibujada?",
+  "opciones": {
+   "A": "y = -2x + 3",
+   "B": "y = 2x + 3",
+   "C": "y = 2x - 3",
+   "D": "y = -2x - 3"
+  },
+  "clave_resp": "B",
+  "justificacion": "La recta corta el eje vertical en 3 y su pendiente es 2, porque al avanzar una unidad horizontal cambia 2 unidades en vertical. Con esos dos datos la ecuación es y = 2x + 3.",
+  "distractores": {
+   "A": "Cambia el signo de la pendiente y supone que la recta va en sentido contrario.",
+   "C": "Cambia el signo del corte con el eje vertical.",
+   "D": "Cambia el signo de la pendiente y del corte con el eje vertical."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=2x+3"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -2.2,
+   3.2,
+   -0.19999999999999996,
+   8.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g7-06",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 1.56
+ },
+ {
+  "titulo": "Ecuación del precio",
+  "contexto": "En la tienda del barrio la dueña registró el precio de varios productos según la cantidad comprada para explicar a sus clientes cómo cambia el total y evitar confusiones en el cobro.",
+  "enunciado": "¿Cuál de las siguientes ecuaciones corresponde a la recta dibujada?",
+  "opciones": {
+   "A": "y = -3x - 2",
+   "B": "y = 3x - 2",
+   "C": "y = 3x + 2",
+   "D": "y = -3x + 2"
+  },
+  "clave_resp": "B",
+  "justificacion": "La recta corta el eje vertical en -2 y su pendiente es 3, porque al avanzar una unidad horizontal cambia 3 unidades en vertical. Con esos dos datos la ecuación es y = 3x - 2.",
+  "distractores": {
+   "A": "Cambia el signo de la pendiente y supone que la recta va en sentido contrario.",
+   "C": "Cambia el signo del corte con el eje vertical.",
+   "D": "Cambia el signo de la pendiente y del corte con el eje vertical."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=3x-2"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -2.2,
+   3.2,
+   -6.2,
+   5.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g7-07",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 2.11
+ },
+ {
+  "titulo": "Reparaciones acumuladas",
+  "contexto": "En el taller de bicicletas el mecánico registró cuántas reparaciones alcanza por día y representó los datos con una recta para organizar los turnos de trabajo de la semana.",
+  "enunciado": "Según la recta de la gráfica, ¿cuántos reparaciones corresponden a x = 4?",
+  "opciones": {
+   "A": "22",
+   "B": "24",
+   "C": "20",
+   "D": "27"
+  },
+  "clave_resp": "A",
+  "justificacion": "En la gráfica, cuando x = 4 la recta está a la altura y = 22, porque 5 × 4 + 2 = 22. Ese es el valor que se lee en el eje vertical.",
+  "distractores": {
+   "B": "Suma dos unidades por error de lectura sobre el eje vertical.",
+   "C": "Suma la pendiente en lugar de multiplicarla por el valor de x.",
+   "D": "Resta la pendiente cuando la recta es creciente."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=5x+2"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   5.2,
+   0.8,
+   23.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g7-08",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "1",
+  "proporcion": 3.5
+ },
+ {
+  "titulo": "Litros ahorrados",
+  "contexto": "En una vivienda de Bucaramanga la familia anotó durante varias semanas el consumo de agua de la factura para revisar sus hábitos y reducir el gasto del próximo semestre.",
+  "enunciado": "Según la recta de la gráfica, ¿cuántos litros corresponden a x = 5?",
+  "opciones": {
+   "A": "17",
+   "B": "19",
+   "C": "15",
+   "D": "21"
+  },
+  "clave_resp": "A",
+  "justificacion": "En la gráfica, cuando x = 5 la recta está a la altura y = 17, porque 4 × 5 - 3 = 17. Ese es el valor que se lee en el eje vertical.",
+  "distractores": {
+   "B": "Suma dos unidades por error de lectura sobre el eje vertical.",
+   "C": "Suma la pendiente en lugar de multiplicarla por el valor de x.",
+   "D": "Resta la pendiente cuando la recta es creciente."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=4x-3"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   6.2,
+   -4.2,
+   18.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g7-09",
+  "grado": 7,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "1",
+  "proporcion": 3.03
+ },
+ {
+  "titulo": "Distancia entre dos puntos",
+  "contexto": "En la clase de educación física los estudiantes dibujaron la cancha en un plano cartesiano, tomando como unidad un metro, para calcular recorridos y distancias entre puntos de referencia.",
+  "enunciado": "Si cada unidad del plano equivale a un metro, ¿cuál es la distancia en línea recta entre A y B?",
+  "opciones": {
+   "A": "7",
+   "B": "25",
+   "C": "5",
+   "D": "12"
+  },
+  "clave_resp": "C",
+  "justificacion": "Entre A(1, 2) y B(4, 6) la diferencia horizontal es 3 y la vertical es 4. Por el teorema de Pitágoras, la distancia es la raíz de 3² + 4² = 25, es decir, 5 m.",
+  "distractores": {
+   "A": "Suma las dos diferencias sin aplicar el teorema de Pitágoras.",
+   "B": "Se queda en la suma de los cuadrados y no extrae la raíz.",
+   "D": "Multiplica las diferencias en lugar de sumar sus cuadrados."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "A=(1,2)",
+   "B=(4,6)",
+   "s=Segment(A,B)"
+  ],
+  "estilo": {
+   "color": {
+    "s": [
+     20,
+     110,
+     180
+    ],
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "s": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -0.19999999999999996,
+   5.2,
+   0.8,
+   7.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g8-01",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2",
+  "proporcion": 1.19
+ },
+ {
+  "titulo": "Recorrido en línea recta",
+  "contexto": "En una salida pedagógica por el barrio los estudiantes ubicaron en un plano cartesiano la casa de cada compañero y la tienda de hidratación, con el fin de organizar el recorrido.",
+  "enunciado": "Si cada unidad del plano equivale a un metro, ¿cuál es la distancia en línea recta entre A y B?",
+  "opciones": {
+   "A": "14",
+   "B": "100",
+   "C": "10",
+   "D": "48"
+  },
+  "clave_resp": "C",
+  "justificacion": "Entre A(-2, -1) y B(4, 7) la diferencia horizontal es 6 y la vertical es 8. Por el teorema de Pitágoras, la distancia es la raíz de 6² + 8² = 100, es decir, 10 m.",
+  "distractores": {
+   "A": "Suma las dos diferencias sin aplicar el teorema de Pitágoras.",
+   "B": "Se queda en la suma de los cuadrados y no extrae la raíz.",
+   "D": "Multiplica las diferencias en lugar de sumar sus cuadrados."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "A=(-2,-1)",
+   "B=(4,7)",
+   "s=Segment(A,B)"
+  ],
+  "estilo": {
+   "color": {
+    "s": [
+     20,
+     110,
+     180
+    ],
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "s": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -3.2,
+   5.2,
+   -2.2,
+   8.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g8-02",
+  "grado": 8,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2",
+  "proporcion": 1.24
+ },
+ {
+  "titulo": "Punto medio del lindero",
+  "contexto": "Una familia quiere sembrar hortalizas en un terreno triangular y, con ayuda de una cinta métrica, ubicó los vértices en un plano cartesiano donde cada unidad representa un metro.",
+  "enunciado": "¿Cuáles son las coordenadas del punto medio del segmento que une A y B?",
+  "opciones": {
+   "A": "(1, 5)",
+   "B": "(-3, 8)",
+   "C": "(5, 2)",
+   "D": "(2, 10)"
+  },
+  "clave_resp": "A",
+  "justificacion": "El punto medio se obtiene promediando cada coordenada: (-3 + 5) ÷ 2 = 1 y (2 + 8) ÷ 2 = 5. Por eso el punto medio es (1, 5).",
+  "distractores": {
+   "B": "Combina la coordenada horizontal de A con la vertical de B.",
+   "C": "Combina la coordenada horizontal de B con la vertical de A.",
+   "D": "Suma las coordenadas sin dividir entre dos."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sistemas de coordenadas cartesianas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(-3,2)",
+   "B=(5,8)",
+   "s=Segment(A,B)"
+  ],
+  "estilo": {
+   "color": {
+    "s": [
+     20,
+     110,
+     180
+    ],
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "s": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -4.2,
+   6.2,
+   0.8,
+   9.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g8-03",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2",
+  "proporcion": 1.24
+ },
+ {
+  "titulo": "Área del terreno",
+  "contexto": "Una familia quiere sembrar hortalizas en un terreno triangular y, con ayuda de una cinta métrica, ubicó los vértices en un plano cartesiano donde cada unidad representa un metro.",
+  "enunciado": "Si cada unidad del plano equivale a un metro, ¿cuál es el área del triángulo dibujado?",
+  "opciones": {
+   "A": "24",
+   "B": "12",
+   "C": "48",
+   "D": "14"
+  },
+  "clave_resp": "A",
+  "justificacion": "La base va de (0, 0) a (8, 0) y mide 8 m; la altura desde el tercer vértice mide 6 m. El área es base × altura ÷ 2 = 8 × 6 ÷ 2 = 24 m².",
+  "distractores": {
+   "B": "Divide entre dos dos veces y obtiene la cuarta parte del área.",
+   "C": "Olvida dividir entre dos y calcula base × altura completa.",
+   "D": "Suma la base y la altura en lugar de multiplicarlas."
+  },
+  "competencia": "argumentacion",
+  "evidencia": "3.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(0,0)",
+   "B=(8,0)",
+   "C=(3,6)",
+   "p=Polygon(A,B,C)"
+  ],
+  "estilo": {
+   "color": {
+    "p": [
+     20,
+     110,
+     180
+    ],
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ],
+    "C": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "p": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6,
+    "C": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   9.2,
+   -1.2,
+   7.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g8-04",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "3",
+  "proporcion": 1.24
+ },
+ {
+  "titulo": "Área del cultivo",
+  "contexto": "En la huerta escolar los estudiantes midieron el crecimiento de una planta cada semana y ubicaron los datos en un plano cartesiano para comparar el desarrollo con el de otros cursos.",
+  "enunciado": "Si cada unidad del plano equivale a un metro, ¿cuál es el área del triángulo dibujado?",
+  "opciones": {
+   "A": "15",
+   "B": "7,5",
+   "C": "30",
+   "D": "11"
+  },
+  "clave_resp": "A",
+  "justificacion": "La base va de (0, 0) a (6, 0) y mide 6 m; la altura desde el tercer vértice mide 5 m. El área es base × altura ÷ 2 = 6 × 5 ÷ 2 = 15 m².",
+  "distractores": {
+   "B": "Divide entre dos dos veces y obtiene la cuarta parte del área.",
+   "C": "Olvida dividir entre dos y calcula base × altura completa.",
+   "D": "Suma la base y la altura en lugar de multiplicarlas."
+  },
+  "competencia": "argumentacion",
+  "evidencia": "3.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(0,0)",
+   "B=(6,0)",
+   "C=(4,5)",
+   "p=Polygon(A,B,C)"
+  ],
+  "estilo": {
+   "color": {
+    "p": [
+     20,
+     110,
+     180
+    ],
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ],
+    "C": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "p": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6,
+    "C": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   7.2,
+   -1.2,
+   6.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g8-05",
+  "grado": 8,
+  "dificultad": "alta",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "3",
+  "proporcion": 1.14
+ },
+ {
+  "titulo": "Pendiente de la distancia",
+  "contexto": "Un bus intermunicipal viaja a velocidad constante por una carretera plana y el conductor anotó la distancia recorrida frente al tiempo para calcular cuánto avanzará en los próximos viajes.",
+  "enunciado": "¿Cuál es la pendiente de la recta que aparece en la gráfica?",
+  "opciones": {
+   "A": "2",
+   "B": "-2",
+   "C": "4",
+   "D": "0,5"
+  },
+  "clave_resp": "A",
+  "justificacion": "Al avanzar 1 unidad hacia la derecha la recta sube 2 unidades, así que la pendiente es 2. También se obtiene dividiendo el cambio vertical entre el cambio horizontal entre dos puntos de la recta.",
+  "distractores": {
+   "B": "Cambia el signo e interpreta el crecimiento como descenso.",
+   "C": "Duplica el valor de la pendiente al confundirla con el cambio total.",
+   "D": "Calcula el recíproco de la pendiente."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=2x+5"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   3.2,
+   3.8,
+   10.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g8-06",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 1.45
+ },
+ {
+  "titulo": "Pendiente negativa",
+  "contexto": "En una vivienda de Bucaramanga la familia anotó durante varias semanas el consumo de agua de la factura para revisar sus hábitos y reducir el gasto del próximo semestre.",
+  "enunciado": "¿Cuál es la pendiente de la recta que aparece en la gráfica?",
+  "opciones": {
+   "A": "-3",
+   "B": "3",
+   "C": "-6",
+   "D": "-0,33"
+  },
+  "clave_resp": "A",
+  "justificacion": "Al avanzar 1 unidad hacia la derecha la recta sube -3 unidades, así que la pendiente es -3. También se obtiene dividiendo el cambio vertical entre el cambio horizontal entre dos puntos de la recta.",
+  "distractores": {
+   "B": "Cambia el signo e interpreta el crecimiento como descenso.",
+   "C": "Duplica el valor de la pendiente al confundirla con el cambio total.",
+   "D": "Calcula el recíproco de la pendiente."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=-3x+1"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   3.2,
+   -6.2,
+   2.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g8-07",
+  "grado": 8,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2",
+  "proporcion": 1.91
+ },
+ {
+  "titulo": "Ecuación del taller",
+  "contexto": "En el taller de bicicletas el mecánico registró cuántas reparaciones alcanza por día y representó los datos con una recta para organizar los turnos de trabajo de la semana.",
+  "enunciado": "¿Cuál de las siguientes ecuaciones corresponde a la recta dibujada?",
+  "opciones": {
+   "A": "y = 2x + 4",
+   "B": "y = -2x + 4",
+   "C": "y = -2x - 4",
+   "D": "y = 2x - 4"
+  },
+  "clave_resp": "B",
+  "justificacion": "La recta corta el eje vertical en 4 y su pendiente es -2, porque al avanzar una unidad horizontal cambia -2 unidades en vertical. Con esos dos datos la ecuación es y = -2x + 4.",
+  "distractores": {
+   "A": "Cambia el signo de la pendiente y supone que la recta va en sentido contrario.",
+   "C": "Cambia el signo del corte con el eje vertical.",
+   "D": "Cambia el signo de la pendiente y del corte con el eje vertical."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=-2x+4"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -2.2,
+   3.2,
+   -1.2,
+   7.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g8-08",
+  "grado": 8,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 1.56
+ },
+ {
+  "titulo": "Ecuación del rendimiento",
+  "contexto": "En el campeonato del colegio se registró la cantidad de puntos anotados por partido y los estudiantes representaron los datos en un plano cartesiano para comparar el rendimiento.",
+  "enunciado": "¿Cuál de las siguientes ecuaciones corresponde a la recta dibujada?",
+  "opciones": {
+   "A": "y = 4x + 2",
+   "B": "y = -4x + 2",
+   "C": "y = -4x - 2",
+   "D": "y = 4x - 2"
+  },
+  "clave_resp": "B",
+  "justificacion": "La recta corta el eje vertical en 2 y su pendiente es -4, porque al avanzar una unidad horizontal cambia -4 unidades en vertical. Con esos dos datos la ecuación es y = -4x + 2.",
+  "distractores": {
+   "A": "Cambia el signo de la pendiente y supone que la recta va en sentido contrario.",
+   "C": "Cambia el signo del corte con el eje vertical.",
+   "D": "Cambia el signo de la pendiente y del corte con el eje vertical."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=-4x+2"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -2.2,
+   3.2,
+   -7.2,
+   7.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g8-09",
+  "grado": 8,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2",
+  "proporcion": 2.67
+ },
+ {
+  "titulo": "Punto de equilibrio de dos puestos",
+  "contexto": "En la feria de ciencias un equipo representó con rectas las ganancias de dos puestos de comida y discutieron qué significa que las rectas no se crucen en el plano.",
+  "enunciado": "¿En qué punto se cortan las dos rectas de la gráfica?",
+  "opciones": {
+   "A": "(2, 5)",
+   "B": "(1, 7)",
+   "C": "(5, 2)",
+   "D": "(3, 4)"
+  },
+  "clave_resp": "A",
+  "justificacion": "En el punto de corte las dos rectas tienen el mismo valor de y. Igualando las expresiones se obtiene x = 2 y, al reemplazar en cualquiera de las dos, y = 5. El corte es (2, 5).",
+  "distractores": {
+   "B": "Toma los cortes con el eje vertical como si fueran el punto de corte entre las rectas.",
+   "C": "Invierte el orden de las coordenadas del punto.",
+   "D": "Se equivoca en una unidad al despejar el valor de x."
+  },
+  "competencia": "argumentacion",
+  "evidencia": "3.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=2x+1",
+   "g(x)=-1x+7"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ],
+    "g": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6,
+    "g": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   3.2,
+   -0.19999999999999996,
+   8.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g9-01",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "3",
+  "proporcion": 1.91
+ },
+ {
+  "titulo": "Cruce de dos tarifas",
+  "contexto": "En una empresa de mensajería el costo de enviar un paquete se modela con una recta donde el eje horizontal representa los kilogramos y el vertical el costo en miles de pesos.",
+  "enunciado": "¿En qué punto se cortan las dos rectas de la gráfica?",
+  "opciones": {
+   "A": "(3, 4)",
+   "B": "(1, 10)",
+   "C": "(4, 3)",
+   "D": "(5, 5)"
+  },
+  "clave_resp": "A",
+  "justificacion": "En el punto de corte las dos rectas tienen el mismo valor de y. Igualando las expresiones se obtiene x = 3 y, al reemplazar en cualquiera de las dos, y = 4. El corte es (3, 4).",
+  "distractores": {
+   "B": "Toma los cortes con el eje vertical como si fueran el punto de corte entre las rectas.",
+   "C": "Invierte el orden de las coordenadas del punto.",
+   "D": "Se equivoca en una unidad al despejar el valor de x."
+  },
+  "competencia": "argumentacion",
+  "evidencia": "3.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=1x+1",
+   "g(x)=-2x+10"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ],
+    "g": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6,
+    "g": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   4.2,
+   -0.19999999999999996,
+   11.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g9-02",
+  "grado": 9,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "3",
+  "proporcion": 2.11
+ },
+ {
+  "titulo": "Rectas que no se cruzan",
+  "contexto": "En la feria de ciencias un equipo representó con rectas las ganancias de dos puestos de comida y discutieron qué significa que las rectas no se crucen en el plano.",
+  "enunciado": "¿Cuántas soluciones tiene el sistema formado por las dos rectas de la gráfica?",
+  "opciones": {
+   "A": "Ninguna, porque las rectas son paralelas y no se cortan",
+   "B": "Una, porque se cortan en un punto del plano",
+   "C": "Dos, una por cada recta dibujada",
+   "D": "Infinitas, porque las rectas se superponen"
+  },
+  "clave_resp": "A",
+  "justificacion": "Las dos rectas tienen la misma pendiente (2) y cortan el eje vertical en puntos distintos (1 y -4), así que son paralelas y no se intersecan. El sistema no tiene solución.",
+  "distractores": {
+   "B": "Supone un corte entre los dos puntos de corte del eje vertical, sin verificar la gráfica.",
+   "C": "Interpreta cada recta como una solución del sistema.",
+   "D": "Confunde rectas paralelas con rectas coincidentes."
+  },
+  "competencia": "argumentacion",
+  "evidencia": "3.1",
+  "categoria": "geometria",
+  "contenido": "Relaciones de paralelismo y ortogonalidad entre rectas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=2x+1",
+   "g(x)=2x-4"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ],
+    "g": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6,
+    "g": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   3.2,
+   -5.2,
+   6.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g9-03",
+  "grado": 9,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "3",
+  "proporcion": 2.59
+ },
+ {
+  "titulo": "Sistemas sin solución",
+  "contexto": "En el taller de bicicletas el mecánico registró cuántas reparaciones alcanza por día y representó los datos con una recta para organizar los turnos de trabajo de la semana.",
+  "enunciado": "¿Cuántas soluciones tiene el sistema formado por las dos rectas de la gráfica?",
+  "opciones": {
+   "A": "Ninguna, porque las rectas son paralelas y no se cortan",
+   "B": "Una, porque se cortan en un punto del plano",
+   "C": "Dos, una por cada recta dibujada",
+   "D": "Infinitas, porque las rectas se superponen"
+  },
+  "clave_resp": "A",
+  "justificacion": "Las dos rectas tienen la misma pendiente (-3) y cortan el eje vertical en puntos distintos (2 y 5), así que son paralelas y no se intersecan. El sistema no tiene solución.",
+  "distractores": {
+   "B": "Supone un corte entre los dos puntos de corte del eje vertical, sin verificar la gráfica.",
+   "C": "Interpreta cada recta como una solución del sistema.",
+   "D": "Confunde rectas paralelas con rectas coincidentes."
+  },
+  "competencia": "argumentacion",
+  "evidencia": "3.1",
+  "categoria": "geometria",
+  "contenido": "Relaciones de paralelismo y ortogonalidad entre rectas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=-3x+2",
+   "g(x)=-3x+5"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ],
+    "g": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6,
+    "g": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   3.2,
+   -5.2,
+   6.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g9-04",
+  "grado": 9,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "3",
+  "proporcion": 2.59
+ },
+ {
+  "titulo": "Ritmo de producción",
+  "contexto": "En la panadería del barrio se registró la cantidad de panes producidos por hora desde que se enciende el horno, para estimar la producción de las horas siguientes y programar la jornada.",
+  "enunciado": "¿Cuál es la pendiente de la recta que aparece en la gráfica?",
+  "opciones": {
+   "A": "5",
+   "B": "-5",
+   "C": "10",
+   "D": "0,2"
+  },
+  "clave_resp": "A",
+  "justificacion": "Al avanzar 1 unidad hacia la derecha la recta sube 5 unidades, así que la pendiente es 5. También se obtiene dividiendo el cambio vertical entre el cambio horizontal entre dos puntos de la recta.",
+  "distractores": {
+   "B": "Cambia el signo e interpreta el crecimiento como descenso.",
+   "C": "Duplica el valor de la pendiente al confundirla con el cambio total.",
+   "D": "Calcula el recíproco de la pendiente."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=5x-2"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   3.2,
+   -3.2,
+   9.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g9-05",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 2.82
+ },
+ {
+  "titulo": "Pendiente fraccionaria",
+  "contexto": "En una vivienda de Bucaramanga la familia anotó durante varias semanas el consumo de agua de la factura para revisar sus hábitos y reducir el gasto del próximo semestre.",
+  "enunciado": "¿Cuál es la pendiente de la recta que aparece en la gráfica?",
+  "opciones": {
+   "A": "-1/2",
+   "B": "1/2",
+   "C": "2/1",
+   "D": "4/1"
+  },
+  "clave_resp": "A",
+  "justificacion": "Al avanzar 1 unidad hacia la derecha la recta sube -1/2 unidades, así que la pendiente es -1/2. También se obtiene dividiendo el cambio vertical entre el cambio horizontal entre dos puntos de la recta.",
+  "distractores": {
+   "B": "Cambia el signo e interpreta el crecimiento como descenso.",
+   "C": "Duplica el valor de la pendiente al confundirla con el cambio total.",
+   "D": "Calcula el recíproco de la pendiente."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=(-1, 2)x+3"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   3.2,
+   0.8,
+   4.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g9-06",
+  "grado": 9,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2",
+  "proporcion": 1.29
+ },
+ {
+  "titulo": "Razón de cambio de la producción",
+  "contexto": "En la panadería del barrio se registró la cantidad de panes producidos por hora desde que se enciende el horno, para estimar la producción de las horas siguientes y programar la jornada.",
+  "enunciado": "¿Cuál es la razón de cambio de la situación representada, en panes por unidad de tiempo?",
+  "opciones": {
+   "A": "20",
+   "B": "120",
+   "C": "80",
+   "D": "10"
+  },
+  "clave_resp": "A",
+  "justificacion": "La recta pasa por (0, 40) y (4, 120). La razón de cambio es el cambio en y dividido entre el cambio en x: (120 − 40) ÷ (4 − 0) = 20.",
+  "distractores": {
+   "B": "Toma el último valor de la gráfica como si fuera la razón de cambio.",
+   "C": "Calcula solo el cambio total en y y se detiene ahí.",
+   "D": "Divide la razón de cambio entre dos sin justificación."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.2",
+  "categoria": "estadistica",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(0,40)",
+   "B=(4,120)",
+   "r=Line(A,B)"
+  ],
+  "estilo": {
+   "color": {
+    "r": [
+     20,
+     110,
+     180
+    ],
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "r": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   5.2,
+   38.8,
+   121.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g9-07",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "1",
+  "proporcion": 12.88
+ },
+ {
+  "titulo": "Razón de crecimiento",
+  "contexto": "En la huerta escolar los estudiantes midieron el crecimiento de una planta cada semana y ubicaron los datos en un plano cartesiano para comparar el desarrollo con el de otros cursos.",
+  "enunciado": "¿Cuál es la razón de cambio de la situación representada, en centímetros por unidad de tiempo?",
+  "opciones": {
+   "A": "4",
+   "B": "20",
+   "C": "12",
+   "D": "2"
+  },
+  "clave_resp": "A",
+  "justificacion": "La recta pasa por (0, 8) y (3, 20). La razón de cambio es el cambio en y dividido entre el cambio en x: (20 − 8) ÷ (3 − 0) = 4.",
+  "distractores": {
+   "B": "Toma el último valor de la gráfica como si fuera la razón de cambio.",
+   "C": "Calcula solo el cambio total en y y se detiene ahí.",
+   "D": "Divide la razón de cambio entre dos sin justificación."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.2",
+  "categoria": "estadistica",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(0,8)",
+   "B=(3,20)",
+   "r=Line(A,B)"
+  ],
+  "estilo": {
+   "color": {
+    "r": [
+     20,
+     110,
+     180
+    ],
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "r": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   4.2,
+   6.8,
+   21.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g9-08",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "1",
+  "proporcion": 2.67
+ },
+ {
+  "titulo": "Ecuación del puntaje",
+  "contexto": "En el campeonato del colegio se registró la cantidad de puntos anotados por partido y los estudiantes representaron los datos en un plano cartesiano para comparar el rendimiento.",
+  "enunciado": "¿Cuál de las siguientes ecuaciones corresponde a la recta dibujada?",
+  "opciones": {
+   "A": "y = 2x + 5",
+   "B": "y = -2x + 5",
+   "C": "y = -2x - 5",
+   "D": "y = 2x - 5"
+  },
+  "clave_resp": "B",
+  "justificacion": "La recta corta el eje vertical en 5 y su pendiente es -2, porque al avanzar una unidad horizontal cambia -2 unidades en vertical. Con esos dos datos la ecuación es y = -2x + 5.",
+  "distractores": {
+   "A": "Cambia el signo de la pendiente y supone que la recta va en sentido contrario.",
+   "C": "Cambia el signo del corte con el eje vertical.",
+   "D": "Cambia el signo de la pendiente y del corte con el eje vertical."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=-2x+5"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -2.2,
+   3.2,
+   -0.19999999999999996,
+   8.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g9-09",
+  "grado": 9,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2",
+  "proporcion": 1.56
+ },
+ {
+  "titulo": "Cortes con el eje horizontal",
+  "contexto": "En una fábrica de arepas el costo medio de producción en función del número de docenas se modela con una parábola que abre hacia arriba durante la jornada.",
+  "enunciado": "¿En qué puntos la parábola de la gráfica corta al eje horizontal?",
+  "opciones": {
+   "A": "(1, 0) y (3, 0)",
+   "B": "(-1, 0) y (-3, 0)",
+   "C": "(0, 1) y (0, 3)",
+   "D": "(1, 0) y (4, 0)"
+  },
+  "clave_resp": "A",
+  "justificacion": "La curva cruza el eje horizontal en x = 1 y x = 3, y en esos puntos la altura es cero. Por eso los cortes son (1, 0) y (3, 0), que además son las soluciones de x² -4 x +3 = 0.",
+  "distractores": {
+   "B": "Cambia el signo de las dos raíces.",
+   "C": "Invierte el orden de las coordenadas y busca los cortes con el eje vertical.",
+   "D": "Desplaza una de las raíces una unidad."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.3",
+  "categoria": "algebra_calculo",
+  "contenido": "Representación gráfica y algebraica de funciones racionales, trigonométricas, polinomiales, exponenciales y logarítmicas; propiedades básicas, periodicidad, dominios y rangos, condiciones de crecimiento e intersecciones con otras funciones",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "h(x)=x^2-4x+3"
+  ],
+  "estilo": {
+   "color": {
+    "h": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "h": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -0.19999999999999996,
+   4.2,
+   -2.2,
+   1.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g10-01",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 1.29
+ },
+ {
+  "titulo": "Raíces de la parábola del costo",
+  "contexto": "En una fábrica de arepas el costo medio de producción en función del número de docenas se modela con una parábola que abre hacia arriba durante la jornada.",
+  "enunciado": "¿En qué puntos la parábola de la gráfica corta al eje horizontal?",
+  "opciones": {
+   "A": "(-2, 0) y (4, 0)",
+   "B": "(2, 0) y (-4, 0)",
+   "C": "(0, -2) y (0, 4)",
+   "D": "(-2, 0) y (5, 0)"
+  },
+  "clave_resp": "A",
+  "justificacion": "La curva cruza el eje horizontal en x = -2 y x = 4, y en esos puntos la altura es cero. Por eso los cortes son (-2, 0) y (4, 0), que además son las soluciones de x² -2 x -8 = 0.",
+  "distractores": {
+   "B": "Cambia el signo de las dos raíces.",
+   "C": "Invierte el orden de las coordenadas y busca los cortes con el eje vertical.",
+   "D": "Desplaza una de las raíces una unidad."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.3",
+  "categoria": "algebra_calculo",
+  "contenido": "Representación gráfica y algebraica de funciones racionales, trigonométricas, polinomiales, exponenciales y logarítmicas; propiedades básicas, periodicidad, dominios y rangos, condiciones de crecimiento e intersecciones con otras funciones",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "h(x)=x^2-2x-8"
+  ],
+  "estilo": {
+   "color": {
+    "h": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "h": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -3.2,
+   5.2,
+   -2.2,
+   1.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g10-02",
+  "grado": 10,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 2.47
+ },
+ {
+  "titulo": "Vértice del costo medio",
+  "contexto": "En una fábrica de arepas el costo medio de producción en función del número de docenas se modela con una parábola que abre hacia arriba durante la jornada.",
+  "enunciado": "¿Cuál es el vértice de la parábola que aparece en la gráfica?",
+  "opciones": {
+   "A": "(3, 2)",
+   "B": "(-3, 2)",
+   "C": "(3, -2)",
+   "D": "(-3, -2)"
+  },
+  "clave_resp": "A",
+  "justificacion": "La curva alcanza su punto extremo en x = 3 y allí la altura es 2, así que el vértice es (3, 2). A partir de ese punto la gráfica vuelve a abrirse hacia arriba.",
+  "distractores": {
+   "B": "Cambia el signo de la coordenada horizontal del vértice.",
+   "C": "Cambia el signo de la coordenada vertical del vértice.",
+   "D": "Cambia el signo de las dos coordenadas."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.3",
+  "categoria": "algebra_calculo",
+  "contenido": "Representación gráfica y algebraica de funciones racionales, trigonométricas, polinomiales, exponenciales y logarítmicas; propiedades básicas, periodicidad, dominios y rangos, condiciones de crecimiento e intersecciones con otras funciones",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "h(x)=(x-3)^2+2"
+  ],
+  "estilo": {
+   "color": {
+    "h": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "h": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   0.8,
+   5.2,
+   0.8,
+   6.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g10-03",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 1.23
+ },
+ {
+  "titulo": "Punto mínimo del consumo",
+  "contexto": "En una vivienda de Bucaramanga la familia anotó durante varias semanas el consumo de agua de la factura para revisar sus hábitos y reducir el gasto del próximo semestre.",
+  "enunciado": "¿Cuál es el vértice de la parábola que aparece en la gráfica?",
+  "opciones": {
+   "A": "(-1, -4)",
+   "B": "(1, -4)",
+   "C": "(-1, 4)",
+   "D": "(1, 4)"
+  },
+  "clave_resp": "A",
+  "justificacion": "La curva alcanza su punto extremo en x = -1 y allí la altura es -4, así que el vértice es (-1, -4). A partir de ese punto la gráfica vuelve a abrirse hacia arriba.",
+  "distractores": {
+   "B": "Cambia el signo de la coordenada horizontal del vértice.",
+   "C": "Cambia el signo de la coordenada vertical del vértice.",
+   "D": "Cambia el signo de las dos coordenadas."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.3",
+  "categoria": "algebra_calculo",
+  "contenido": "Representación gráfica y algebraica de funciones racionales, trigonométricas, polinomiales, exponenciales y logarítmicas; propiedades básicas, periodicidad, dominios y rangos, condiciones de crecimiento e intersecciones con otras funciones",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "h(x)=(x+1)^2-4"
+  ],
+  "estilo": {
+   "color": {
+    "h": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "h": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -3.2,
+   1.2,
+   -5.2,
+   0.19999999999999996
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g10-04",
+  "grado": 10,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2",
+  "proporcion": 1.23
+ },
+ {
+  "titulo": "Razón de cambio del puntaje",
+  "contexto": "En el campeonato del colegio se registró la cantidad de puntos anotados por partido y los estudiantes representaron los datos en un plano cartesiano para comparar el rendimiento.",
+  "enunciado": "¿Cuál es la razón de cambio de la situación representada, en puntos por unidad de tiempo?",
+  "opciones": {
+   "A": "6",
+   "B": "22",
+   "C": "18",
+   "D": "3"
+  },
+  "clave_resp": "A",
+  "justificacion": "La recta pasa por (0, 4) y (3, 22). La razón de cambio es el cambio en y dividido entre el cambio en x: (22 − 4) ÷ (3 − 0) = 6.",
+  "distractores": {
+   "B": "Toma el último valor de la gráfica como si fuera la razón de cambio.",
+   "C": "Calcula solo el cambio total en y y se detiene ahí.",
+   "D": "Divide la razón de cambio entre dos sin justificación."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.2",
+  "categoria": "estadistica",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(0,4)",
+   "B=(3,22)",
+   "r=Line(A,B)"
+  ],
+  "estilo": {
+   "color": {
+    "r": [
+     20,
+     110,
+     180
+    ],
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "r": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   4.2,
+   2.8,
+   23.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g10-05",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "1",
+  "proporcion": 3.78
+ },
+ {
+  "titulo": "Razón de cambio del recorrido",
+  "contexto": "Un bus intermunicipal viaja a velocidad constante por una carretera plana y el conductor anotó la distancia recorrida frente al tiempo para calcular cuánto avanzará en los próximos viajes.",
+  "enunciado": "¿Cuál es la razón de cambio de la situación representada, en kilómetros por unidad de tiempo?",
+  "opciones": {
+   "A": "5",
+   "B": "30",
+   "C": "20",
+   "D": "2,5"
+  },
+  "clave_resp": "A",
+  "justificacion": "La recta pasa por (0, 10) y (4, 30). La razón de cambio es el cambio en y dividido entre el cambio en x: (30 − 10) ÷ (4 − 0) = 5.",
+  "distractores": {
+   "B": "Toma el último valor de la gráfica como si fuera la razón de cambio.",
+   "C": "Calcula solo el cambio total en y y se detiene ahí.",
+   "D": "Divide la razón de cambio entre dos sin justificación."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.2",
+  "categoria": "estadistica",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(0,10)",
+   "B=(4,30)",
+   "r=Line(A,B)"
+  ],
+  "estilo": {
+   "color": {
+    "r": [
+     20,
+     110,
+     180
+    ],
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "r": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   5.2,
+   8.8,
+   31.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g10-06",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "1",
+  "proporcion": 3.5
+ },
+ {
+  "titulo": "Encuentro de dos rectas",
+  "contexto": "En la feria de ciencias un equipo representó con rectas las ganancias de dos puestos de comida y discutieron qué significa que las rectas no se crucen en el plano.",
+  "enunciado": "¿En qué punto se cortan las dos rectas de la gráfica?",
+  "opciones": {
+   "A": "(3, 7)",
+   "B": "(-2, 10)",
+   "C": "(7, 3)",
+   "D": "(4, 6)"
+  },
+  "clave_resp": "A",
+  "justificacion": "En el punto de corte las dos rectas tienen el mismo valor de y. Igualando las expresiones se obtiene x = 3 y, al reemplazar en cualquiera de las dos, y = 7. El corte es (3, 7).",
+  "distractores": {
+   "B": "Toma los cortes con el eje vertical como si fueran el punto de corte entre las rectas.",
+   "C": "Invierte el orden de las coordenadas del punto.",
+   "D": "Se equivoca en una unidad al despejar el valor de x."
+  },
+  "competencia": "argumentacion",
+  "evidencia": "3.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=3x-2",
+   "g(x)=-1x+10"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ],
+    "g": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6,
+    "g": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   4.2,
+   -3.2,
+   11.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g10-07",
+  "grado": 10,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "3",
+  "proporcion": 2.67
+ },
+ {
+  "titulo": "Costo del envío",
+  "contexto": "En una empresa de mensajería el costo de enviar un paquete se modela con una recta donde el eje horizontal representa los kilogramos y el vertical el costo en miles de pesos.",
+  "enunciado": "Según la recta de la gráfica, ¿cuántos miles de pesos corresponden a x = 3?",
+  "opciones": {
+   "A": "14",
+   "B": "16",
+   "C": "12",
+   "D": "20"
+  },
+  "clave_resp": "A",
+  "justificacion": "En la gráfica, cuando x = 3 la recta está a la altura y = 14, porque 6 × 3 - 4 = 14. Ese es el valor que se lee en el eje vertical.",
+  "distractores": {
+   "B": "Suma dos unidades por error de lectura sobre el eje vertical.",
+   "C": "Suma la pendiente en lugar de multiplicarla por el valor de x.",
+   "D": "Resta la pendiente cuando la recta es creciente."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=6x-4"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   4.2,
+   -5.2,
+   15.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g10-08",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "1",
+  "proporcion": 3.78
+ },
+ {
+  "titulo": "Vértice de la parábola del costo",
+  "contexto": "En una fábrica de arepas el costo medio de producción en función del número de docenas se modela con una parábola que abre hacia arriba durante la jornada.",
+  "enunciado": "¿Cuál es el vértice de la parábola que aparece en la gráfica?",
+  "opciones": {
+   "A": "(4, -3)",
+   "B": "(-4, -3)",
+   "C": "(4, 3)",
+   "D": "(-4, 3)"
+  },
+  "clave_resp": "A",
+  "justificacion": "La curva alcanza su punto extremo en x = 4 y allí la altura es -3, así que el vértice es (4, -3). A partir de ese punto la gráfica vuelve a abrirse hacia arriba.",
+  "distractores": {
+   "B": "Cambia el signo de la coordenada horizontal del vértice.",
+   "C": "Cambia el signo de la coordenada vertical del vértice.",
+   "D": "Cambia el signo de las dos coordenadas."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.3",
+  "categoria": "algebra_calculo",
+  "contenido": "Representación gráfica y algebraica de funciones racionales, trigonométricas, polinomiales, exponenciales y logarítmicas; propiedades básicas, periodicidad, dominios y rangos, condiciones de crecimiento e intersecciones con otras funciones",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "h(x)=(x-4)^2-3"
+  ],
+  "estilo": {
+   "color": {
+    "h": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "h": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   1.8,
+   6.2,
+   -4.2,
+   1.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g11-01",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 1.23
+ },
+ {
+  "titulo": "Mínimo del rendimiento",
+  "contexto": "En la huerta escolar los estudiantes midieron el crecimiento de una planta cada semana y ubicaron los datos en un plano cartesiano para comparar el desarrollo con el de otros cursos.",
+  "enunciado": "¿Cuál es el vértice de la parábola que aparece en la gráfica?",
+  "opciones": {
+   "A": "(-2, 1)",
+   "B": "(2, 1)",
+   "C": "(-2, -1)",
+   "D": "(2, -1)"
+  },
+  "clave_resp": "A",
+  "justificacion": "La curva alcanza su punto extremo en x = -2 y allí la altura es 1, así que el vértice es (-2, 1). A partir de ese punto la gráfica vuelve a abrirse hacia arriba.",
+  "distractores": {
+   "B": "Cambia el signo de la coordenada horizontal del vértice.",
+   "C": "Cambia el signo de la coordenada vertical del vértice.",
+   "D": "Cambia el signo de las dos coordenadas."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.3",
+  "categoria": "algebra_calculo",
+  "contenido": "Representación gráfica y algebraica de funciones racionales, trigonométricas, polinomiales, exponenciales y logarítmicas; propiedades básicas, periodicidad, dominios y rangos, condiciones de crecimiento e intersecciones con otras funciones",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "h(x)=(x+2)^2+1"
+  ],
+  "estilo": {
+   "color": {
+    "h": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "h": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -4.2,
+   0.19999999999999996,
+   -0.19999999999999996,
+   5.2
+  ],
+  "cuadrado": true,
+  "clave": "sit-math-geo-g11-02",
+  "grado": 11,
+  "dificultad": "alta",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2",
+  "proporcion": 1.23
+ },
+ {
+  "titulo": "Raíces del modelo cuadrático",
+  "contexto": "En una vivienda de Bucaramanga la familia anotó durante varias semanas el consumo de agua de la factura para revisar sus hábitos y reducir el gasto del próximo semestre.",
+  "enunciado": "¿En qué puntos la parábola de la gráfica corta al eje horizontal?",
+  "opciones": {
+   "A": "(-3, 0) y (2, 0)",
+   "B": "(3, 0) y (-2, 0)",
+   "C": "(0, -3) y (0, 2)",
+   "D": "(-3, 0) y (3, 0)"
+  },
+  "clave_resp": "A",
+  "justificacion": "La curva cruza el eje horizontal en x = -3 y x = 2, y en esos puntos la altura es cero. Por eso los cortes son (-3, 0) y (2, 0), que además son las soluciones de x² +1 x -6 = 0.",
+  "distractores": {
+   "B": "Cambia el signo de las dos raíces.",
+   "C": "Invierte el orden de las coordenadas y busca los cortes con el eje vertical.",
+   "D": "Desplaza una de las raíces una unidad."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.3",
+  "categoria": "algebra_calculo",
+  "contenido": "Representación gráfica y algebraica de funciones racionales, trigonométricas, polinomiales, exponenciales y logarítmicas; propiedades básicas, periodicidad, dominios y rangos, condiciones de crecimiento e intersecciones con otras funciones",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "h(x)=x^2+1x-6"
+  ],
+  "estilo": {
+   "color": {
+    "h": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "h": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -4.2,
+   3.2,
+   -2.2,
+   1.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g11-03",
+  "grado": 11,
+  "dificultad": "alta",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2",
+  "proporcion": 2.18
+ },
+ {
+  "titulo": "Razón de cambio de la producción",
+  "contexto": "En la panadería del barrio se registró la cantidad de panes producidos por hora desde que se enciende el horno, para estimar la producción de las horas siguientes y programar la jornada.",
+  "enunciado": "¿Cuál es la razón de cambio de la situación representada, en panes por unidad de tiempo?",
+  "opciones": {
+   "A": "40",
+   "B": "320",
+   "C": "200",
+   "D": "20"
+  },
+  "clave_resp": "A",
+  "justificacion": "La recta pasa por (0, 120) y (5, 320). La razón de cambio es el cambio en y dividido entre el cambio en x: (320 − 120) ÷ (5 − 0) = 40.",
+  "distractores": {
+   "B": "Toma el último valor de la gráfica como si fuera la razón de cambio.",
+   "C": "Calcula solo el cambio total en y y se detiene ahí.",
+   "D": "Divide la razón de cambio entre dos sin justificación."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.2",
+  "categoria": "estadistica",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(0,120)",
+   "B=(5,320)",
+   "r=Line(A,B)"
+  ],
+  "estilo": {
+   "color": {
+    "r": [
+     20,
+     110,
+     180
+    ],
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "r": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   6.2,
+   118.8,
+   321.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g11-04",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "1",
+  "proporcion": 27.35
+ },
+ {
+  "titulo": "Razón de cambio del recorrido",
+  "contexto": "Un bus intermunicipal viaja a velocidad constante por una carretera plana y el conductor anotó la distancia recorrida frente al tiempo para calcular cuánto avanzará en los próximos viajes.",
+  "enunciado": "¿Cuál es la razón de cambio de la situación representada, en kilómetros por unidad de tiempo?",
+  "opciones": {
+   "A": "10",
+   "B": "75",
+   "C": "60",
+   "D": "5"
+  },
+  "clave_resp": "A",
+  "justificacion": "La recta pasa por (0, 15) y (6, 75). La razón de cambio es el cambio en y dividido entre el cambio en x: (75 − 15) ÷ (6 − 0) = 10.",
+  "distractores": {
+   "B": "Toma el último valor de la gráfica como si fuera la razón de cambio.",
+   "C": "Calcula solo el cambio total en y y se detiene ahí.",
+   "D": "Divide la razón de cambio entre dos sin justificación."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.2",
+  "categoria": "estadistica",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "A=(0,15)",
+   "B=(6,75)",
+   "r=Line(A,B)"
+  ],
+  "estilo": {
+   "color": {
+    "r": [
+     20,
+     110,
+     180
+    ],
+    "A": [
+     200,
+     30,
+     60
+    ],
+    "B": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "r": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6
+   },
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   7.2,
+   13.8,
+   76.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g11-05",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "1",
+  "proporcion": 7.43
+ },
+ {
+  "titulo": "Cruce de dos modelos lineales",
+  "contexto": "En la feria de ciencias un equipo representó con rectas las ganancias de dos puestos de comida y discutieron qué significa que las rectas no se crucen en el plano.",
+  "enunciado": "¿En qué punto se cortan las dos rectas de la gráfica?",
+  "opciones": {
+   "A": "(3, 10)",
+   "B": "(4, 13)",
+   "C": "(10, 3)",
+   "D": "(4, 9)"
+  },
+  "clave_resp": "A",
+  "justificacion": "En el punto de corte las dos rectas tienen el mismo valor de y. Igualando las expresiones se obtiene x = 3 y, al reemplazar en cualquiera de las dos, y = 10. El corte es (3, 10).",
+  "distractores": {
+   "B": "Toma los cortes con el eje vertical como si fueran el punto de corte entre las rectas.",
+   "C": "Invierte el orden de las coordenadas del punto.",
+   "D": "Se equivoca en una unidad al despejar el valor de x."
+  },
+  "competencia": "argumentacion",
+  "evidencia": "3.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=2x+4",
+   "g(x)=-1x+13"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ],
+    "g": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6,
+    "g": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   4.2,
+   2.8,
+   14.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g11-06",
+  "grado": 11,
+  "dificultad": "alta",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "3",
+  "proporcion": 2.11
+ },
+ {
+  "titulo": "Constante del taller",
+  "contexto": "En el taller de bicicletas el mecánico registró cuántas reparaciones alcanza por día y representó los datos con una recta para organizar los turnos de trabajo de la semana.",
+  "enunciado": "¿Cuál es la constante de proporcionalidad de la recta que pasa por el origen?",
+  "opciones": {
+   "A": "7",
+   "B": "14",
+   "C": "0,14",
+   "D": "8"
+  },
+  "clave_resp": "A",
+  "justificacion": "La recta pasa por (0, 0) y por (1, 7), así que cada unidad de x produce 7 unidades de y. La constante de proporcionalidad es 7.",
+  "distractores": {
+   "B": "Duplica la constante al tomar el valor de y para x = 2.",
+   "C": "Calcula el recíproco de la constante.",
+   "D": "Suma una unidad a la constante."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "categoria": "algebra_calculo",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "f(x)=7x"
+  ],
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": []
+  },
+  "ventana": [
+   -1.2,
+   4.2,
+   -1.2,
+   22.2
+  ],
+  "cuadrado": false,
+  "clave": "sit-math-geo-g11-07",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2",
+  "proporcion": 4.33
+ }
+]

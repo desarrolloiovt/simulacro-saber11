@@ -1,1 +1,27 @@
+# Binarios y artefactos de compilación
 *.apk
+*.aab
+build/
+.dart_tool/
+.gradle/
+.framework/
+.flutter-plugins
+.flutter-plugins-dependencies
+android/local.properties
+
+# Claves y certificados (nunca al repositorio)
+*.jks
+*.keystore
+*.p12
+*.key
+*.pem
+key.properties
+app-estudiante/cert/
+
+# Caché de herramientas y registros
+.firebase/
+.firebase/*.log
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store

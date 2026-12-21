@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /contenido/estilos-contenido.css
+
+Sitemap: https://banco-saber11.web.app/sitemap.xml

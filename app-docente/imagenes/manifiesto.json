@@ -1,0 +1,32 @@
+{
+ "sit-math-0001_p01": {
+  "clave": "sit-math-0001_p01",
+  "situacion": "sit-math-0001",
+  "pregunta": "p01",
+  "titulo": "Consumo mensual de agua en el hogar",
+  "grado": 11,
+  "categoria": "estadistica",
+  "archivo": "/media/iovalenciat/Datos5/01-Apps/App Prueba Saber/imagenes/sit-math-0001_p01.png",
+  "prompt": "flat vector textbook illustration of a bright kitchen with a paper water bill on the table and a bar chart of five monthly water consumption bars above it, water drops, clean lines, soft warm palette, high quality, no text, no letters, no numbers",
+  "semilla": 20260001,
+  "ancho": 1024,
+  "alto": 768,
+  "segundos": 6.0,
+  "modelo": "sd_xl_turbo_1.0_fp16.safetensors"
+ },
+ "sit-math-0001_p02": {
+  "clave": "sit-math-0001_p02",
+  "situacion": "sit-math-0001",
+  "pregunta": "p02",
+  "titulo": "Consumo mensual de agua en el hogar",
+  "grado": 11,
+  "categoria": "estadistica",
+  "archivo": "/media/iovalenciat/Datos5/01-Apps/App Prueba Saber/imagenes/sit-math-0001_p02.png",
+  "prompt": "flat vector textbook illustration of a large bar chart with five vertical bars of different heights, a dashed average line across the bars and a bracket marking the difference between the tallest and shortest bar, water droplets motif, clean lines, soft warm palette, high quality, no text, no letters, no numbers",
+  "semilla": 20260002,
+  "ancho": 1024,
+  "alto": 768,
+  "segundos": 6.0,
+  "modelo": "sd_xl_turbo_1.0_fp16.safetensors"
+ }
+}

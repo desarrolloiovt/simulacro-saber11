@@ -1,0 +1,612 @@
+[
+ {
+  "clave": "sit-math-geo-0001",
+  "grado": 5,
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "afirmacion": "1",
+  "categoria": "geometria",
+  "tipo_contenido": "generico",
+  "contenido": "Sistemas de coordenadas cartesianas",
+  "tipo_contexto": "familiar_personal",
+  "dificultad": "baja",
+  "titulo": "Puntos en el plano cartesiano",
+  "contexto": "En la clase de matemáticas, la profesora proyectó un plano cartesiano y ubicó cuatro puntos que representan las casas de cuatro estudiantes del grado quinto en un mapa del barrio. Cada estudiante debe reconocer en el plano la posición exacta de su casa antes de salir al descanso.",
+  "enunciado": "Observa los cuatro puntos del plano. ¿Cuál de ellos se encuentra en la posición (3, 2)?",
+  "opciones": {
+   "A": "El punto P",
+   "B": "El punto Q",
+   "C": "El punto R",
+   "D": "El punto S"
+  },
+  "clave_resp": "C",
+  "justificacion": "El punto R se ubica en la columna 3 del eje horizontal (x = 3) y en la fila 2 del eje vertical (y = 2), es decir, en la posición (3, 2). Los otros puntos tienen coordenadas distintas: P = (1, 2), Q = (2, 3) y S = (4, 1).",
+  "distractores": {
+   "A": "Invierte el orden de las coordenadas y busca (2, 3), que corresponde al punto Q.",
+   "B": "Se queda con el punto Q, cuyas coordenadas son (2, 3), y lo confunde con (3, 2).",
+   "D": "Lee solo el primer valor y elige el punto más alejado del eje vertical, que es S = (4, 1)."
+  },
+  "ggb": [
+   "P=(1,2)",
+   "Q=(2,3)",
+   "R=(3,2)",
+   "S=(4,1)"
+  ],
+  "ventana": [
+   -1,
+   5.5,
+   -1,
+   4.5
+  ],
+  "cuadrado": true,
+  "estilo": {
+   "color": {
+    "P": [
+     200,
+     30,
+     60
+    ],
+    "Q": [
+     200,
+     30,
+     60
+    ],
+    "R": [
+     200,
+     30,
+     60
+    ],
+    "S": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {},
+   "punto": {
+    "P": 6,
+    "Q": 6,
+    "R": 6,
+    "S": 6
+   },
+   "ocultaEtiqueta": []
+  }
+ },
+ {
+  "clave": "sit-math-geo-0002",
+  "grado": 6,
+  "competencia": "interpretacion",
+  "evidencia": "1.2",
+  "afirmacion": "1",
+  "categoria": "estadistica",
+  "tipo_contenido": "generico",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)",
+  "tipo_contexto": "matematico_cientifico",
+  "dificultad": "media",
+  "titulo": "Temperatura durante la mañana",
+  "contexto": "Durante una mañana de diciembre, una estudiante registró con un termómetro digital la temperatura del patio de su colegio cada dos horas, entre las 8:00 a. m. y las 4:00 p. m. Después ubicó cada registro sobre un plano cartesiano para mostrárselo a sus compañeros y discutir cómo cambió el clima.",
+  "enunciado": "Según los puntos ubicados en el plano, ¿a qué hora la temperatura registrada fue de 26 °C?",
+  "opciones": {
+   "A": "A las 10:00 a. m.",
+   "B": "A las 12:00 m.",
+   "C": "A las 2:00 p. m.",
+   "D": "A las 4:00 p. m."
+  },
+  "clave_resp": "C",
+  "justificacion": "El punto que está a la altura de 26 °C sobre el eje vertical corresponde a las 14 horas, es decir, a las 2:00 p. m. Los demás registros fueron 18 °C a las 8:00, 20 °C a las 10:00, 24 °C a las 12:00 y 23 °C a las 16:00.",
+  "distractores": {
+   "A": "Confunde el registro de 20 °C de las 10:00 con el valor máximo de la mañana.",
+   "B": "Lee un punto intermedio de la gráfica en lugar del más alto.",
+   "D": "Toma el último registro de la jornada, cuando la temperatura ya había bajado a 23 °C."
+  },
+  "ggb": [
+   "A=(8,18)",
+   "B=(10,20)",
+   "C=(12,24)",
+   "D=(14,26)",
+   "E=(16,23)"
+  ],
+  "ventana": [
+   6,
+   18,
+   15,
+   29
+  ],
+  "cuadrado": false,
+  "estilo": {
+   "color": {
+    "A": [
+     20,
+     110,
+     180
+    ],
+    "B": [
+     20,
+     110,
+     180
+    ],
+    "C": [
+     20,
+     110,
+     180
+    ],
+    "D": [
+     20,
+     110,
+     180
+    ],
+    "E": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {},
+   "punto": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 6,
+    "E": 6
+   },
+   "ocultaEtiqueta": []
+  }
+ },
+ {
+  "clave": "sit-math-geo-0003",
+  "grado": 7,
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "afirmacion": "2",
+  "categoria": "algebra_calculo",
+  "tipo_contenido": "generico",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contexto": "laboral_ocupacional",
+  "dificultad": "media",
+  "titulo": "Pendiente de una recta",
+  "contexto": "En una empresa de mensajería, el costo de enviar un paquete pequeño se modela con una recta en un plano cartesiano, donde el eje horizontal representa los kilogramos y el eje vertical el costo en miles de pesos. El gerente necesita explicar a los nuevos empleados cómo crece el costo con el peso.",
+  "enunciado": "¿Cuál es la pendiente de la recta que aparece en la gráfica?",
+  "opciones": {
+   "A": "1/2",
+   "B": "1",
+   "C": "2",
+   "D": "-2"
+  },
+  "clave_resp": "C",
+  "justificacion": "Para ir de (0, 1) a (2, 5) la recta sube 4 unidades mientras avanza 2 hacia la derecha, de modo que la pendiente es 4 ÷ 2 = 2. El mismo valor se obtiene entre cualquier par de puntos de la recta, por ejemplo entre (1, 3) y (3, 7).",
+  "distractores": {
+   "A": "Divide el avance horizontal entre la subida vertical y obtiene el recíproco de la pendiente.",
+   "B": "Toma la altura donde la recta corta el eje vertical como si fuera la pendiente.",
+   "D": "Interpreta el crecimiento como un descenso y le asigna signo negativo."
+  },
+  "ggb": [
+   "f(x)=2x+1"
+  ],
+  "ventana": [
+   -3,
+   5,
+   -2,
+   8
+  ],
+  "cuadrado": true,
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": [
+    "f"
+   ]
+  }
+ },
+ {
+  "clave": "sit-math-geo-0004",
+  "grado": 8,
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "afirmacion": "2",
+  "categoria": "geometria",
+  "tipo_contenido": "no_generico",
+  "contenido": "Teoremas clásicos, como el de Pitágoras y el de Tales",
+  "tipo_contexto": "comunitario_social",
+  "dificultad": "media",
+  "titulo": "Distancia entre dos puntos",
+  "contexto": "Dos estudiantes de grado octavo dibujaron el plano de una cancha sobre un plano cartesiano, tomando como unidad un metro. La portería está en el punto A y la tienda de hidratación en el punto B; necesitan calcular cuánto recorren cuando van en línea recta de una a otra.",
+  "enunciado": "Si cada unidad del plano equivale a un metro, ¿cuántos metros recorren en línea recta del punto A al punto B?",
+  "opciones": {
+   "A": "3 m",
+   "B": "5 m",
+   "C": "7 m",
+   "D": "25 m"
+  },
+  "clave_resp": "B",
+  "justificacion": "Entre A = (-2, 1) y B = (2, 4) la diferencia horizontal es 4 y la vertical es 3. Por el teorema de Pitágoras la distancia es la raíz de 4² + 3² = 16 + 9 = 25, es decir, 5 m.",
+  "distractores": {
+   "A": "Suma solo la diferencia vertical (3) y responde esa cantidad.",
+   "C": "Suma las diferencias 4 + 3 sin aplicar el teorema de Pitágoras.",
+   "D": "Calcula 4² + 3² = 25 y se queda con ese valor sin extraer la raíz."
+  },
+  "ggb": [
+   "A=(-2,1)",
+   "B=(2,4)",
+   "s=Segment(A,B)"
+  ],
+  "ventana": [
+   -4,
+   4,
+   -0.5,
+   5.5
+  ],
+  "cuadrado": true,
+  "estilo": {
+   "color": {
+    "s": [
+     200,
+     30,
+     60
+    ]
+   },
+   "grosor": {
+    "s": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6
+   },
+   "ocultaEtiqueta": [
+    "s"
+   ]
+  }
+ },
+ {
+  "clave": "sit-math-geo-0005",
+  "grado": 9,
+  "competencia": "argumentacion",
+  "evidencia": "3.1",
+  "afirmacion": "3",
+  "categoria": "geometria",
+  "tipo_contenido": "generico",
+  "contenido": "Relaciones de paralelismo y ortogonalidad entre rectas",
+  "tipo_contexto": "comunitario_social",
+  "dificultad": "alta",
+  "titulo": "Dos rectas paralelas",
+  "contexto": "En una feria de ciencias, un equipo representó con dos rectas en un plano cartesiano las ganancias de dos puestos de comida. Al graficarlas notaron que las rectas nunca se cruzaban y discutieron si el sistema de ecuaciones que las describe tiene solución.",
+  "enunciado": "¿Cuántas soluciones tiene el sistema formado por las dos rectas de la gráfica?",
+  "opciones": {
+   "A": "Ninguna, porque las rectas son paralelas y no se cortan",
+   "B": "Una, porque se cortan en el punto (2, -1)",
+   "C": "Dos, una por cada recta dibujada",
+   "D": "Infinitas, porque las dos rectas siguen en el plano"
+  },
+  "clave_resp": "A",
+  "justificacion": "Las dos rectas tienen la misma pendiente (2) y distinto punto de corte con el eje vertical: 1 y -3. Por eso son paralelas y nunca se intersecan, así que el sistema no tiene solución.",
+  "distractores": {
+   "B": "Supone un corte en el punto medio entre los dos cortes del eje vertical, sin verificar que las rectas no se tocan.",
+   "C": "Interpreta cada recta como una solución, cuando una sola recta tiene infinitos puntos.",
+   "D": "Confunde rectas paralelas con rectas coincidentes, que son las únicas con infinitas soluciones."
+  },
+  "ggb": [
+   "f(x)=2x+1",
+   "g(x)=2x-3"
+  ],
+  "ventana": [
+   -4,
+   4,
+   -6,
+   6
+  ],
+  "cuadrado": true,
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ],
+    "g": [
+     240,
+     140,
+     20
+    ]
+   },
+   "grosor": {
+    "f": 6,
+    "g": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": [
+    "f",
+    "g"
+   ]
+  }
+ },
+ {
+  "clave": "sit-math-geo-0006",
+  "grado": 10,
+  "competencia": "formulacion",
+  "evidencia": "2.3",
+  "afirmacion": "2",
+  "categoria": "algebra_calculo",
+  "tipo_contenido": "no_generico",
+  "contenido": "Representación gráfica y algebraica de funciones racionales, trigonométricas, polinomiales, exponenciales y logarítmicas; propiedades básicas, periodicidad, dominios y rangos, condiciones de crecimiento e intersecciones con otras funciones",
+  "tipo_contexto": "laboral_ocupacional",
+  "dificultad": "media",
+  "titulo": "El vértice de una parábola",
+  "contexto": "En una fábrica de arepas, el costo medio de producción en función del número de docenas se modela con una parábola que abre hacia arriba. La gerente quiere conocer el punto más bajo de la gráfica para decidir cuántas docenas conviene producir en cada lote.",
+  "enunciado": "¿Cuál es el vértice de la parábola que aparece en la gráfica?",
+  "opciones": {
+   "A": "(-2, -1)",
+   "B": "(2, -1)",
+   "C": "(2, 1)",
+   "D": "(4, 3)"
+  },
+  "clave_resp": "B",
+  "justificacion": "La parábola desciende hasta el punto (2, -1) y luego vuelve a subir, así que ese es su vértice. Además corta el eje horizontal en (1, 0) y (3, 0), valores que se obtienen al resolver x² - 4x + 3 = 0.",
+  "distractores": {
+   "A": "Cambia el signo de la coordenada horizontal y ubica el vértice al otro lado del eje vertical.",
+   "C": "Cambia el signo de la coordenada vertical y toma el punto simétrico respecto del eje horizontal.",
+   "D": "Escoge uno de los cortes con el eje horizontal en lugar del punto más bajo de la curva."
+  },
+  "ggb": [
+   "h(x)=x^2-4x+3"
+  ],
+  "ventana": [
+   -1,
+   5,
+   -2,
+   5
+  ],
+  "cuadrado": true,
+  "estilo": {
+   "color": {
+    "h": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "h": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": [
+    "h"
+   ]
+  }
+ },
+ {
+  "clave": "sit-math-geo-0007",
+  "grado": 10,
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "afirmacion": "1",
+  "categoria": "algebra_calculo",
+  "tipo_contenido": "generico",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contexto": "laboral_ocupacional",
+  "dificultad": "baja",
+  "titulo": "Distancia recorrida por un bus",
+  "contexto": "Un bus intermunicipal viaja a velocidad constante por una carretera plana. El conductor registró la distancia recorrida en kilómetros frente al tiempo en horas y representó los datos con una recta, para calcular cuánto avanzará en los próximos viajes sin mirar el tablero.",
+  "enunciado": "Si el bus mantiene la misma velocidad, ¿qué distancia recorre en 3 horas?",
+  "opciones": {
+   "A": "60 km",
+   "B": "120 km",
+   "C": "180 km",
+   "D": "240 km"
+  },
+  "clave_resp": "C",
+  "justificacion": "La recta pasa por (1, 60) y (4, 240), así que la velocidad es 60 km por hora. En 3 horas recorre 3 × 60 = 180 km, que corresponde al punto (3, 180) de la gráfica.",
+  "distractores": {
+   "A": "Lee el valor de una sola hora y lo repite como respuesta.",
+   "B": "Multiplica la velocidad por 2 en lugar de por 3.",
+   "D": "Multiplica la velocidad por 4 y confunde ese punto de la gráfica con las 3 horas."
+  },
+  "ggb": [
+   "d(t)=60t"
+  ],
+  "ventana": [
+   -0.5,
+   5.5,
+   -30,
+   330
+  ],
+  "cuadrado": false,
+  "estilo": {
+   "color": {
+    "d": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "d": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": [
+    "d"
+   ]
+  }
+ },
+ {
+  "clave": "sit-math-geo-0008",
+  "grado": 11,
+  "competencia": "argumentacion",
+  "evidencia": "3.2",
+  "afirmacion": "3",
+  "categoria": "geometria",
+  "tipo_contenido": "generico",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contexto": "familiar_personal",
+  "dificultad": "media",
+  "titulo": "Área de un terreno triangular",
+  "contexto": "Una familia quiere sembrar hortalizas en un terreno triangular ubicado en la esquina de su casa. Con ayuda de una cinta métrica ubicaron los tres vértices en un plano cartesiano donde cada unidad representa un metro, para calcular el área disponible para el cultivo.",
+  "enunciado": "Si cada unidad del plano equivale a un metro, ¿cuál es el área del triángulo?",
+  "opciones": {
+   "A": "8 m²",
+   "B": "10 m²",
+   "C": "12 m²",
+   "D": "24 m²"
+  },
+  "clave_resp": "C",
+  "justificacion": "La base del triángulo va de (0, 0) a (6, 0) y mide 6 m; la altura, desde el vértice (2, 4) hasta la base, mide 4 m. El área es base × altura ÷ 2 = 6 × 4 ÷ 2 = 12 m².",
+  "distractores": {
+   "A": "Divide la base entre dos y resta la altura, en lugar de multiplicar y dividir por dos.",
+   "B": "Resta la altura a la base y toma ese resultado como área.",
+   "D": "Calcula base × altura = 24 y olvida dividir entre dos."
+  },
+  "ggb": [
+   "A=(0,0)",
+   "B=(6,0)",
+   "C=(2,4)",
+   "p=Polygon(A,B,C)"
+  ],
+  "ventana": [
+   -1,
+   7,
+   -1,
+   5
+  ],
+  "cuadrado": true,
+  "estilo": {
+   "color": {
+    "p": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "p": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6,
+    "C": 6
+   },
+   "ocultaEtiqueta": [
+    "p"
+   ]
+  }
+ },
+ {
+  "clave": "sit-math-geo-0009",
+  "grado": 11,
+  "competencia": "interpretacion",
+  "evidencia": "1.2",
+  "afirmacion": "1",
+  "categoria": "estadistica",
+  "tipo_contenido": "generico",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)",
+  "tipo_contexto": "laboral_ocupacional",
+  "dificultad": "media",
+  "titulo": "Razón de cambio en la producción",
+  "contexto": "En una panadería del barrio se registró la cantidad de panes producidos por hora desde que se enciende el horno. Los datos se ubicaron en un plano cartesiano y se trazó la recta que pasa por ellos, para estimar la producción de las horas siguientes.",
+  "enunciado": "¿Cuál es la razón de cambio de la producción, en panes por hora?",
+  "opciones": {
+   "A": "50 panes por hora",
+   "B": "87,5 panes por hora",
+   "C": "200 panes por hora",
+   "D": "350 panes por hora"
+  },
+  "clave_resp": "A",
+  "justificacion": "La recta pasa por (0, 150) y (4, 350). La razón de cambio es (350 - 150) ÷ (4 - 0) = 200 ÷ 4 = 50 panes por hora, valor que coincide con el aumento entre dos horas consecutivas.",
+  "distractores": {
+   "B": "Suma los dos valores de la gráfica y los divide entre cuatro.",
+   "C": "Calcula la diferencia entre 350 y 150 y se detiene ahí.",
+   "D": "Toma el valor final de la producción como si fuera la razón de cambio."
+  },
+  "ggb": [
+   "A=(0,150)",
+   "B=(4,350)",
+   "r=Line(A,B)"
+  ],
+  "ventana": [
+   -0.5,
+   5,
+   -30,
+   380
+  ],
+  "cuadrado": false,
+  "estilo": {
+   "color": {
+    "r": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "r": 6
+   },
+   "punto": {
+    "A": 6,
+    "B": 6
+   },
+   "ocultaEtiqueta": [
+    "r"
+   ]
+  }
+ },
+ {
+  "clave": "sit-math-geo-0010",
+  "grado": 11,
+  "competencia": "formulacion",
+  "evidencia": "2.1",
+  "afirmacion": "2",
+  "categoria": "algebra_calculo",
+  "tipo_contenido": "generico",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)",
+  "tipo_contexto": "matematico_cientifico",
+  "dificultad": "media",
+  "titulo": "Identificar la ecuación de una recta",
+  "contexto": "En una tutoría de matemáticas, el docente entregó a cada estudiante la gráfica de una recta junto con cuatro ecuaciones posibles. La tarea consiste en decidir cuál de las ecuaciones corresponde exactamente a la recta dibujada, revisando el corte con el eje vertical y la inclinación.",
+  "enunciado": "¿Cuál de las siguientes ecuaciones corresponde a la recta de la gráfica?",
+  "opciones": {
+   "A": "y = -2x + 3",
+   "B": "y = -x/2 + 3",
+   "C": "y = x/2 + 3",
+   "D": "y = 2x + 3"
+  },
+  "clave_resp": "B",
+  "justificacion": "La recta corta el eje vertical en 3 y desciende: al avanzar 2 unidades hacia la derecha baja 1, de modo que la pendiente es -1/2. Por eso su ecuación es y = -x/2 + 3, que también pasa por el punto (2, 2).",
+  "distractores": {
+   "A": "Confunde el recíproco de la pendiente con la pendiente misma y conserva el signo negativo.",
+   "C": "Identifica bien el corte con el eje vertical pero supone que la recta asciende.",
+   "D": "Cambia el signo de la pendiente y además toma su recíproco."
+  },
+  "ggb": [
+   "f(x)=-x/2+3"
+  ],
+  "ventana": [
+   -4,
+   8,
+   -1,
+   6
+  ],
+  "cuadrado": true,
+  "estilo": {
+   "color": {
+    "f": [
+     20,
+     110,
+     180
+    ]
+   },
+   "grosor": {
+    "f": 6
+   },
+   "punto": {},
+   "ocultaEtiqueta": [
+    "f"
+   ]
+  }
+ }
+]

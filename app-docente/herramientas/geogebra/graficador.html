@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Graficas cartesianas · GeoGebra</title>
+<style>html,body{margin:0;padding:0;background:#fff;overflow:auto}header{padding:4px 10px;font:12px system-ui;color:#555}
+#ggb{width:1000px;height:720px}</style>
+</head><body>
+<header>Generador de gráficas cartesianas · banco Saber 11 </header>
+<div id="ggb"></div>
+<script src="https://www.geogebra.org/apps/deployggb.js"></script>
+<script>
+var DESTINO = "http://127.0.0.1:8799/guardar";
+var api = null;
+var OCULTABLES = ["function", "segment", "line", "polygon", "triangle", "quadrilateral", "numeric", "conic", "text", "curve", "angle", "vector"];
+
+var params = {
+  appName: "classic", language: "en", width: 1000, height: 720, perspective: "G",
+  showToolBar: false, showAlgebraInput: false, showMenuBar: false, showGrid: true,
+  showAlgebraView: false, showSpreadsheetView: false, showGraphicsView: true,
+  enableRightClick: false, enableLabelDrags: false, showResetIcon: false,
+  showZoomButtons: false, showFullscreenButton: false, customToolBar: " ",
+  showPlane: false, showGrid3D: false, hidePlane: true,
+  appletOnLoad: function (a) {
+    api = a; window.api = a;
+    a.setGridVisible(true); a.setAxesVisible(true, true);
+    a.setPointStyle("FILLED"); a.setRounding("2");
+    window.__ggbListo = true;
+  }
+};
+new GGBApplet(params, true).inject("ggb");
+
+function dormir(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+
+window.esperar = function (ms) {
+  return new Promise(function (res, rej) {
+    var t0 = Date.now();
+    (function ciclo() {
+      if (window.__ggbListo) return res(true);
+      if (Date.now() - t0 > (ms || 45000)) return rej(new Error("GeoGebra no cargó"));
+      setTimeout(ciclo, 300);
+    })();
+  });
+};
+
+window.canvasReal = function () {
+  try {
+    var vp = JSON.parse(api.getViewProperties());
+    if (vp && vp.width > 10 && vp.height > 10) return { ancho: vp.width, alto: vp.height };
+  } catch (e) {}
+  var caja = document.getElementById("ggb");
+  return { ancho: caja.clientWidth, alto: Math.max(caja.clientHeight, 1) };
+};
+
+window.ventanaVisible = function (v, cuadrado, ancho, alto) {
+  var aspecto = ancho / Math.max(alto, 1);
+  var xmin = v[0], xmax = v[1], ymin = v[2], ymax = v[3];
+  var mx = (xmax - xmin) * 0.06, my = (ymax - ymin) * 0.06;
+  xmin -= mx; xmax += mx; ymin -= my; ymax += my;
+  if (cuadrado) {
+    var ax = xmax - xmin, ay = ymax - ymin;
+    if (ax / ay > aspecto) { var ny = ax / aspecto, e1 = (ny - ay) / 2; ymin -= e1; ymax += e1; }
+    else { var nx = ay * aspecto, e2 = (nx - ax) / 2; xmin -= e2; xmax += e2; }
+  }
+  return { xmin: xmin, xmax: xmax, ymin: ymin, ymax: ymax };
+};
+
+window.etiquetasEnXML = function () {
+  var xml = "";
+  try { xml = api.getXML(); } catch (e) { return { error: "sin XML" }; }
+  var visibles = [], ocultas = [];
+  var re = /<element type="([^"]+)" label="([^"]+)">([\s\S]{0,600}?)<\/element>/g, m;
+  while ((m = re.exec(xml)) !== null) {
+    var sh = /<show object="(?:true|false)" label="(true|false)"\/>/.exec(m[3]);
+    var txt = m[1] + ":" + m[2];
+    if (sh && sh[1] === "true") visibles.push(txt); else ocultas.push(txt);
+  }
+  return { visibles: visibles, ocultas: ocultas };
+};
+
+window.aplicarEstilo = async function (e) {
+  var fallos = [], ocultados = [], dudosos = [];
+  var col = (e && e.color) || {}, gro = (e && e.grosor) || {}, pun = (e && e.punto) || {};
+  Object.keys(col).forEach(function (n) { try { api.setColor(n, col[n][0], col[n][1], col[n][2]); } catch (x) { fallos.push("color " + n); } });
+  Object.keys(gro).forEach(function (n) { try { api.setLineThickness(n, gro[n]); } catch (x) { fallos.push("grosor " + n); } });
+  Object.keys(pun).forEach(function (n) { try { api.setPointSize(n, pun[n]); } catch (x) { fallos.push("punto " + n); } });
+
+  await dormir(180);                 /* dejar que GeoGebra recalcule tipos */
+  var nombres = api.getAllObjectNames() || [];
+  nombres.forEach(function (n) {
+    var t = "";
+    try { t = api.getObjectType(n); } catch (x) { t = ""; }
+    if (OCULTABLES.indexOf(t) !== -1) {
+      try { api.setLabelVisible(n, false); ocultados.push(n); } catch (x) { fallos.push("etiqueta " + n); }
+    } else if (t !== "point") {
+      dudosos.push(n + ":" + t);       /* tipo no reconocido: no se toca */
+    }
+  });
+
+  /* newConstruction() resetea el etiquetado: los puntos se muestran siempre */
+  nombres.forEach(function (n) {
+    var t = "";
+    try { t = api.getObjectType(n); } catch (x) { t = ""; }
+    if (t === "point") {
+      try { api.setLabelVisible(n, true); } catch (x) { fallos.push("mostrar etiqueta " + n); }
+    }
+  });
+
+  await dormir(150);
+  var et = window.etiquetasEnXML();
+  if (et.error) fallos.push(et.error);
+  var mal = (et.visibles || []).filter(function (x) { return x.indexOf("point:") !== 0; });
+  if (mal.length) fallos.push("etiqueta visible en " + mal.join(", "));
+  var puntos = nombres.filter(function (n) {
+    var t = ""; try { t = api.getObjectType(n); } catch (x) { t = ""; } return t === "point";
+  });
+  var sinRotulo = puntos.filter(function (n) { return (et.visibles || []).indexOf("point:" + n) === -1; });
+  if (sinRotulo.length) fallos.push("punto sin rótulo " + sinRotulo.join(", "));
+  return { fallos: fallos, ocultados: ocultados, dudosos: dudosos, visibles: et.visibles || [] };
+};
+
+window.aplicarFigura = function (it) {
+  /* Figuras planas: cada segmento lleva su medida como rótulo (caption + labelMode 3). */
+  var fallos = [], puestas = 0;
+  (it.etiquetas || []).forEach(function (par) {
+    var obj = par[0], texto = String(par[1]).replace(/"/g, "'");
+    try {
+      api.evalCommand('SetCaption(' + obj + ',"' + texto + '")');
+      api.evalCommand('SetLabelMode(' + obj + ',3)');
+      api.setLabelVisible(obj, true);
+      puestas++;
+    } catch (e) { fallos.push("etiqueta " + obj); }
+  });
+  var xml = "";
+  try { xml = api.getXML(); } catch (e) {}
+  (it.etiquetas || []).forEach(function (par) {
+    var obj = par[0];
+    var i = xml.indexOf('label="' + obj + '"');
+    if (i === -1) { fallos.push("objeto ausente " + obj); return; }
+    var trozo = xml.slice(i, i + 400);
+    if (trozo.indexOf('label="true"') === -1) fallos.push("rótulo oculto en " + obj);
+    if (trozo.indexOf('val="3"') === -1) fallos.push("caption sin labelMode 3 en " + obj);
+  });
+  return { fallos: fallos, rotuladas: puestas, objetos: (api.getAllObjectNames() || []).length };
+};
+
+window.preparar = async function (it) {
+  api.newConstruction();
+  var esFigura = (it.modo === "figura");
+  var esSolido = (it.modo === "solido");
+  api.setGridVisible(!esFigura && !esSolido);
+  if (esSolido) {
+    api.setPerspective("T");
+    try { api.setAxesVisible(false, false, false); } catch (e) { api.setAxesVisible(false, false); }
+  } else {
+    api.setAxesVisible(!esFigura, !esFigura);
+  }
+  api.setPointStyle("FILLED");
+  var c = window.canvasReal();
+  var ventana = window.ventanaVisible(it.ventana, esSolido ? true : (it.cuadrado !== false), c.ancho, c.alto);
+  if (!esSolido) {
+    api.setCoordSystem(ventana.xmin, ventana.xmax, ventana.ymin, ventana.ymax);
+  }
+  var fallos = [];
+  (it.ggb || []).forEach(function (cmd) {
+    var ok = false;
+    try { ok = api.evalCommand(cmd); } catch (x) { ok = false; }
+    if (ok !== true) fallos.push("comando: " + cmd);
+  });
+  await dormir(200);
+  var est = { fallos: [], ocultados: [], dudosos: [], visibles: [] };
+  if (it.puntos) {
+    Object.keys(it.puntos).forEach(function (n) {
+      try { api.setPointSize(n, it.puntos[n]); } catch (x) {}
+    });
+  }
+  if (it.colores) {
+    Object.keys(it.colores).forEach(function (n) {
+      try { api.setColor(n, it.colores[n][0], it.colores[n][1], it.colores[n][2]); } catch (x) {}
+    });
+  }
+  if (esFigura || esSolido) {
+    var fg = window.aplicarFigura(it);
+    est.fallos = fg.fallos; est.rotuladas = fg.rotuladas;
+  } else {
+    est = await window.aplicarEstilo(it.estilo);
+  }
+  var vp = {};
+  try { vp = JSON.parse(api.getViewProperties()); } catch (x) { vp = {}; }
+  return { ventana: ventana, fallos: fallos.concat(est.fallos), estilo: est, canvas: c, vp: vp };
+};
+
+window.generarTodo = async function (url, desde, hasta) {
+  await window.esperar(45000);
+  var items = await (await fetch(url, { cache: "no-store" })).json();
+  var salida = [];
+  var ini = (desde === undefined || desde === null) ? 0 : desde;
+  var fin = (hasta === undefined || hasta === null) ? items.length : Math.min(hasta, items.length);
+  for (var i = ini; i < fin; i++) {
+    var it = items[i];
+    try {
+      var p = await window.preparar(it);
+      var png = api.getPNGBase64(2.0, false, 200);
+      var r = await fetch(DESTINO + "?nombre=" + encodeURIComponent(it.clave) + ".png", { method: "POST", body: png });
+      salida.push({ clave: it.clave, estado: r.status, kb: Math.round(png.length * 3 / 4 / 1024),
+                    canvas: [p.canvas.ancho, p.canvas.alto],
+                    escala: [+(p.vp.invXscale || 0).toFixed(6), +(p.vp.invYscale || 0).toFixed(6)],
+                    cuadradas: Math.abs((p.vp.invXscale || 0) - (p.vp.invYscale || 0)) < 1e-6,
+                    fallos: p.fallos, ocultados: p.estilo.ocultados, dudosos: p.estilo.dudosos,
+                    visibles: p.estilo.visibles, rotuladas: p.estilo.rotuladas,
+                    ventana: [p.ventana.xmin.toFixed(1), p.ventana.xmax.toFixed(1), p.ventana.ymin.toFixed(1), p.ventana.ymax.toFixed(1)] });
+    } catch (e) { salida.push({ clave: it.clave, error: String(e) }); }
+  }
+  return salida;
+};
+
+window.auditar = async function (url) {
+  await window.esperar(45000);
+  var items = await (await fetch(url, { cache: "no-store" })).json();
+  var salida = [];
+  for (var i = 0; i < items.length; i++) {
+    var it = items[i];
+    var p = await window.preparar(it);
+    salida.push({ clave: it.clave, fallos: p.fallos, dudosos: p.estilo.dudosos, visibles: p.estilo.visibles,
+                  objetos: (api.getAllObjectNames() || []).map(function (n) {
+                    var v = ""; try { v = api.getValueString(n); } catch (x) {}
+                    var t = ""; try { t = api.getObjectType(n); } catch (x) {}
+                    return n + " (" + t + ") = " + v;
+                  }) });
+  }
+  return salida;
+};
+</script></body></html>

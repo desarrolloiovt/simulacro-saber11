@@ -1,0 +1,142 @@
+[
+ {
+  "prueba": "matematicas",
+  "numero": 1,
+  "clave": "C",
+  "contexto": "A continuación se muestran los resultados de una encuesta que indagó sobre el parque au- tomotor del transporte intermunicipal en Colombia. TRANSPORTE INTERMUNICIPAL DE PASAJEROS Buseta 23% 18% Automóvil Camioneta Campero 18% Bus escalera Bus 24% 9% 7% 1% Microbús Tomado de: Superintendencia de Puertos y Transporte (2009). Gráfica",
+  "enunciado": "Según la información anterior, es correcto afirmar que",
+  "opciones": {
+   "A": "la mayor parte del parque automotor son automóviles, camionetas y camperos.",
+   "B": "la mitad del parque automotor corresponde a automóviles, camionetas y camperos.",
+   "C": "la mayor parte del parque automotor son buses, microbuses y busetas.",
+   "D": "la mitad del parque automotor corresponde a buses, microbuses y busetas."
+  },
+  "fuente": "ICFES. Cuadernillo de prueba Saber 11.° 2014, ejemplo de preguntas, posición 1."
+ },
+ {
+  "prueba": "matematicas",
+  "numero": 2,
+  "clave": "A",
+  "contexto": "Una prueba atlética tiene un récord mundial de 10,49 segundos y un récord olímpico de 10,50 segundos. ¿Es posible que un atleta registre un tiempo, en el mismo tipo de prueba, que rompa",
+  "enunciado": "el récord olímpico pero no el mundial?",
+  "opciones": {
+   "A": "Sí, porque puede registrar, por ejemplo, un tiempo de 10,497 segundos, que está entre los dos tiempos récord.",
+   "B": "Sí, porque puede registrar un tiempo menor que 10,4 y marcaría un nuevo récord.",
+   "C": "No, porque no existe un registro posible entre los dos tiempos récord.",
+   "D": "No, porque cualquier registro menor que el récord olímpico va a ser menor que el récord mundial."
+  },
+  "fuente": "ICFES. Cuadernillo de prueba Saber 11.° 2014, ejemplo de preguntas, posición 2."
+ },
+ {
+  "prueba": "matematicas",
+  "numero": 14,
+  "clave": "D",
+  "contexto": "Considerando solamente los torneos ju- que 11. gados en cancha dura, ¿cuál es el promedio",
+  "enunciado": "de torneos ganados por los cinco jugadores? C. 11, que es el número que equivale en este caso a j.",
+  "opciones": {
+   "A": "1,2",
+   "B": "2,0 D. Uno, pues el racional más cercano",
+   "C": "2,6 a k se halla con j = 10, es decir, con",
+   "D": "4,4 k + 0,1. 8 Matemáticas"
+  },
+  "fuente": "ICFES. Cuadernillo de prueba Saber 11.° 2014, ejemplo de preguntas, posición 14."
+ },
+ {
+  "prueba": "matematicas",
+  "numero": 18,
+  "clave": "B",
+  "contexto": "Con el SFV más los ahorros con los que cuente el grupo familiar y el crédito que obtenga de una entidad financiera, se puede comprar la vivienda. Por tanto, el procedimiento correcto para",
+  "enunciado": "estimar el valor del crédito que debe solicitarse al banco es:",
+  "opciones": {
+   "A": "Valor del crédito = ingresos + ahorros + subsidio + valor de la Vivienda.",
+   "B": "Valor del crédito = valor de la vivienda – ahorros – subsidio.",
+   "C": "Valor del crédito = ingresos + ahorros – subsidio + valor de la Vivienda.",
+   "D": "Valor del crédito = valor de la vivienda + subsidio – ahorros."
+  },
+  "fuente": "ICFES. Cuadernillo de prueba Saber 11.° 2014, ejemplo de preguntas, posición 18."
+ },
+ {
+  "prueba": "matematicas",
+  "numero": 19,
+  "clave": "B",
+  "contexto": "Una persona que observa la información de la tabla elabora la gráfica que se presenta a continuación. Ingresos/Subsidio Subsidio en SMMLV 1 2 3 4 Ingresos Gráfica",
+  "enunciado": "La gráfica presenta una inconsistencia porque",
+  "opciones": {
+   "A": "los ingresos y el subsidio correspondientes se dan en miles de pesos, y no en SMMLV.",
+   "B": "la correspondencia entre ingresos y subsidios es inversa, pero no disminuye de manera constante y continua.",
+   "C": "faltan algunos valores de los subsidios presentados en la tabla.",
+   "D": "los valores del subsidio deben ser ascendentes, pues a menores ingresos, mayor es el subsidio."
+  },
+  "fuente": "ICFES. Cuadernillo de prueba Saber 11.° 2014, ejemplo de preguntas, posición 19."
+ },
+ {
+  "prueba": "lectura_critica",
+  "numero": 32,
+  "clave": "B",
+  "contexto": "¿Cuál de las siguientes afirmaciones sintetiza adecuadamente las ideas contenidas en el",
+  "enunciado": "primer párrafo?",
+  "opciones": {
+   "A": "El que alguien sea justo es un deber que se deriva de la conciencia moral que tienen todos los hombres.",
+   "B": "El que alguien sea justo resulta de una imposición, pues toda persona sin las restricciones y exigencias de la ley buscará satisfacer sus deseos.",
+   "C": "La justicia es una ilusión, ya que lo natural es que una persona busque cumplir sus deseos y alcanzar sus intereses, sin reparar en la igualdad que exige la ley.",
+   "D": "La justicia es un ideal inalcanzable, ya que toda persona, por más justa que aparente ser, tiene intereses propios que pueden llevarla a cometer injusticias."
+  },
+  "fuente": "ICFES. Cuadernillo de prueba Saber 11.° 2014, ejemplo de preguntas, posición 32."
+ },
+ {
+  "prueba": "sociales_ciudadanas",
+  "numero": 73,
+  "clave": "C",
+  "contexto": "Pekín y otras partes de China sufren de elevados niveles de contaminación. Debido a la con- taminación en Pekín, algunos días las autoridades cancelan las actividades deportivas en el ex- terior en colegios y guarderías y recomiendan a niños y ancianos que no salgan a la calle. Aunque se han cerrado centenares de fábricas en la capital y en otros puntos del país, la situación no me- jora. Los expertos consideran que la única solución es que la segunda economía mundial reduzca de forma paulatina su dependencia de las industrias pesadas y apueste por un modelo de energía mixta. Las industrias pesadas, entre ellas los sectores de la construcción y el manufacturero, aportaron el 46 por ciento del Producto Interior Bruto (PIB) en 2012. \"China debería rebajar esta cifra hasta 9 puntos porcentuales entre 2013 y 2030 si quiere cumplir su objetivo de reducción de la contaminación\", señala un experto. Adaptado de: http://www.elpais.com.co/elpais/internacional/noticias/pese-medidas-pekin-y-parte-china-siguen-bajo-elevada-contaminacion.",
+  "enunciado": "En esta situación, ¿cuáles dimensiones están en conflicto?",
+  "opciones": {
+   "A": "La educativa y la ambiental.",
+   "B": "La cultural y la educativa.",
+   "C": "La económica y la ambiental.",
+   "D": "La cultural y la económica."
+  },
+  "fuente": "ICFES. Cuadernillo de prueba Saber 11.° 2014, ejemplo de preguntas, posición 73."
+ },
+ {
+  "prueba": "sociales_ciudadanas",
+  "numero": 74,
+  "clave": "D",
+  "contexto": "Un estudiante se intoxicó con comida que compró a un vendedor ambulante a la salida del colegio. Por esto, el Consejo Directivo del colegio, con la ayuda de la Policía, logró la expulsión de los vendedores ambulantes del sector. De los siguientes, ¿cuál sería un efecto de la expulsión",
+  "enunciado": "de los vendedores?",
+  "opciones": {
+   "A": "El aumento de la inseguridad en las inmediaciones del colegio.",
+   "B": "El aumento de las intoxicaciones alimentarias de los estudiantes en el colegio.",
+   "C": "La disminución del apoyo de la comunidad al Consejo Directivo y a la Policía.",
+   "D": "La disminución de los ingresos de las familias que dependían de esas ventas. PREGUNTA ABIERTA Conteste la siguiente pregunta en su hoja de respuestas, con letra clara y sin salirse del recuadro previsto para ello."
+  },
+  "fuente": "ICFES. Cuadernillo de prueba Saber 11.° 2014, ejemplo de preguntas, posición 74."
+ },
+ {
+  "prueba": "ciencias_naturales",
+  "numero": 76,
+  "clave": "A",
+  "contexto": "Un estudiante desea comparar los valores de las densidades de tres líquidos (agua, etanol y aceite) y para ello hace tres mediciones de una misma masa de líquido (100 g) a tres temperatu- ras. Los resultados obtenidos se muestran en la tabla. Agua Etanol Aceite Densidad Densidad Densidad Temperatura (°C) Temperatura (°C) Temperatura (°C) agua (g/cm3) etanol (g/cm3) aceite (g/cm3) 6 0,99999 3 0,80374 10 0,92252 17 0,99886 8 0,79956 20 0,91553 22 0,99786 34 0,77756 30 0,90852 Con base en la anterior información se puede afirmar que el experimento del estudiante está",
+  "enunciado": "mal planteado, porque",
+  "opciones": {
+   "A": "las temperaturas empleadas no son las mismas, por lo que no se pueden hacer compara- ciones entre las densidades de los tres líquidos.",
+   "B": "no se pueden hacer comparaciones sin medir diferentes volúmenes de los tres líquidos en las temperaturas indicadas.",
+   "C": "es necesario realizar otras mediciones a temperaturas más altas, para saber si el valor de la densidad sigue cambiando.",
+   "D": "el aceite posee propiedades físicas y químicas muy diferentes del agua y del etanol y esto hace que no se puedan comparar."
+  },
+  "fuente": "ICFES. Cuadernillo de prueba Saber 11.° 2014, ejemplo de preguntas, posición 76."
+ },
+ {
+  "prueba": "ciencias_naturales",
+  "numero": 96,
+  "clave": "A",
+  "contexto": "El anabolismo es una forma de meta- bolismo que requiere energía y da como resultado la elaboración de moléculas Productores Consumidores complejas a partir de moléculas simples. Por el contrario, el catabolismo transforma LAGO moléculas complejas en moléculas simples y produce energía. El siguiente esquema Descomponedores muestra los procesos de fotosíntesis y res- piración en plantas. Fotosíntesis: Materia orgánica 6 CO2 + H2O + luz solar (C6H12O6) + 6 O2 C. proveniente de ríos Glucosa Respiración: Productores Consumidores LAGO (C6H12O6) + 6 O2 6 CO2 + H2O + (ATP) Glucosa energía Descomponedores Con base en la información anterior, se Materia orgánica a través de ríos Pesca",
+  "enunciado": "puede afirmar que",
+  "opciones": {
+   "A": "la fotosíntesis es un proceso anabó- lico porque produce glucosa como D. molécula compleja. Pesca Materia orgánica",
+   "B": "la fotosíntesis es un proceso catabó- a través de ríos lico porque requiere energía en for- ma de luz solar. Productores Consumidores",
+   "C": "la respiración es un proceso anabóli- co porque produce energía en forma LAGO de ATP.",
+   "D": "la respiración es un proceso catabólico porque produce moléculas complejas Descomponedores como CO2 y agua. 32 Ciencias Naturales"
+  },
+  "fuente": "ICFES. Cuadernillo de prueba Saber 11.° 2014, ejemplo de preguntas, posición 96."
+ }
+]

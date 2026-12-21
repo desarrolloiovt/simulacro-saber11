@@ -1,0 +1,832 @@
+[
+ {
+  "id": "sit-icfes-cien-2026-feb-046|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 46 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Unos estudiantes analizaron el agua de un río y encontraron que contenía altos niveles de cadmio y plomo, que son metales tóxicos. Al estudiar el origen de la contaminación, descubrieron que los metales provenían de filtraciones de la descomposición de pilas en un botadero de basura cercano. Los estudiantes proponen que, a futuro, se deberían separar las pilas del resto de los desechos en contenedores completamente aislados. Con base en la información anterior, ¿se puede afirmar que la propuesta de los estudiantes es apropiada o inapropiada?",
+  "opciones": {
+   "A": "Inapropiada, porque es mejor desarmar las pilas y luego desecharlas.",
+   "B": "Apropiada, porque se evitaría la presencia de metales pesados en el agua.",
+   "C": "Apropiada, porque luego se podrían reutilizar las pilas desechadas.",
+   "D": "Inapropiada, porque es mejor quemarlas ya que no entrarían en contacto con el agua."
+  },
+  "clave": "B",
+  "competencia": "indagacion",
+  "contenido": "Deforestación"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-047|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 47 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 47 (ICFES).",
+  "enunciado": "Un investigador somete dos grupos de ratones a las siguientes condiciones. Grupo con ejercicio antes del experimento. Grupo sin ejercicio antes del experimento. Él quiere evaluar la capacidad que tienen estos dos grupos de ratones de recordar un lugar, guiados por objetos ubicados en el espacio. Para esto mete los ratones de cada grupo en un tanque con agua durante un minuto por 7 días consecutivos, para que encuentren un recipiente transparente que flota en el tanque y que está señalizado con un triángulo en la pared. El último día registra la trayectoria que recorre cada ratón, como se muestra en la figura. Grupo con ejercicio Grupo sin ejercicio De acuerdo con el experimento, ¿por qué los ratones del grupo con ejercicio ubicaron tan fácilmente el recipiente?",
+  "opciones": {
+   "A": "Porque el triángulo los guio hasta el recipiente.",
+   "B": "Porque nadaron más rápido que los ratones del grupo sin ejercicio.",
+   "C": "Porque permanecieron más tiempo en el tanque que los ratones del grupo sin ejercicio.",
+   "D": "Porque el ejercicio mejoró su capacidad de memorizar."
+  },
+  "clave": "D",
+  "competencia": "indagacion",
+  "contenido": "Homeostasis en los seres vivos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-048|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 48 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Opciones gráficas de la pregunta 48 (ICFES).",
+  "enunciado": "Una estudiante realizó un experimento para medir la velocidad de propagación del sonido en el aire a diferentes temperaturas. Los resultados que obtuvo se muestran en la siguiente tabla. Temperatura (°C) Velocidad del sonido (m/s) 331,7 332,3 332,9 333,5 ¿Cuál de las siguientes gráficas muestra los resultados del experimento?",
+  "opciones": {
+   "A": "Opción A",
+   "B": "Opción B",
+   "C": "Opción C",
+   "D": "Opción D"
+  },
+  "clave": "B",
+  "competencia": "indagacion",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-049|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 49 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 49 (ICFES).",
+  "enunciado": "El anabolismo es una forma de metabolismo que requiere energía y da como resultado la elaboración de moléculas complejas a partir de moléculas simples. Por el contrario, el catabolismo transforma moléculas complejas en moléculas simples y produce energía. El siguiente esquema muestra los procesos de fotosíntesis y respiración en plantas. Con base en la información anterior, ¿qué se puede afirmar?",
+  "opciones": {
+   "A": "Que la fotosíntesis es un proceso anabólico porque produce glucosa como molécula compleja.",
+   "B": "Que la fotosíntesis es un proceso catabólico porque requiere energía en forma de luz solar.",
+   "C": "Que la respiración es un proceso anabólico porque produce energía en forma de ATP.",
+   "D": "Que la respiración es un proceso catabólico porque produce moléculas complejas como CO2 y agua."
+  },
+  "clave": "A",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Energía mecánica"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-050|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 50 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 50 (ICFES).",
+  "enunciado": "En clase, el profesor explica que la acidez de un alcohol está relacionada con su estructura y muestra la siguiente tabla con la estructura de los alcoholes de mayor a menor acidez: Estructura Alcohol general H Aumenta la acidez R Primario C OH H R’ R C OH Secundario H R’ R Terciario C OH R’’ Tabla 1 Luego le pide a sus estudiantes que revisen la siguiente tabla con la estructura de cuatro alcoholes: H H CH3 CH3 CH3 H CH3 C OH CH3 Estructura C OH H C C C OH CH3 C OH CH3 H H H H H Nombre 2 - butanol Etanol etanol 2 - metil -2 - propanol 2 - propanol Tabla 2 De acuerdo con lo anterior, ¿cuál es el alcohol que presenta la menor acidez?",
+  "opciones": {
+   "A": "2-butanol.",
+   "B": "Etanol.",
+   "C": "2-metil-2-propanol.",
+   "D": "2-propanol."
+  },
+  "clave": "C",
+  "competencia": "uso_comprensivo",
+  "contenido": "Homeostasis en los seres vivos"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p2|p01",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "0. Please, put A. in a school the books on B. in a clothes shop the right desk C. in a toy store 0. A B C",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Aviso original del cuadernillo (ICFES).",
+  "enunciado": "Draw a line to complete the snake and color it",
+  "opciones": {
+   "A": "on a rug",
+   "B": "on a test",
+   "C": "on a bookcase"
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Reconocer el propósito comunicativo de un aviso"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p3|p01",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "Lee con atención el texto, el aviso o la conversación que acompaña esta parte del cuadernillo y responde las preguntas de acuerdo con su contenido.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Grandma, shall I hold those bags for you?",
+  "opciones": {
+   "A": "I’m not afraid!",
+   "B": "Where are you?",
+   "C": "That’s fine."
+  },
+  "clave": "C",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar conversaciones cortas eligiendo la intervención más adecuada del interlocutor 2 frente a lo dicho por el interlocutor 1"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p3|p02",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "Lee con atención el texto, el aviso o la conversación que acompaña esta parte del cuadernillo y responde las preguntas de acuerdo con su contenido.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "How much is that umbrella?",
+  "opciones": {
+   "A": "Anything else?",
+   "B": "50 dollars.",
+   "C": "Cash only!"
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar conversaciones cortas eligiendo la intervención más adecuada del interlocutor 2 frente a lo dicho por el interlocutor 1"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p4|p01",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "A. Sure, go ahead! Can I use your printer? B. Take a left turn here. C. Think about it. 6. Grandma, shall I hold those bags for you? A. I’m not afraid! B. Where are you? C. That’s fine. 7. How much is that umbrella? A. Anything else? B. 50 dollars. C. Cash only! COFFEE Coffee is popular around the world. (0) ________ the past centuries, few subjects have been as carefully studied as coffee. Its (9) ________ important component is caffeine and it has lots of benefits. Coffee has been well-known (10) ________ the beginning of the 14th century, (11) ________ Sufi Yemenis started using coffee to stay alert during special activities. It became a popular medicine (12) ________ Europeans in the 1600s. Caffeine was first (13) ________ in the 1800s by Ferdinand Runge, a doctor that found out some effects of coffee on people. Some people say (14) ________ coffee isn't good, but doctors say you (15) ________ believe this. Thanks to caffeine you don't get hungry. Coffee can also reduce headaches and blood problems. (16) ________ many people believe coffee is bad, studies show it is good for your heart. 0. A. Over B. By C. Across 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (9) del texto.",
+  "opciones": {
+   "A": "much",
+   "B": "more",
+   "C": "most"
+  },
+  "clave": "C",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p4|p02",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "A. Sure, go ahead! Can I use your printer? B. Take a left turn here. C. Think about it. 6. Grandma, shall I hold those bags for you? A. I’m not afraid! B. Where are you? C. That’s fine. 7. How much is that umbrella? A. Anything else? B. 50 dollars. C. Cash only! COFFEE Coffee is popular around the world. (0) ________ the past centuries, few subjects have been as carefully studied as coffee. Its (9) ________ important component is caffeine and it has lots of benefits. Coffee has been well-known (10) ________ the beginning of the 14th century, (11) ________ Sufi Yemenis started using coffee to stay alert during special activities. It became a popular medicine (12) ________ Europeans in the 1600s. Caffeine was first (13) ________ in the 1800s by Ferdinand Runge, a doctor that found out some effects of coffee on people. Some people say (14) ________ coffee isn't good, but doctors say you (15) ________ believe this. Thanks to caffeine you don't get hungry. Coffee can also reduce headaches and blood problems. (16) ________ many people believe coffee is bad, studies show it is good for your heart. 0. A. Over B. By C. Across 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (10) del texto.",
+  "opciones": {
+   "A": "during",
+   "B": "until",
+   "C": "since"
+  },
+  "clave": "C",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p4|p03",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "A. Sure, go ahead! Can I use your printer? B. Take a left turn here. C. Think about it. 6. Grandma, shall I hold those bags for you? A. I’m not afraid! B. Where are you? C. That’s fine. 7. How much is that umbrella? A. Anything else? B. 50 dollars. C. Cash only! COFFEE Coffee is popular around the world. (0) ________ the past centuries, few subjects have been as carefully studied as coffee. Its (9) ________ important component is caffeine and it has lots of benefits. Coffee has been well-known (10) ________ the beginning of the 14th century, (11) ________ Sufi Yemenis started using coffee to stay alert during special activities. It became a popular medicine (12) ________ Europeans in the 1600s. Caffeine was first (13) ________ in the 1800s by Ferdinand Runge, a doctor that found out some effects of coffee on people. Some people say (14) ________ coffee isn't good, but doctors say you (15) ________ believe this. Thanks to caffeine you don't get hungry. Coffee can also reduce headaches and blood problems. (16) ________ many people believe coffee is bad, studies show it is good for your heart. 0. A. Over B. By C. Across 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (11) del texto.",
+  "opciones": {
+   "A": "when",
+   "B": "which",
+   "C": "who"
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p4|p04",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "A. Sure, go ahead! Can I use your printer? B. Take a left turn here. C. Think about it. 6. Grandma, shall I hold those bags for you? A. I’m not afraid! B. Where are you? C. That’s fine. 7. How much is that umbrella? A. Anything else? B. 50 dollars. C. Cash only! COFFEE Coffee is popular around the world. (0) ________ the past centuries, few subjects have been as carefully studied as coffee. Its (9) ________ important component is caffeine and it has lots of benefits. Coffee has been well-known (10) ________ the beginning of the 14th century, (11) ________ Sufi Yemenis started using coffee to stay alert during special activities. It became a popular medicine (12) ________ Europeans in the 1600s. Caffeine was first (13) ________ in the 1800s by Ferdinand Runge, a doctor that found out some effects of coffee on people. Some people say (14) ________ coffee isn't good, but doctors say you (15) ________ believe this. Thanks to caffeine you don't get hungry. Coffee can also reduce headaches and blood problems. (16) ________ many people believe coffee is bad, studies show it is good for your heart. 0. A. Over B. By C. Across 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (12) del texto.",
+  "opciones": {
+   "A": "among",
+   "B": "about",
+   "C": "along"
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p4|p05",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "A. Sure, go ahead! Can I use your printer? B. Take a left turn here. C. Think about it. 6. Grandma, shall I hold those bags for you? A. I’m not afraid! B. Where are you? C. That’s fine. 7. How much is that umbrella? A. Anything else? B. 50 dollars. C. Cash only! COFFEE Coffee is popular around the world. (0) ________ the past centuries, few subjects have been as carefully studied as coffee. Its (9) ________ important component is caffeine and it has lots of benefits. Coffee has been well-known (10) ________ the beginning of the 14th century, (11) ________ Sufi Yemenis started using coffee to stay alert during special activities. It became a popular medicine (12) ________ Europeans in the 1600s. Caffeine was first (13) ________ in the 1800s by Ferdinand Runge, a doctor that found out some effects of coffee on people. Some people say (14) ________ coffee isn't good, but doctors say you (15) ________ believe this. Thanks to caffeine you don't get hungry. Coffee can also reduce headaches and blood problems. (16) ________ many people believe coffee is bad, studies show it is good for your heart. 0. A. Over B. By C. Across 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (13) del texto.",
+  "opciones": {
+   "A": "describe",
+   "B": "described",
+   "C": "describes"
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p4|p06",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "A. Sure, go ahead! Can I use your printer? B. Take a left turn here. C. Think about it. 6. Grandma, shall I hold those bags for you? A. I’m not afraid! B. Where are you? C. That’s fine. 7. How much is that umbrella? A. Anything else? B. 50 dollars. C. Cash only! COFFEE Coffee is popular around the world. (0) ________ the past centuries, few subjects have been as carefully studied as coffee. Its (9) ________ important component is caffeine and it has lots of benefits. Coffee has been well-known (10) ________ the beginning of the 14th century, (11) ________ Sufi Yemenis started using coffee to stay alert during special activities. It became a popular medicine (12) ________ Europeans in the 1600s. Caffeine was first (13) ________ in the 1800s by Ferdinand Runge, a doctor that found out some effects of coffee on people. Some people say (14) ________ coffee isn't good, but doctors say you (15) ________ believe this. Thanks to caffeine you don't get hungry. Coffee can also reduce headaches and blood problems. (16) ________ many people believe coffee is bad, studies show it is good for your heart. 0. A. Over B. By C. Across 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (14) del texto.",
+  "opciones": {
+   "A": "drink",
+   "B": "drinking",
+   "C": "drunk"
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p4|p07",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "A. Sure, go ahead! Can I use your printer? B. Take a left turn here. C. Think about it. 6. Grandma, shall I hold those bags for you? A. I’m not afraid! B. Where are you? C. That’s fine. 7. How much is that umbrella? A. Anything else? B. 50 dollars. C. Cash only! COFFEE Coffee is popular around the world. (0) ________ the past centuries, few subjects have been as carefully studied as coffee. Its (9) ________ important component is caffeine and it has lots of benefits. Coffee has been well-known (10) ________ the beginning of the 14th century, (11) ________ Sufi Yemenis started using coffee to stay alert during special activities. It became a popular medicine (12) ________ Europeans in the 1600s. Caffeine was first (13) ________ in the 1800s by Ferdinand Runge, a doctor that found out some effects of coffee on people. Some people say (14) ________ coffee isn't good, but doctors say you (15) ________ believe this. Thanks to caffeine you don't get hungry. Coffee can also reduce headaches and blood problems. (16) ________ many people believe coffee is bad, studies show it is good for your heart. 0. A. Over B. By C. Across 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (15) del texto.",
+  "opciones": {
+   "A": "mustn’t",
+   "B": "couldn’t",
+   "C": "wouldn’t"
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p4|p08",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "A. Sure, go ahead! Can I use your printer? B. Take a left turn here. C. Think about it. 6. Grandma, shall I hold those bags for you? A. I’m not afraid! B. Where are you? C. That’s fine. 7. How much is that umbrella? A. Anything else? B. 50 dollars. C. Cash only! COFFEE Coffee is popular around the world. (0) ________ the past centuries, few subjects have been as carefully studied as coffee. Its (9) ________ important component is caffeine and it has lots of benefits. Coffee has been well-known (10) ________ the beginning of the 14th century, (11) ________ Sufi Yemenis started using coffee to stay alert during special activities. It became a popular medicine (12) ________ Europeans in the 1600s. Caffeine was first (13) ________ in the 1800s by Ferdinand Runge, a doctor that found out some effects of coffee on people. Some people say (14) ________ coffee isn't good, but doctors say you (15) ________ believe this. Thanks to caffeine you don't get hungry. Coffee can also reduce headaches and blood problems. (16) ________ many people believe coffee is bad, studies show it is good for your heart. 0. A. Over B. By C. Across 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (16) del texto.",
+  "opciones": {
+   "A": "While",
+   "B": "Except",
+   "C": "Because"
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p5|p01",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "JAMES SALTER'S DAYS IN FILM James Salter was a pilot in the United States Air Force. He abandoned the military profession in 1957 after the publication of his first novel, The Hunters. He is best known as a novelist, but during the sixties and seventies, he worked in film making. Salter made documentaries, wrote scripts for films, and even was the director of a film called Three, starring Charlotte Rampling and Sam Waterston. Burning the Days, a short story published in The New Yorker in 1997, where Salter tells the story of his life, was adapted into a film called Passionate Falsehoods. Salter's time in the film world is both good and bad. In Rome, he met directors and stars. In New York, he explored the city with Robert Redford and enjoyed being famous. Deborah Treisman, and Michael Agger have talked about Salter. Nick Paumgarten in The Last Book, describes Salter's opinion about his film career: \"Of sixteen scripts for movies, only four were popular. There was money, attractive women, and entrance into rooms where there were stories more for the dinner table than for the page\". Salter thought he was wasting his time. Perhaps he wasted his time in a larger artistic way, but it still makes for attractive reading. The Last Book is available to everyone in online stores. 0. James Salter is famous for A. his books. B. his movies. C. his plays. 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "James Salter played an important part in the making of movies",
+  "opciones": {
+   "A": "from 1960 to 1979.",
+   "B": "in 1957.",
+   "C": "after 1997."
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Seleccionar la paráfrasis que permite responder correctamente a cada pregunta planteada sobre el texto"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p5|p02",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "JAMES SALTER'S DAYS IN FILM James Salter was a pilot in the United States Air Force. He abandoned the military profession in 1957 after the publication of his first novel, The Hunters. He is best known as a novelist, but during the sixties and seventies, he worked in film making. Salter made documentaries, wrote scripts for films, and even was the director of a film called Three, starring Charlotte Rampling and Sam Waterston. Burning the Days, a short story published in The New Yorker in 1997, where Salter tells the story of his life, was adapted into a film called Passionate Falsehoods. Salter's time in the film world is both good and bad. In Rome, he met directors and stars. In New York, he explored the city with Robert Redford and enjoyed being famous. Deborah Treisman, and Michael Agger have talked about Salter. Nick Paumgarten in The Last Book, describes Salter's opinion about his film career: \"Of sixteen scripts for movies, only four were popular. There was money, attractive women, and entrance into rooms where there were stories more for the dinner table than for the page\". Salter thought he was wasting his time. Perhaps he wasted his time in a larger artistic way, but it still makes for attractive reading. The Last Book is available to everyone in online stores. 0. James Salter is famous for A. his books. B. his movies. C. his plays. 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Passionate Falsehoods is",
+  "opciones": {
+   "A": "a newspaper.",
+   "B": "a play.",
+   "C": "a movie."
+  },
+  "clave": "C",
+  "competencia": "comprension_lectora",
+  "contenido": "Seleccionar la paráfrasis que permite responder correctamente a cada pregunta planteada sobre el texto"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p5|p03",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "JAMES SALTER'S DAYS IN FILM James Salter was a pilot in the United States Air Force. He abandoned the military profession in 1957 after the publication of his first novel, The Hunters. He is best known as a novelist, but during the sixties and seventies, he worked in film making. Salter made documentaries, wrote scripts for films, and even was the director of a film called Three, starring Charlotte Rampling and Sam Waterston. Burning the Days, a short story published in The New Yorker in 1997, where Salter tells the story of his life, was adapted into a film called Passionate Falsehoods. Salter's time in the film world is both good and bad. In Rome, he met directors and stars. In New York, he explored the city with Robert Redford and enjoyed being famous. Deborah Treisman, and Michael Agger have talked about Salter. Nick Paumgarten in The Last Book, describes Salter's opinion about his film career: \"Of sixteen scripts for movies, only four were popular. There was money, attractive women, and entrance into rooms where there were stories more for the dinner table than for the page\". Salter thought he was wasting his time. Perhaps he wasted his time in a larger artistic way, but it still makes for attractive reading. The Last Book is available to everyone in online stores. 0. James Salter is famous for A. his books. B. his movies. C. his plays. 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Salter had nice and difficult times when he was",
+  "opciones": {
+   "A": "an actor.",
+   "B": "making movies.",
+   "C": "in a different city."
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Seleccionar la paráfrasis que permite responder correctamente a cada pregunta planteada sobre el texto"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p5|p04",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "JAMES SALTER'S DAYS IN FILM James Salter was a pilot in the United States Air Force. He abandoned the military profession in 1957 after the publication of his first novel, The Hunters. He is best known as a novelist, but during the sixties and seventies, he worked in film making. Salter made documentaries, wrote scripts for films, and even was the director of a film called Three, starring Charlotte Rampling and Sam Waterston. Burning the Days, a short story published in The New Yorker in 1997, where Salter tells the story of his life, was adapted into a film called Passionate Falsehoods. Salter's time in the film world is both good and bad. In Rome, he met directors and stars. In New York, he explored the city with Robert Redford and enjoyed being famous. Deborah Treisman, and Michael Agger have talked about Salter. Nick Paumgarten in The Last Book, describes Salter's opinion about his film career: \"Of sixteen scripts for movies, only four were popular. There was money, attractive women, and entrance into rooms where there were stories more for the dinner table than for the page\". Salter thought he was wasting his time. Perhaps he wasted his time in a larger artistic way, but it still makes for attractive reading. The Last Book is available to everyone in online stores. 0. James Salter is famous for A. his books. B. his movies. C. his plays. 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "The Last Book was written by",
+  "opciones": {
+   "A": "James Salter.",
+   "B": "Deborah Treisman.",
+   "C": "Nick Paumgarten."
+  },
+  "clave": "C",
+  "competencia": "comprension_lectora",
+  "contenido": "Seleccionar la paráfrasis que permite responder correctamente a cada pregunta planteada sobre el texto"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p5|p05",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "JAMES SALTER'S DAYS IN FILM James Salter was a pilot in the United States Air Force. He abandoned the military profession in 1957 after the publication of his first novel, The Hunters. He is best known as a novelist, but during the sixties and seventies, he worked in film making. Salter made documentaries, wrote scripts for films, and even was the director of a film called Three, starring Charlotte Rampling and Sam Waterston. Burning the Days, a short story published in The New Yorker in 1997, where Salter tells the story of his life, was adapted into a film called Passionate Falsehoods. Salter's time in the film world is both good and bad. In Rome, he met directors and stars. In New York, he explored the city with Robert Redford and enjoyed being famous. Deborah Treisman, and Michael Agger have talked about Salter. Nick Paumgarten in The Last Book, describes Salter's opinion about his film career: \"Of sixteen scripts for movies, only four were popular. There was money, attractive women, and entrance into rooms where there were stories more for the dinner table than for the page\". Salter thought he was wasting his time. Perhaps he wasted his time in a larger artistic way, but it still makes for attractive reading. The Last Book is available to everyone in online stores. 0. James Salter is famous for A. his books. B. his movies. C. his plays. 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "James Salter thinks that his work in the cinema business was",
+  "opciones": {
+   "A": "not useful.",
+   "B": "not hard.",
+   "C": "not usual."
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Seleccionar la paráfrasis que permite responder correctamente a cada pregunta planteada sobre el texto"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p5|p06",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "JAMES SALTER'S DAYS IN FILM James Salter was a pilot in the United States Air Force. He abandoned the military profession in 1957 after the publication of his first novel, The Hunters. He is best known as a novelist, but during the sixties and seventies, he worked in film making. Salter made documentaries, wrote scripts for films, and even was the director of a film called Three, starring Charlotte Rampling and Sam Waterston. Burning the Days, a short story published in The New Yorker in 1997, where Salter tells the story of his life, was adapted into a film called Passionate Falsehoods. Salter's time in the film world is both good and bad. In Rome, he met directors and stars. In New York, he explored the city with Robert Redford and enjoyed being famous. Deborah Treisman, and Michael Agger have talked about Salter. Nick Paumgarten in The Last Book, describes Salter's opinion about his film career: \"Of sixteen scripts for movies, only four were popular. There was money, attractive women, and entrance into rooms where there were stories more for the dinner table than for the page\". Salter thought he was wasting his time. Perhaps he wasted his time in a larger artistic way, but it still makes for attractive reading. The Last Book is available to everyone in online stores. 0. James Salter is famous for A. his books. B. his movies. C. his plays. 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Reading about James Salter’s years in the cinema could be",
+  "opciones": {
+   "A": "clever enough.",
+   "B": "just fair.",
+   "C": "quite interesting."
+  },
+  "clave": "C",
+  "competencia": "comprension_lectora",
+  "contenido": "Seleccionar la paráfrasis que permite responder correctamente a cada pregunta planteada sobre el texto"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p5|p07",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "JAMES SALTER'S DAYS IN FILM James Salter was a pilot in the United States Air Force. He abandoned the military profession in 1957 after the publication of his first novel, The Hunters. He is best known as a novelist, but during the sixties and seventies, he worked in film making. Salter made documentaries, wrote scripts for films, and even was the director of a film called Three, starring Charlotte Rampling and Sam Waterston. Burning the Days, a short story published in The New Yorker in 1997, where Salter tells the story of his life, was adapted into a film called Passionate Falsehoods. Salter's time in the film world is both good and bad. In Rome, he met directors and stars. In New York, he explored the city with Robert Redford and enjoyed being famous. Deborah Treisman, and Michael Agger have talked about Salter. Nick Paumgarten in The Last Book, describes Salter's opinion about his film career: \"Of sixteen scripts for movies, only four were popular. There was money, attractive women, and entrance into rooms where there were stories more for the dinner table than for the page\". Salter thought he was wasting his time. Perhaps he wasted his time in a larger artistic way, but it still makes for attractive reading. The Last Book is available to everyone in online stores. 0. James Salter is famous for A. his books. B. his movies. C. his plays. 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "The Last Book can be found 11",
+  "opciones": {
+   "A": "in museums.",
+   "B": "at a café.",
+   "C": "on the web."
+  },
+  "clave": "C",
+  "competencia": "comprension_lectora",
+  "contenido": "Seleccionar la paráfrasis que permite responder correctamente a cada pregunta planteada sobre el texto"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p6|p01",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "SWIFT PIZZA AND SANDWICH HOUSE Today we have the pleasure of showing you the best letter written by our customer Mark. He wins £25 for writing about us this week. He is so happy with the orders at Swift Pizza and Sandwich House that he wants to declare a holiday to celebrate his experience here: \"Happy burgerday and Merry Sandwichmas to everyone!\" he wrote. Wednesday May 18, 2011. One typical day I was too tired after working all day long to cook for myself, and I was very hungry. I really wanted something to eat, so I decided to find a burger. I ordered a half-pound burger and a lamb and chicken sandwich. I also had some special requests about extra cheese and vegetables. Food arrived very fast (less than twenty minutes) and was hot and fresh. The burger was delicious, and left me wanting more - fortunately I had the sandwich left. It left as if it was cut just a minute before I opened it - juicy, fresh, and great. Every single special request I made was completely satisfied, 100%! And the best thing was that all of the above and some drinks cost me ONLY 10 dollars! If that doesn't say value for money, I don't know what it does. It certainly feels great to find new excellent food delivery companies for whenever you don't feel like cooking yourself. I recently had a sad experience with my usual take away restaurant, so I decided to change to something else - and on my first try I got what I wanted! Order now from Swift Pizza and Sandwich House. Mark",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "According to the text, the customer",
+  "opciones": {
+   "A": "left a £25 tip to the waiters who work there.",
+   "B": "celebrated Christmas and New Year at this restaurant.",
+   "C": "found this great restaurant after many attempts.",
+   "D": "posted an excellent review about this restaurant."
+  },
+  "clave": "D",
+  "competencia": "comprension_lectora",
+  "contenido": "Identificar la intención del autor"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e1-p6|p02",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "SWIFT PIZZA AND SANDWICH HOUSE Today we have the pleasure of showing you the best letter written by our customer Mark. He wins £25 for writing about us this week. He is so happy with the orders at Swift Pizza and Sandwich House that he wants to declare a holiday to celebrate his experience here: \"Happy burgerday and Merry Sandwichmas to everyone!\" he wrote. Wednesday May 18, 2011. One typical day I was too tired after working all day long to cook for myself, and I was very hungry. I really wanted something to eat, so I decided to find a burger. I ordered a half-pound burger and a lamb and chicken sandwich. I also had some special requests about extra cheese and vegetables. Food arrived very fast (less than twenty minutes) and was hot and fresh. The burger was delicious, and left me wanting more - fortunately I had the sandwich left. It left as if it was cut just a minute before I opened it - juicy, fresh, and great. Every single special request I made was completely satisfied, 100%! And the best thing was that all of the above and some drinks cost me ONLY 10 dollars! If that doesn't say value for money, I don't know what it does. It certainly feels great to find new excellent food delivery companies for whenever you don't feel like cooking yourself. I recently had a sad experience with my usual take away restaurant, so I decided to change to something else - and on my first try I got what I wanted! Order now from Swift Pizza and Sandwich House. Mark",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "It can be inferred from the text that Mark",
+  "opciones": {
+   "A": "does not like cooking food for himself.",
+   "B": "almost always eats hamburgers.",
+   "C": "enjoys eating fast food sometimes.",
+   "D": "is tired of going to restaurants."
+  },
+  "clave": "C",
+  "competencia": "comprension_lectora",
+  "contenido": "Identificar la intención del autor"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p2|p01",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "0. Lunch for teachers from A. at a school 12:00 to 1:00 p.m. B. on a street C. in a flat 0. A B C",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Aviso original del cuadernillo (ICFES).",
+  "enunciado": "How do I drive? Phone: 0152067",
+  "opciones": {
+   "A": "on a plane",
+   "B": "on a bus",
+   "C": "on a boat"
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Reconocer el propósito comunicativo de un aviso"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p2|p02",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "0. Lunch for teachers from A. at a school 12:00 to 1:00 p.m. B. on a street C. in a flat 0. A B C",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Aviso original del cuadernillo (ICFES).",
+  "enunciado": "New Toys: Green monsters, angry dolls, and black helicopters",
+  "opciones": {
+   "A": "in a house",
+   "B": "in a shop",
+   "C": "in a zoo"
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Reconocer el propósito comunicativo de un aviso"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p2|p03",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "0. Lunch for teachers from A. at a school 12:00 to 1:00 p.m. B. on a street C. in a flat 0. A B C",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Aviso original del cuadernillo (ICFES).",
+  "enunciado": "Please, take the one you want to read",
+  "opciones": {
+   "A": "on a stool",
+   "B": "on a computer",
+   "C": "on a bookshelf"
+  },
+  "clave": "C",
+  "competencia": "comprension_lectora",
+  "contenido": "Reconocer el propósito comunicativo de un aviso"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p3|p01",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "Lee con atención el texto, el aviso o la conversación que acompaña esta parte del cuadernillo y responde las preguntas de acuerdo con su contenido.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "I can’t eat a cold sandwich. It is horrible!",
+  "opciones": {
+   "A": "I hope so.",
+   "B": "I agree.",
+   "C": "I am not."
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar conversaciones cortas eligiendo la intervención más adecuada del interlocutor 2 frente a lo dicho por el interlocutor 1"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p3|p02",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "Lee con atención el texto, el aviso o la conversación que acompaña esta parte del cuadernillo y responde las preguntas de acuerdo con su contenido.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "I am going on vacation to Vancouver!",
+  "opciones": {
+   "A": "That’s great!",
+   "B": "I like swimming!",
+   "C": "You are first!"
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar conversaciones cortas eligiendo la intervención más adecuada del interlocutor 2 frente a lo dicho por el interlocutor 1"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p3|p03",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "Lee con atención el texto, el aviso o la conversación que acompaña esta parte del cuadernillo y responde las preguntas de acuerdo con su contenido.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "It rained a lot last night! 16",
+  "opciones": {
+   "A": "Did you accept?",
+   "B": "Did you understand?",
+   "C": "Did you sleep?"
+  },
+  "clave": "C",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar conversaciones cortas eligiendo la intervención más adecuada del interlocutor 2 frente a lo dicho por el interlocutor 1"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p4|p01",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "I think I am A. I am sorry. getting sick. B. I can too. C. I need it. 7. I can’t eat a cold sandwich. It is horrible! A. I hope so. B. I agree. C. I am not. 8. I am going on vacation to Vancouver! A. That’s great! B. I like swimming! C. You are first! 9. It rained a lot last night! A. Did you accept? B. Did you understand? C. Did you sleep? THE ETHIOPIAN WOLF It is an African animal, (0) ________ is called the Simien Jackal. Some scientists have (10) ________ it is not a real wolf. But studies show that (11) ________ close relationship to grey wolves and coyotes is evident. (12) ________ Ethiopian wolves are more similar to grey wolves and coyotes than any other African canines. Scientists also believe there are about 450 of them living in wild conditions. The (13) ________ group of Ethiopian wolves lives (4) ________ the Bale Mountains National Park. The Ethiopian wolf has a special red coat with a white part in the front of the body. It is in size from 1,1 to 1,4 meters. By nature, the Ethiopian wolf looks for food by day, but it is sometimes nocturnal in areas where other animals may hunt it. 0. A. which B. where C. who 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (10) del texto.",
+  "opciones": {
+   "A": "saying",
+   "B": "said",
+   "C": "say"
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p4|p02",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "I think I am A. I am sorry. getting sick. B. I can too. C. I need it. 7. I can’t eat a cold sandwich. It is horrible! A. I hope so. B. I agree. C. I am not. 8. I am going on vacation to Vancouver! A. That’s great! B. I like swimming! C. You are first! 9. It rained a lot last night! A. Did you accept? B. Did you understand? C. Did you sleep? THE ETHIOPIAN WOLF It is an African animal, (0) ________ is called the Simien Jackal. Some scientists have (10) ________ it is not a real wolf. But studies show that (11) ________ close relationship to grey wolves and coyotes is evident. (12) ________ Ethiopian wolves are more similar to grey wolves and coyotes than any other African canines. Scientists also believe there are about 450 of them living in wild conditions. The (13) ________ group of Ethiopian wolves lives (4) ________ the Bale Mountains National Park. The Ethiopian wolf has a special red coat with a white part in the front of the body. It is in size from 1,1 to 1,4 meters. By nature, the Ethiopian wolf looks for food by day, but it is sometimes nocturnal in areas where other animals may hunt it. 0. A. which B. where C. who 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (11) del texto.",
+  "opciones": {
+   "A": "its",
+   "B": "his",
+   "C": "your"
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p4|p03",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "I think I am A. I am sorry. getting sick. B. I can too. C. I need it. 7. I can’t eat a cold sandwich. It is horrible! A. I hope so. B. I agree. C. I am not. 8. I am going on vacation to Vancouver! A. That’s great! B. I like swimming! C. You are first! 9. It rained a lot last night! A. Did you accept? B. Did you understand? C. Did you sleep? THE ETHIOPIAN WOLF It is an African animal, (0) ________ is called the Simien Jackal. Some scientists have (10) ________ it is not a real wolf. But studies show that (11) ________ close relationship to grey wolves and coyotes is evident. (12) ________ Ethiopian wolves are more similar to grey wolves and coyotes than any other African canines. Scientists also believe there are about 450 of them living in wild conditions. The (13) ________ group of Ethiopian wolves lives (4) ________ the Bale Mountains National Park. The Ethiopian wolf has a special red coat with a white part in the front of the body. It is in size from 1,1 to 1,4 meters. By nature, the Ethiopian wolf looks for food by day, but it is sometimes nocturnal in areas where other animals may hunt it. 0. A. which B. where C. who 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (12) del texto.",
+  "opciones": {
+   "A": "This",
+   "B": "That",
+   "C": "These"
+  },
+  "clave": "C",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p4|p04",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "I think I am A. I am sorry. getting sick. B. I can too. C. I need it. 7. I can’t eat a cold sandwich. It is horrible! A. I hope so. B. I agree. C. I am not. 8. I am going on vacation to Vancouver! A. That’s great! B. I like swimming! C. You are first! 9. It rained a lot last night! A. Did you accept? B. Did you understand? C. Did you sleep? THE ETHIOPIAN WOLF It is an African animal, (0) ________ is called the Simien Jackal. Some scientists have (10) ________ it is not a real wolf. But studies show that (11) ________ close relationship to grey wolves and coyotes is evident. (12) ________ Ethiopian wolves are more similar to grey wolves and coyotes than any other African canines. Scientists also believe there are about 450 of them living in wild conditions. The (13) ________ group of Ethiopian wolves lives (4) ________ the Bale Mountains National Park. The Ethiopian wolf has a special red coat with a white part in the front of the body. It is in size from 1,1 to 1,4 meters. By nature, the Ethiopian wolf looks for food by day, but it is sometimes nocturnal in areas where other animals may hunt it. 0. A. which B. where C. who 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (13) del texto.",
+  "opciones": {
+   "A": "larger",
+   "B": "largest",
+   "C": "large"
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p4|p05",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "I think I am A. I am sorry. getting sick. B. I can too. C. I need it. 7. I can’t eat a cold sandwich. It is horrible! A. I hope so. B. I agree. C. I am not. 8. I am going on vacation to Vancouver! A. That’s great! B. I like swimming! C. You are first! 9. It rained a lot last night! A. Did you accept? B. Did you understand? C. Did you sleep? THE ETHIOPIAN WOLF It is an African animal, (0) ________ is called the Simien Jackal. Some scientists have (10) ________ it is not a real wolf. But studies show that (11) ________ close relationship to grey wolves and coyotes is evident. (12) ________ Ethiopian wolves are more similar to grey wolves and coyotes than any other African canines. Scientists also believe there are about 450 of them living in wild conditions. The (13) ________ group of Ethiopian wolves lives (4) ________ the Bale Mountains National Park. The Ethiopian wolf has a special red coat with a white part in the front of the body. It is in size from 1,1 to 1,4 meters. By nature, the Ethiopian wolf looks for food by day, but it is sometimes nocturnal in areas where other animals may hunt it. 0. A. which B. where C. who 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (14) del texto.",
+  "opciones": {
+   "A": "in",
+   "B": "along",
+   "C": "on"
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto con la palabra gramaticalmente correcta en cada espacio"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p5|p01",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "MY ARTISTIC ADVENTURE When I was a child in Ireland, I went to bed late, and I could not sleep past six. One morning, I found a Spanish television show with a French man who was painting a beautiful countryside with oil paints. Right then, I began watching this show. With his quiet voice he explained his natural way of painting, and he quickly made trees and rivers, simply by moving his hand across the canvas. He made it look simple and easy, so I thought I could do it by myself. Every Sunday morning, I would try to paint what he was painting on the screen, but I needed oil paints to make my paintings as beautiful as his. I could not buy oil paints; I was only seven, and my parents would not buy them for me. Then I decided to use my mother’s cosmetics and paper for my painting. I was ready to paint my first picture. After my mum saw what I did with her things, I was told I could not paint again. This put an end to my idea of using food the next time to make a picture. After a while, I stopped watching the French painter. This put and end to my dream of becoming an artist. 0. When she was seven, she slept A. for some hours. B. very well. C. a lot. 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Where was the painter from?",
+  "opciones": {
+   "A": "Ireland",
+   "B": "Spain",
+   "C": "France"
+  },
+  "clave": "C",
+  "competencia": "comprension_lectora",
+  "contenido": "Seleccionar la paráfrasis que permite responder correctamente a cada pregunta planteada sobre el texto"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p5|p02",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "MY ARTISTIC ADVENTURE When I was a child in Ireland, I went to bed late, and I could not sleep past six. One morning, I found a Spanish television show with a French man who was painting a beautiful countryside with oil paints. Right then, I began watching this show. With his quiet voice he explained his natural way of painting, and he quickly made trees and rivers, simply by moving his hand across the canvas. He made it look simple and easy, so I thought I could do it by myself. Every Sunday morning, I would try to paint what he was painting on the screen, but I needed oil paints to make my paintings as beautiful as his. I could not buy oil paints; I was only seven, and my parents would not buy them for me. Then I decided to use my mother’s cosmetics and paper for my painting. I was ready to paint my first picture. After my mum saw what I did with her things, I was told I could not paint again. This put an end to my idea of using food the next time to make a picture. After a while, I stopped watching the French painter. This put and end to my dream of becoming an artist. 0. When she was seven, she slept A. for some hours. B. very well. C. a lot. 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "She was mostly excited by the",
+  "opciones": {
+   "A": "painter’s ability.",
+   "B": "painter’s voice.",
+   "C": "painter’s show."
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Seleccionar la paráfrasis que permite responder correctamente a cada pregunta planteada sobre el texto"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p5|p03",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "MY ARTISTIC ADVENTURE When I was a child in Ireland, I went to bed late, and I could not sleep past six. One morning, I found a Spanish television show with a French man who was painting a beautiful countryside with oil paints. Right then, I began watching this show. With his quiet voice he explained his natural way of painting, and he quickly made trees and rivers, simply by moving his hand across the canvas. He made it look simple and easy, so I thought I could do it by myself. Every Sunday morning, I would try to paint what he was painting on the screen, but I needed oil paints to make my paintings as beautiful as his. I could not buy oil paints; I was only seven, and my parents would not buy them for me. Then I decided to use my mother’s cosmetics and paper for my painting. I was ready to paint my first picture. After my mum saw what I did with her things, I was told I could not paint again. This put an end to my idea of using food the next time to make a picture. After a while, I stopped watching the French painter. This put and end to my dream of becoming an artist. 0. When she was seven, she slept A. for some hours. B. very well. C. a lot. 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "How often did she watch the show?",
+  "opciones": {
+   "A": "three times a week",
+   "B": "once a week",
+   "C": "twice a week"
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Seleccionar la paráfrasis que permite responder correctamente a cada pregunta planteada sobre el texto"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p5|p04",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "MY ARTISTIC ADVENTURE When I was a child in Ireland, I went to bed late, and I could not sleep past six. One morning, I found a Spanish television show with a French man who was painting a beautiful countryside with oil paints. Right then, I began watching this show. With his quiet voice he explained his natural way of painting, and he quickly made trees and rivers, simply by moving his hand across the canvas. He made it look simple and easy, so I thought I could do it by myself. Every Sunday morning, I would try to paint what he was painting on the screen, but I needed oil paints to make my paintings as beautiful as his. I could not buy oil paints; I was only seven, and my parents would not buy them for me. Then I decided to use my mother’s cosmetics and paper for my painting. I was ready to paint my first picture. After my mum saw what I did with her things, I was told I could not paint again. This put an end to my idea of using food the next time to make a picture. After a while, I stopped watching the French painter. This put and end to my dream of becoming an artist. 0. When she was seven, she slept A. for some hours. B. very well. C. a lot. 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "She could not get oil paints because she",
+  "opciones": {
+   "A": "didn’t speak Spanish.",
+   "B": "was too young.",
+   "C": "always watched TV."
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Seleccionar la paráfrasis que permite responder correctamente a cada pregunta planteada sobre el texto"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p5|p05",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "MY ARTISTIC ADVENTURE When I was a child in Ireland, I went to bed late, and I could not sleep past six. One morning, I found a Spanish television show with a French man who was painting a beautiful countryside with oil paints. Right then, I began watching this show. With his quiet voice he explained his natural way of painting, and he quickly made trees and rivers, simply by moving his hand across the canvas. He made it look simple and easy, so I thought I could do it by myself. Every Sunday morning, I would try to paint what he was painting on the screen, but I needed oil paints to make my paintings as beautiful as his. I could not buy oil paints; I was only seven, and my parents would not buy them for me. Then I decided to use my mother’s cosmetics and paper for my painting. I was ready to paint my first picture. After my mum saw what I did with her things, I was told I could not paint again. This put an end to my idea of using food the next time to make a picture. After a while, I stopped watching the French painter. This put and end to my dream of becoming an artist. 0. When she was seven, she slept A. for some hours. B. very well. C. a lot. 0. A B C",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Stopping painting was",
+  "opciones": {
+   "A": "the painter’s idea.",
+   "B": "her mother’s order.",
+   "C": "her own decision."
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Seleccionar la paráfrasis que permite responder correctamente a cada pregunta planteada sobre el texto"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p6|p01",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "JONATHAN'S TRIP TO COLOMBIA I went to Colombia last summer. My journey began on the Caribbean coast and ended on the border with Faador. Colombia is a splendid country, extremely diverse and full of wonderful people. I will tell you why. In South Cdombia there is a city caled Perera, just outside you can find an area where you will see the farm Villa Maria - a hidden paradise that takes a long time to get to- It is a working coffee farm located in the midde of a valey. Coffee and plantain grow as far as the eye can see. The farm is made up of the house and the processing plant. The family business has guests at the house for just $45.000 a night. This indudes three home-cooked meals a day, a swimming pod, and as much coffee as you can dork. The scene is quite unbelievable. Bamboo chairs reston the corners of the Villa, mangos hang from the trees and parrots and birds fly wild. A wonderful man named Hector who runs the farm is happy to show guests arcund the coffee processing plant. By day, the only sounds are of the horses coming down the valley side carrying food. By night, the wildife comes alive, and depending on the time of the year thunderstorms offer a spectacular light show. For those who wish to escape, Vila Maria is the answer. This is just one attraction of many in Cambia. I could write pages on the country and not get bored. I graduate next year and I can't wait to return to this beautiful country. Some of you reading this may feel inspired to do the same.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "What is the writer trying to do in this artide?",
+  "opciones": {
+   "A": "encouraging tourists to visit Colombia.",
+   "B": "convincing people to buy a Colombian coffee farm.",
+   "C": "telling readers to run a coffee business in Colombia.",
+   "D": "inviting tourists to write about places they visit in Colombia."
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Identificar la intención del autor"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p6|p02",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "JONATHAN'S TRIP TO COLOMBIA I went to Colombia last summer. My journey began on the Caribbean coast and ended on the border with Faador. Colombia is a splendid country, extremely diverse and full of wonderful people. I will tell you why. In South Cdombia there is a city caled Perera, just outside you can find an area where you will see the farm Villa Maria - a hidden paradise that takes a long time to get to- It is a working coffee farm located in the midde of a valey. Coffee and plantain grow as far as the eye can see. The farm is made up of the house and the processing plant. The family business has guests at the house for just $45.000 a night. This indudes three home-cooked meals a day, a swimming pod, and as much coffee as you can dork. The scene is quite unbelievable. Bamboo chairs reston the corners of the Villa, mangos hang from the trees and parrots and birds fly wild. A wonderful man named Hector who runs the farm is happy to show guests arcund the coffee processing plant. By day, the only sounds are of the horses coming down the valley side carrying food. By night, the wildife comes alive, and depending on the time of the year thunderstorms offer a spectacular light show. For those who wish to escape, Vila Maria is the answer. This is just one attraction of many in Cambia. I could write pages on the country and not get bored. I graduate next year and I can't wait to return to this beautiful country. Some of you reading this may feel inspired to do the same.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "What can a reader find out from this text?",
+  "opciones": {
+   "A": "how to grow coffee on the farm.",
+   "B": "when the best time to visit the farm is.",
+   "C": "what the accommodation price includes.",
+   "D": "which activities tourists prefer to do at the farm."
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Identificar la intención del autor"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p7|p01",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "20. What is the writer trying to do in A. encouraging tourists to visit Colombia. this artide? B. convincing people to buy a Colombian coffee farm. C. telling readers to run a coffee business in Colombia. D. inviting tourists to write about places they visit in Colombia. 21. What can a reader find out from A. how to grow coffee on the farm. B. when the best time to visit the farm is. this text? C. what the accommodation price includes. D. which activities tourists prefer to do at the farm. VALENTINE'S DAY Do you know what (0) ________ on February 14th every year? Many people exchange gifts, chocolates, cards, and flowers. This is done to celebrate Valentine's Day. It's always a lot of fun to get a card or some chocolates, but (22) ________ do we do this? There is a lot of mystery about this day. One of the (23) ________ says that the original Valentine was a priest. It is said that the king, Claudius II, had forbidden marriage because he thought that only unmarried men made the best soldiers. However, Valentine continued to hold weddings for a lot of young couples in secret. When the King found (24) ________, he ordered soldiers to kill Valentine! Valentine's Day is now the second biggest holiday for cards and gifts. Women buy (25) ________ 90% of the cards, but gentlemen still buy the most chocolates and flowers to give as a Valentine's Day present. 0. A. happens B. appears C. shows D. passes 0. A B C D",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (22) del texto.",
+  "opciones": {
+   "A": "where",
+   "B": "why",
+   "C": "when",
+   "D": "what"
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto eligiendo la palabra que completa cada uno de los espacios"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p7|p02",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "20. What is the writer trying to do in A. encouraging tourists to visit Colombia. this artide? B. convincing people to buy a Colombian coffee farm. C. telling readers to run a coffee business in Colombia. D. inviting tourists to write about places they visit in Colombia. 21. What can a reader find out from A. how to grow coffee on the farm. B. when the best time to visit the farm is. this text? C. what the accommodation price includes. D. which activities tourists prefer to do at the farm. VALENTINE'S DAY Do you know what (0) ________ on February 14th every year? Many people exchange gifts, chocolates, cards, and flowers. This is done to celebrate Valentine's Day. It's always a lot of fun to get a card or some chocolates, but (22) ________ do we do this? There is a lot of mystery about this day. One of the (23) ________ says that the original Valentine was a priest. It is said that the king, Claudius II, had forbidden marriage because he thought that only unmarried men made the best soldiers. However, Valentine continued to hold weddings for a lot of young couples in secret. When the King found (24) ________, he ordered soldiers to kill Valentine! Valentine's Day is now the second biggest holiday for cards and gifts. Women buy (25) ________ 90% of the cards, but gentlemen still buy the most chocolates and flowers to give as a Valentine's Day present. 0. A. happens B. appears C. shows D. passes 0. A B C D",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (23) del texto.",
+  "opciones": {
+   "A": "essays",
+   "B": "stories",
+   "C": "reports",
+   "D": "letters"
+  },
+  "clave": "B",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto eligiendo la palabra que completa cada uno de los espacios"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p7|p03",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "20. What is the writer trying to do in A. encouraging tourists to visit Colombia. this artide? B. convincing people to buy a Colombian coffee farm. C. telling readers to run a coffee business in Colombia. D. inviting tourists to write about places they visit in Colombia. 21. What can a reader find out from A. how to grow coffee on the farm. B. when the best time to visit the farm is. this text? C. what the accommodation price includes. D. which activities tourists prefer to do at the farm. VALENTINE'S DAY Do you know what (0) ________ on February 14th every year? Many people exchange gifts, chocolates, cards, and flowers. This is done to celebrate Valentine's Day. It's always a lot of fun to get a card or some chocolates, but (22) ________ do we do this? There is a lot of mystery about this day. One of the (23) ________ says that the original Valentine was a priest. It is said that the king, Claudius II, had forbidden marriage because he thought that only unmarried men made the best soldiers. However, Valentine continued to hold weddings for a lot of young couples in secret. When the King found (24) ________, he ordered soldiers to kill Valentine! Valentine's Day is now the second biggest holiday for cards and gifts. Women buy (25) ________ 90% of the cards, but gentlemen still buy the most chocolates and flowers to give as a Valentine's Day present. 0. A. happens B. appears C. shows D. passes 0. A B C D",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Selecciona la palabra que completa correctamente el espacio (24) del texto.",
+  "opciones": {
+   "A": "off",
+   "B": "in",
+   "C": "at",
+   "D": "out"
+  },
+  "clave": "D",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto eligiendo la palabra que completa cada uno de los espacios"
+ },
+ {
+  "id": "sit-icfes-ing-2024-e2-p7|p04",
+  "prueba": "ingles",
+  "grado": 11,
+  "contexto": "20. What is the writer trying to do in A. encouraging tourists to visit Colombia. this artide? B. convincing people to buy a Colombian coffee farm. C. telling readers to run a coffee business in Colombia. D. inviting tourists to write about places they visit in Colombia. 21. What can a reader find out from A. how to grow coffee on the farm. B. when the best time to visit the farm is. this text? C. what the accommodation price includes. D. which activities tourists prefer to do at the farm. VALENTINE'S DAY Do you know what (0) ________ on February 14th every year? Many people exchange gifts, chocolates, cards, and flowers. This is done to celebrate Valentine's Day. It's always a lot of fun to get a card or some chocolates, but (22) ________ do we do this? There is a lot of mystery about this day. One of the (23) ________ says that the original Valentine was a priest. It is said that the king, Claudius II, had forbidden marriage because he thought that only unmarried men made the best soldiers. However, Valentine continued to hold weddings for a lot of young couples in secret. When the King found (24) ________, he ordered soldiers to kill Valentine! Valentine's Day is now the second biggest holiday for cards and gifts. Women buy (25) ________ 90% of the cards, but gentlemen still buy the most chocolates and flowers to give as a Valentine's Day present. 0. A. happens B. appears C. shows D. passes 0. A B C D",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Responde la pregunta de acuerdo con el texto.",
+  "opciones": {
+   "A": "almost",
+   "B": "only",
+   "C": "hardly",
+   "D": "just"
+  },
+  "clave": "A",
+  "competencia": "comprension_lectora",
+  "contenido": "Completar un texto eligiendo la palabra que completa cada uno de los espacios"
+ },
+ {
+  "id": "sit-icfes-soc-2021-001|p01",
+  "prueba": "sociales_ciudadanas",
+  "grado": 11,
+  "contexto": "Como argumento a favor del vegetarianismo, una persona afirma que consumir carne es nocivo para los humanos porque el animal, del cual se obtiene esta, sufre en el proceso, y esto produce energías negativas que se transmiten al consumidor y perjudican su salud. Otra persona, igualmente a favor del vegetarianismo, sostiene que el consumo de productos de origen animal es un acto amoral, en la medida en que resulta del abuso e insensibilidad del ser humano ante los demás seres vivos.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "¿Cuál de las siguientes afirmaciones sobre la relación entre las opiniones presentadas NO es correcta?",
+  "opciones": {
+   "A": "Son similares, porque ambas van en contra del consumo de carne.",
+   "B": "Son complementarias, porque ambas promueven el vegetarianismo cuando argumentan la obligación de proteger a los animales.",
+   "C": "Son diferentes, porque la primera aboga por la salud del ser humano y la segunda, por el bienestar de los animales.",
+   "D": "Son disímiles, porque la primera se centra en cómo el animal afecta al ser humano y la segunda, en cómo el ser humano afecta al animal."
+  },
+  "clave": "B",
+  "competencia": "interpretacion_perspectivas",
+  "contenido": ""
+ }
+]

@@ -1,0 +1,348 @@
+/* ============ Plataforma Saber 11 · Matemáticas — hoja de estilos ============ */
+:root {
+  --azul: #0b3c8a;
+  --azul-claro: #e8effb;
+  --azul-medio: #1b64d1;
+  --acento: #0f9d84;
+  --rojo: #c0392b;
+  --ambar: #b8860b;
+  --tinta: #12203a;
+  --tinta-suave: #5a6b85;
+  --linea: #d8e0ec;
+  --fondo: #f4f6fa;
+  --blanco: #ffffff;
+  --radio: 12px;
+  --sombra: 0 1px 2px rgba(18, 32, 58, .06), 0 8px 24px rgba(18, 32, 58, .06);
+  --mono: ui-monospace, "SFMono-Regular", "Consolas", monospace;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--tinta);
+  line-height: 1.55;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--azul-medio); }
+
+/* ---------- Encabezado ---------- */
+.encabezado {
+  background: linear-gradient(135deg, var(--azul) 0%, #123f8f 55%, #0c5aa6 100%);
+  color: #fff;
+  padding: 18px 24px 0;
+  box-shadow: var(--sombra);
+}
+.encabezado h1 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: -.2px;
+}
+.encabezado .subtitulo {
+  font-size: 12.5px;
+  color: #c3d6f5;
+  margin-top: 2px;
+}
+.barra-superior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.insignia-modo {
+  font-size: 11.5px;
+  background: rgba(255, 255, 255, .16);
+  border: 1px solid rgba(255, 255, 255, .28);
+  padding: 3px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* ---------- Navegación ---------- */
+nav.menu {
+  display: flex;
+  gap: 4px;
+  margin-top: 14px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+nav.menu::-webkit-scrollbar { display: none; }
+nav.menu a {
+  color: #d5e3fa;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 550;
+  padding: 9px 14px;
+  border-radius: 9px 9px 0 0;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+}
+nav.menu a:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+nav.menu a.activo {
+  background: var(--fondo);
+  color: var(--azul);
+  border-bottom-color: var(--acento);
+}
+
+/* ---------- Estructura ---------- */
+main { padding: 22px 24px 60px; max-width: 1240px; margin: 0 auto; }
+
+.tarjeta {
+  background: var(--blanco);
+  border: 1px solid var(--linea);
+  border-radius: var(--radio);
+  padding: 18px;
+  box-shadow: var(--sombra);
+}
+.tarjeta + .tarjeta { margin-top: 16px; }
+
+h2 {
+  font-size: 17px;
+  margin: 0 0 4px;
+  letter-spacing: -.2px;
+}
+h3 { font-size: 14.5px; margin: 18px 0 8px; }
+p.ayuda, .ayuda {
+  color: var(--tinta-suave);
+  font-size: 12.8px;
+  margin: 4px 0 0;
+}
+
+.rejilla { display: grid; gap: 14px; }
+.rejilla.cols-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.rejilla.cols-3 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.rejilla.cols-4 { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+
+/* ---------- Métricas ---------- */
+.metrica {
+  background: var(--blanco);
+  border: 1px solid var(--linea);
+  border-radius: var(--radio);
+  padding: 14px 16px;
+}
+.metrica .valor { font-size: 26px; font-weight: 680; letter-spacing: -.5px; line-height: 1.1; }
+.metrica .etiqueta { font-size: 12px; color: var(--tinta-suave); text-transform: uppercase; letter-spacing: .5px; }
+
+.barra { height: 8px; background: #eaeff7; border-radius: 99px; overflow: hidden; }
+.barra > span { display: block; height: 100%; background: var(--azul-medio); border-radius: 99px; }
+.barra.ok > span { background: var(--acento); }
+.barra.bajo > span { background: var(--ambar); }
+
+/* ---------- Insignias ---------- */
+.chip {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--azul-claro);
+  color: var(--azul);
+  white-space: nowrap;
+}
+.chip.gris { background: #eef1f6; color: var(--tinta-suave); }
+.chip.verde { background: #e3f6f1; color: #0a6f5d; }
+.chip.ambar { background: #fdf3dd; color: #8a6208; }
+.chip.rojo { background: #fdeaea; color: #9b2c20; }
+.chip.contorno { background: transparent; border: 1px solid var(--linea); color: var(--tinta-suave); }
+
+/* ---------- Formularios ---------- */
+label { display: block; font-size: 12.5px; font-weight: 600; color: var(--tinta); margin: 12px 0 5px; }
+label .req { color: var(--rojo); }
+input[type="text"], input[type="number"], input[type="search"], select, textarea {
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid var(--linea);
+  border-radius: 9px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--tinta);
+  background: #fff;
+}
+textarea { resize: vertical; min-height: 82px; line-height: 1.5; }
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid rgba(27, 100, 209, .28);
+  outline-offset: 1px;
+  border-color: var(--azul-medio);
+}
+.campo-doble { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+.campo-error { border-color: var(--rojo) !important; background: #fff7f6; }
+
+fieldset {
+  border: 1px solid var(--linea);
+  border-radius: var(--radio);
+  padding: 14px 16px 18px;
+  margin: 16px 0 0;
+  background: #fcfdff;
+}
+legend {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--azul);
+  padding: 0 6px;
+}
+
+/* ---------- Botones ---------- */
+button, .boton {
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 9px 15px;
+  border-radius: 9px;
+  border: 1px solid var(--linea);
+  background: #fff;
+  color: var(--tinta);
+  cursor: pointer;
+  transition: background .15s, border-color .15s, transform .05s;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+button:hover, .boton:hover { background: #f2f5fb; }
+button:active { transform: translateY(1px); }
+button.primario { background: var(--azul-medio); border-color: var(--azul-medio); color: #fff; }
+button.primario:hover { background: #1556b6; }
+button.peligro { color: var(--rojo); border-color: #f0c9c4; }
+button.peligro:hover { background: #fdeaea; }
+button.pequeno { padding: 5px 10px; font-size: 12.5px; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+
+.fila-acciones { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 16px; }
+
+/* ---------- Tablas ---------- */
+table.tabla { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+table.tabla th, table.tabla td {
+  text-align: left;
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--linea);
+  vertical-align: top;
+}
+table.tabla th {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  color: var(--tinta-suave);
+  background: #f8fafd;
+  position: sticky;
+  top: 0;
+}
+table.tabla tbody tr:hover { background: #f7faff; }
+table.tabla td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.desplazable { overflow-x: auto; }
+
+/* ---------- Ítem de práctica ---------- */
+.item {
+  background: #fff;
+  border: 1px solid var(--linea);
+  border-left: 4px solid var(--azul-medio);
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+.item .contexto { font-size: 14px; margin: 6px 0 10px; white-space: pre-wrap; }
+.item .enunciado { font-weight: 600; margin: 8px 0 10px; }
+.opciones { display: grid; gap: 7px; }
+.opcion {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  border: 1px solid var(--linea);
+  border-radius: 9px;
+  padding: 9px 12px;
+  cursor: pointer;
+  background: #fff;
+}
+.opcion:hover { background: #f6f9ff; }
+.opcion input { margin-top: 3px; }
+.opcion .letra { font-weight: 700; color: var(--azul); }
+.opcion.correcta { border-color: var(--acento); background: #eefaf6; }
+.opcion.incorrecta { border-color: #eec6c0; background: #fdf4f3; }
+.retro { margin-top: 10px; padding: 10px 12px; border-radius: 9px; background: #f6f8fc; font-size: 13px; }
+.retro b { color: var(--azul); }
+table.datos { border-collapse: collapse; margin: 8px 0; font-size: 13.5px; }
+table.datos th, table.datos td { border: 1px solid var(--linea); padding: 6px 10px; }
+table.datos th { background: #f2f6fc; }
+
+/* ---------- Avisos ---------- */
+.aviso {
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 13px;
+  border: 1px solid;
+  margin: 10px 0;
+}
+.aviso.error { background: #fdf1f0; border-color: #f0c9c4; color: #8f2a1e; }
+.aviso.advertencia { background: #fdf8ec; border-color: #eddcb0; color: #7a5906; }
+.aviso.ok { background: #edfaf5; border-color: #b8e6d9; color: #0a6f5d; }
+.aviso.info { background: #eef4fe; border-color: #c9dbf7; color: #1b4b9c; }
+ul.lista-avisos { margin: 6px 0 0; padding-left: 18px; }
+ul.lista-avisos li { margin: 3px 0; }
+
+.vacio {
+  text-align: center;
+  padding: 40px 16px;
+  color: var(--tinta-suave);
+  border: 1px dashed var(--linea);
+  border-radius: var(--radio);
+  background: #fbfcfe;
+}
+
+/* ---------- Utilidades ---------- */
+.oculto { display: none !important; }
+.mono { font-family: var(--mono); font-size: 12.5px; }
+.der { text-align: right; }
+.centro { text-align: center; }
+.mt0 { margin-top: 0; }
+.mt8 { margin-top: 8px; }
+.mt16 { margin-top: 16px; }
+.flex { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.crecer { flex: 1; min-width: 200px; }
+.silencio { color: var(--tinta-suave); font-size: 12.5px; }
+hr { border: 0; border-top: 1px solid var(--linea); margin: 18px 0; }
+
+/* ---------- Imagen del problema ---------- */
+.zona-imagen {
+  border: 1px dashed var(--linea);
+  border-radius: var(--radio);
+  padding: 12px;
+  background: #fbfcfe;
+  margin-top: 8px;
+}
+img.imagen-problema {
+  display: block;
+  max-width: 100%;
+  max-height: 420px;
+  margin: 10px 0 4px;
+  border: 1px solid var(--linea);
+  border-radius: 10px;
+  background: #fff;
+  object-fit: contain;
+}
+.pie-imagen {
+  font-size: 12.5px;
+  color: var(--tinta-suave);
+  margin-top: 2px;
+}
+
+/* ---------- Impresión ---------- */
+@media print {
+  .encabezado, nav.menu, .fila-acciones, button { display: none !important; }
+  main { padding: 0; max-width: none; }
+  .item { break-inside: avoid; border-left-color: #999; box-shadow: none; }
+}
+
+/* ---------- Fracciones construidas (numerador sobre la línea) ---------- */
+.frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle;
+        margin: 0 .18em; line-height: 1.06; font-size: .95em; }
+.frac .fnum { display: block; padding: 0 .22em; border-bottom: 1.4px solid currentColor; }
+.frac .fden { display: block; padding: 0 .22em; }
+
+/* ---------- Exponentes ---------- */
+sup { font-size: .72em; line-height: 0; vertical-align: super; }

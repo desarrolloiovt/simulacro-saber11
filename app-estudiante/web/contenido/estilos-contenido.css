@@ -1,0 +1,71 @@
+/* estilos-contenido.css — estilos de las páginas de guías y preguntas explicadas.
+   Es CSS propio del sitio de contenido, separado del de la app. */
+:root{
+  --azul:#0b4f8a; --azul-claro:#1c6fb8; --texto:#1c2530; --gris:#5a6773;
+  --borde:#dfe5ec; --fondo:#f4f7fa; --blanco:#fff; --verde:#1f8a52; --verde-fondo:#eef8f2;
+  --ambar:#96650c; --ambar-fondo:#fdf3e2;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+a{color:var(--azul-claro)}
+.cabecera{background:var(--azul);color:#fff;padding:14px 18px}
+.marca{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;max-width:900px;margin:0 auto}
+.marca .logo{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:10px;
+  background:rgba(255,255,255,.18);font-weight:800}
+.marca strong{display:block;font-size:15px;line-height:1.15}
+.marca small{font-size:11px;opacity:.85}
+.menu{max-width:900px;margin:12px auto 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}
+.menu a{color:#dceaf7;text-decoration:none;padding:3px 0;border-bottom:2px solid transparent}
+.menu a:hover{color:#fff}
+.menu a[aria-current="page"]{color:#fff;border-bottom-color:#ffd166;font-weight:700}
+.cuerpo{max-width:900px;margin:0 auto;padding:22px 18px 40px}
+.ficha{background:var(--blanco);border:1px solid var(--borde);border-radius:14px;padding:22px 24px;margin-bottom:18px}
+.etiqueta{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--gris);margin:0 0 6px}
+h1{font-size:26px;line-height:1.25;margin:0 0 12px}
+h2{font-size:19px;margin:24px 0 8px}
+h3{font-size:16px;margin:18px 0 6px}
+.entradilla{font-size:17px;color:var(--gris);margin:0 0 18px}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin:4px 0}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14px;overflow-x:auto;display:block}
+th,td{border:1px solid var(--borde);padding:8px 10px;text-align:left}
+th{background:#eef3f8}
+.contexto{font-size:16px}
+.recurso{margin:14px 0}
+.pie-recurso{font-size:13px;color:var(--gris);font-style:italic;margin-top:-8px}
+.pregunta{margin-top:22px;padding-top:18px;border-top:1px solid var(--borde)}
+.enunciado{font-size:17px;font-weight:600}
+.opciones{list-style:none;padding:0;margin:12px 0}
+.opciones li{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--borde);border-radius:10px;padding:11px 13px;margin:8px 0}
+.opciones .letra{flex:0 0 26px;height:26px;border-radius:7px;background:#eef1f4;color:var(--gris);
+  display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+.opciones li.correcta{border-color:var(--verde);background:var(--verde-fondo)}
+.opciones li.correcta .letra{background:var(--verde);color:#fff}
+.respuesta{background:var(--verde-fondo);border:1px solid #cfe8da;border-radius:12px;padding:16px 18px;margin-top:20px}
+.respuesta h2{margin-top:0;color:#14653c;font-size:18px}
+.metadatos{margin-top:20px}
+.metadatos ul{list-style:none;padding:0}
+.metadatos li{padding:6px 0;border-bottom:1px dashed var(--borde);font-size:14px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.boton{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:10px;background:var(--azul);
+  color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+.boton.secundario{background:#fff;color:var(--azul);border:1.5px solid var(--azul)}
+.listado{list-style:none;padding:0}
+.listado li{padding:7px 0;border-bottom:1px solid var(--borde)}
+.listado a{text-decoration:none;font-weight:600}
+.listado small{color:var(--gris)}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 2px;line-height:1.1;font-size:.95em}
+.fnum{border-bottom:1px solid currentColor;padding:0 3px}
+.fden{padding:0 3px}
+sup{font-size:.75em}
+.pie{border-top:1px solid var(--borde);background:#fff;padding:18px;font-size:12px;color:var(--gris);text-align:center}
+.pie p{max-width:900px;margin:0 auto 6px}
+@media (max-width:640px){
+  h1{font-size:22px} .ficha{padding:16px} .cuerpo{padding:14px}
+  .menu{font-size:12px;gap:6px 10px}
+}
+.figura{margin:14px 0;padding:0}
+.figura img{max-width:100%;height:auto;border:1px solid var(--borde);border-radius:10px;background:#fff}
+.figura figcaption{font-size:12px;color:var(--gris);margin-top:6px;font-style:italic}

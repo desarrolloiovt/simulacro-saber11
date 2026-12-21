@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Simulacro Saber 11</title>
+<style>
+/* Botón de instalación: solo aparece si el navegador ofrece instalar la app. */
+.instalar{margin:14px auto 4px;display:block;border:1.5px solid var(--azul);background:#fff;color:var(--azul);
+  font-size:15px;font-weight:600;border-radius:12px;padding:10px 18px;cursor:pointer}
+.instalar[hidden]{display:none}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1125353582751270"
+     crossorigin="anonymous"></script>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b5c8a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Saber 11">
+<link rel="icon" href="imagenes/icono-192.png">
+<link rel="apple-touch-icon" href="imagenes/icono-192.png">
+<link rel="stylesheet" href="estilos.css?v=1.26.0">
+</head>
+<body>
+<header class="barra">
+  <div class="marca">
+    <span class="logo">S11</span>
+    <div>
+      <h1>Simulacro Saber 11</h1>
+      <p>Práctica libre de la prueba Saber 11</p>
+    </div>
+  </div>
+  <button class="energia-chip" id="btn-energia" type="button" title="Energías de práctica">⚡ 5</button>
+  <button class="cuenta-boton" id="btn-cuenta" type="button">Entrar</button>
+  <div class="reloj" id="reloj" hidden><span id="tiempo">00:00</span></div>
+</header>
+
+<main id="vista"></main>
+
+<footer class="pie">Banco de práctica construido por docentes · funciona sin conexión</footer>
+<script src="banco-seed.js?v=1.31.0"></script>
+<script src="taxonomia.js?v=1.31.0"></script>
+<script src="config-nube.js?v=1.31.0"></script>
+<script src="cuenta.js?v=1.31.0"></script>
+<script src="config-anuncios.js?v=1.31.0"></script>
+<script src="anuncios.js?v=1.31.0"></script>
+<script src="energia.js?v=1.31.0"></script>
+<script src="app.js?v=1.31.0"></script>
+<button class="instalar" id="btn-instalar" type="button" hidden>Instalar la app en este dispositivo</button>
+<script>
+/* App instalable (PWA). El service worker solo se registra en el sitio publicado
+   y nunca dentro del APK, que ya trae su propio banco local de preguntas. */
+(function () {
+  var enApk = location.hostname === "appassets.androidplatform.net";
+  var protocoloOk = location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1";
+  if ("serviceWorker" in navigator && protocoloOk && !enApk) {
+    window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+  }
+  var boton = document.getElementById("btn-instalar"), propuesta = null;
+  window.addEventListener("beforeinstallprompt", function (ev) {
+    ev.preventDefault(); propuesta = ev; if (boton) boton.hidden = false;
+  });
+  if (boton) boton.addEventListener("click", function () {
+    if (!propuesta) return;
+    propuesta.prompt();
+    propuesta.userChoice.then(function () { boton.hidden = true; propuesta = null; });
+  });
+  window.addEventListener("appinstalled", function () { if (boton) boton.hidden = true; });
+})();
+</script>
+</body>
+</html>

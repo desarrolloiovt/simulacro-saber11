@@ -1,0 +1,866 @@
+[
+ {
+  "id": "sit-icfes-lect-2026-sept-013|p01",
+  "prueba": "lectura_critica",
+  "grado": 11,
+  "contexto": "Observa con detalle la imagen que acompaña la pregunta 13 y responde de acuerdo con su contenido. El material reproducido es el original del cuadernillo.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material original del cuadernillo (ICFES).",
+  "enunciado": "En la historieta, el niño intenta justificar el alto precio de la limonada recurriendo a:",
+  "opciones": {
+   "A": "Argumentos absurdos pero consistentes.",
+   "B": "Un modelo económico fiel a la realidad.",
+   "C": "Una ley de mercado que no existe.",
+   "D": "Su propia versión de la economía."
+  },
+  "clave": "D",
+  "competencia": "evaluar_reflexionar",
+  "contenido": "Ensayo"
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-014|p01",
+  "prueba": "lectura_critica",
+  "grado": 11,
+  "contexto": "Observa con detalle la imagen que acompaña la pregunta 14 y responde de acuerdo con su contenido. El material reproducido es el original del cuadernillo.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material original del cuadernillo (ICFES).",
+  "enunciado": "¿Cuál de los siguientes enunciados describe mejor la caricatura?",
+  "opciones": {
+   "A": "El pueblo hace justicia por su propia mano.",
+   "B": "El linchamiento de un ángel.",
+   "C": "Entrevista con el asesino.",
+   "D": "Un ángel bajó del cielo."
+  },
+  "clave": "B",
+  "competencia": "identificar_ubicar_informacion",
+  "contenido": "Etiqueta"
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-021|p01",
+  "prueba": "lectura_critica",
+  "grado": 11,
+  "contexto": "Observa con detalle la imagen que acompaña la pregunta 21 y responde de acuerdo con su contenido. El material reproducido es el original del cuadernillo.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material original del cuadernillo (ICFES).",
+  "enunciado": "¿En cuál de los siguientes contextos se inscribe mejor la caricatura?",
+  "opciones": {
+   "A": "Anuncio publicitario.",
+   "B": "Reportaje gráfico.",
+   "C": "Humor gráfico.",
+   "D": "Sátira política."
+  },
+  "clave": "C",
+  "competencia": "evaluar_reflexionar",
+  "contenido": "Etiqueta"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-010|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "El dengue es una enfermedad tropical producida por la infección con un virus, que se transmite a través de las picaduras de algunos mosquitos hembra del género Aedes. Este tipo de mosquito se reproduce principalmente en aguas estancadas. Algunas de las medidas que recomiendan las entidades estatales para disminuir los casos de personas infectadas son: » Tapar los recipientes con agua al aire libre; eliminar llantas, botellas, barriles u otros recipientes que puedan retener agua. » Usar insecticidas para mosquitos. Investigaciones recientes han demostrado que adultos de algunas especies de mosquito del género Aedes son más resistentes que otras a algunos insecticidas, sin importar su concentración, de manera que el uso de estos no garantiza un 100 % de protección frente al dengue.",
+  "recurso": "",
+  "imagen_pie": "Opciones gráficas de la pregunta 10 (ICFES).",
+  "enunciado": "Los habitantes de un municipio quieren que todas las personas conozcan que el uso de insecticidas no garantiza la protección contra el dengue. ¿Cuál de las siguientes carteleras comunica apropiadamente resultados que soportan este descubrimiento?",
+  "opciones": {
+   "A": "Opción A",
+   "B": "Opción B",
+   "C": "Opción C",
+   "D": "Opción D"
+  },
+  "clave": "B",
+  "competencia": "indagacion",
+  "contenido": "Homeostasis en los seres vivos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-010|p02",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "El dengue es una enfermedad tropical producida por la infección con un virus, que se transmite a través de las picaduras de algunos mosquitos hembra del género Aedes. Este tipo de mosquito se reproduce principalmente en aguas estancadas. Algunas de las medidas que recomiendan las entidades estatales para disminuir los casos de personas infectadas son: » Tapar los recipientes con agua al aire libre; eliminar llantas, botellas, barriles u otros recipientes que puedan retener agua. » Usar insecticidas para mosquitos. Investigaciones recientes han demostrado que adultos de algunas especies de mosquito del género Aedes son más resistentes que otras a algunos insecticidas, sin importar su concentración, de manera que el uso de estos no garantiza un 100 % de protección frente al dengue.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Al observar la manera como se transmite el dengue, un estudiante afirma que para garantizarse una protección del 100 % frente al dengue con el uso de insecticidas, debe aumentarse la frecuencia con la que estos se aplican. De acuerdo con la información del contexto, ¿la hipótesis del estudiante debería mantenerse o cambiarse?",
+  "opciones": {
+   "A": "Debe mantenerse, porque los mosquitos resistentes pueden dejar de serlo si se disminuye la concentración de insecticida reduciendo la frecuencia de aplicación.",
+   "B": "Debe mantenerse, porque aunque haya algunos mosquitos resistentes, la cantidad de individuos resistentes es tan pequeña que la cantidad de picaduras será insignificante.",
+   "C": "Debe cambiarse, porque aunque al aumentar la frecuencia de aplicación se pueden eliminar todos los huevos de mosquitos, aún existirán larvas de otros insectos que probablemente trasmitan la enfermedad.",
+   "D": "Debe cambiarse, porque al ser resistentes a los insecticidas, sin importar su concentración, aunque se apliquen más dosis, estas probablemente no tendrán efecto sobre los mosquitos resistentes."
+  },
+  "clave": "D",
+  "competencia": "indagacion",
+  "contenido": "Homeostasis en los seres vivos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-010|p03",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "El dengue es una enfermedad tropical producida por la infección con un virus, que se transmite a través de las picaduras de algunos mosquitos hembra del género Aedes. Este tipo de mosquito se reproduce principalmente en aguas estancadas. Algunas de las medidas que recomiendan las entidades estatales para disminuir los casos de personas infectadas son: » Tapar los recipientes con agua al aire libre; eliminar llantas, botellas, barriles u otros recipientes que puedan retener agua. » Usar insecticidas para mosquitos. Investigaciones recientes han demostrado que adultos de algunas especies de mosquito del género Aedes son más resistentes que otras a algunos insecticidas, sin importar su concentración, de manera que el uso de estos no garantiza un 100 % de protección frente al dengue.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Teniendo en cuenta lo anterior, ¿por qué reducir el número de lugares donde el agua se estanca es un buen método de prevención contra el dengue?",
+  "opciones": {
+   "A": "Porque al reducir el número de lugares donde el agua se estanca, disminuirán los casos de personas infectadas por beber este tipo de agua.",
+   "B": "Porque al reducir el número de lugares donde el agua se estanca, disminuirán los hábitats del mosquito y, por tanto, no habrá tantas picaduras de mosquito que transmitan el virus a las personas.",
+   "C": "Porque al reducir el número de lugares donde el agua se estanca, el agua no producirá mal olor y se favorecerá el crecimiento y reproducción de los mosquitos.",
+   "D": "Porque al reducir el número de lugares donde el agua se estanca, disminuirán los hábitats del virus y, por tanto, estos empezarán a infectar a las personas directamente sin necesitar de los mosquitos."
+  },
+  "clave": "B",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Homeostasis en los seres vivos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-001|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 1 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Opciones gráficas de la pregunta 1 (ICFES).",
+  "enunciado": "A continuación, se muestra un modelo de la distribución de las moléculas de agua en estado líquido, en un recipiente cerrado. Cuando este recipiente se calienta manteniendo la presión constante, la distribución de las moléculas cambia, modificando el estado del agua. ¿Cuál de los siguientes modelos muestra correctamente la distribución de las moléculas de agua en estado líquido y gaseoso?",
+  "opciones": {
+   "A": "Opción A",
+   "B": "Opción B",
+   "C": "Opción C",
+   "D": "Opción D"
+  },
+  "clave": "B",
+  "competencia": "uso_comprensivo",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-002|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 2 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 2 (ICFES).",
+  "enunciado": "La siguiente ecuación representa la reacción química de la formación de agua (H2O). 2H2 O2 2H2O + + + ¿Cuál de las siguientes opciones muestra correctamente los reactivos de la anterior reacción?",
+  "opciones": {
+   "A": "H4 y O2.",
+   "B": "H4 y O4.",
+   "C": "H2 y O2.",
+   "D": "H2 y O4."
+  },
+  "clave": "C",
+  "competencia": "uso_comprensivo",
+  "contenido": "Cambios químicos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-003|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 3 y responde de acuerdo con la información presentada.",
+  "recurso": "| Masa de la sal de | Masa de agua | Temperatura a la cual se logra disolver |\n|---|---|---|\n| sodio (g) | destilada (g) | completamente la sal (°C) |\n| 20 | 20 | 57 |\n| 25 | 20 | 65 |\n| 30 | 20 | 73 |\n| 35 | 20 | 83 |",
+  "imagen_pie": "",
+  "enunciado": "Un estudiante analiza cómo cambia la solubilidad de una sal de sodio; para esto, disuelve distintas cantidades de la sal en 20 gramos de agua destilada y registra la temperatura exacta a la cual se logra disolver completamente. Los resultados se muestran a continuación. Teniendo en cuenta lo observado con 20 gramos de agua destilada, el estudiante cree que si a 83 °C se agregan 50 gramos de la sal de sodio en 40 gramos de agua destilada no se solubilizará completamente esta cantidad de sal. ¿La suposición del estudiante es correcta?",
+  "opciones": {
+   "A": "Sí, porque para disolver esta cantidad de la sal de sodio en 40 gramos de agua también se necesitaría el doble de temperatura, es decir, 166 °C.",
+   "B": "No, porque al tener el doble de agua, es más probable que la sal de sodio solo necesite la mitad de la temperatura para disolverse, es decir, 42 °C.",
+   "C": "No, porque a partir de 65 °C se pueden disolver completamente 50 g de la sal de sodio en 40 gramos de agua, por lo que a 83 °C la sal estará completamente disuelta.",
+   "D": "Sí, porque con masas mayores a 35 gramos de la sal de sodio, se necesitarían temperaturas mayores que 83 °C para disolverla en esa cantidad de agua."
+  },
+  "clave": "C",
+  "competencia": "indagacion",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-004|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 4 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Un bloque de hielo seco, CO2 sólido, cambia del estado sólido al gaseoso en condiciones ambientales. Este cambio de estado determina un cambio en la densidad del CO2. Teniendo en cuenta la información anterior, tras el cambio de estado, ¿por qué disminuye la densidad del CO2?",
+  "opciones": {
+   "A": "Porque la masa de CO2 disminuye.",
+   "B": "Porque la distancia entre partículas y el volumen aumentan.",
+   "C": "Porque la distancia entre partículas disminuye.",
+   "D": "Porque la distancia entre partículas aumenta y su masa disminuye."
+  },
+  "clave": "B",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-005|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 5 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 5 (ICFES).",
+  "enunciado": "En el modelo se presenta el proceso de síntesis de proteínas en una célula. Núcleo ADN Transcripción ARNm Ribosoma Citoplasma Aminoácido ARNt Proteína Traducción De acuerdo con el modelo, si no se copia correctamente la información del ADN al ARNm en el proceso de transcripción, ¿qué puede sucederle al proceso de síntesis de proteínas?",
+  "opciones": {
+   "A": "Se produciría una cadena de ARNm doble, como la molécula de ADN.",
+   "B": "El ribosoma no podría entrar al núcleo a leer la información del ADN.",
+   "C": "Los aminoácidos no podrían unirse al ARNt en el citoplasma.",
+   "D": "Se unirían aminoácidos que no corresponden con la secuencia de ADN."
+  },
+  "clave": "D",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Cambios químicos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-006|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 6 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Opciones gráficas de la pregunta 6 (ICFES).",
+  "enunciado": "Juan calienta una gran cantidad de agua en una olla. Al retirarla del fuego, él mide la temperatura del agua, encontrando que es de 100 °C. También mide la temperatura del entorno, que es de 20 °C. La ley de enfriamiento de Newton establece que cuanto mayor es la diferencia de temperatura entre un objeto y el entorno, mayor es el flujo de calor y, por lo tanto, más rápido se enfría el objeto. Teniendo en cuenta lo anterior, ¿cuál de las siguientes gráficas describe mejor el proceso de enfriamiento del agua en la olla?",
+  "opciones": {
+   "A": "Opción A",
+   "B": "Opción B",
+   "C": "Opción C",
+   "D": "Opción D"
+  },
+  "clave": "C",
+  "competencia": "indagacion",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-007|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 7 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Unos investigadores quieren saber si el agua de la llave está contaminada con dos tipos de contaminantes (X y W). Los investigadores únicamente disponen de un método que permite medir la cantidad de contaminante X, pero saben que existe una reacción química mediante la cual pueden convertir todo el contaminante W en el contaminante X. Teniendo en cuenta esta información, si se quiere saber cuál es el contenido de los contaminantes X y W, por separado, en una muestra de agua de la llave, ¿cuál sería el procedimiento adecuado?",
+  "opciones": {
+   "A": "Llevar a cabo la Medir el contenido de reacción que convierte contaminante W con el todo el contaminante X método disponible, ya que en el contaminante W. esta medición corresponde a la medición del contenido de ambos contaminantes.",
+   "B": "Medir el contenido de Llevar a cabo la reacción Volver a medir el contenido contaminante X con que convierte todo el de contaminante X, ya el método disponible contaminante W en el que esta última medición y separarlo de la contaminante X. corresponderá a la muestra. medición del contenido de contaminante W.",
+   "C": "Llevar a cabo la Medir el contenido de reacción que convierte contaminante X con el todo el contaminante método disponible, ya que W en el contaminante esta medición corresponde X. a la medición del contenido de ambos contaminantes.",
+   "D": "Medir el contenido de Llevar a cabo la reacción Volver a medir el contenido contaminante W con que convierte todo el de contaminante W, ya el método disponible contaminante X en el que esta última medición y separarlo de la contaminante W. corresponderá a la muestra. medición del contenido de contaminante X."
+  },
+  "clave": "B",
+  "competencia": "indagacion",
+  "contenido": "Tipos de enlaces"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-008|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 8 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 8 (ICFES).",
+  "enunciado": "Una estudiante quiere clasificar dos sustancias de acuerdo con el tipo de mezclas que son. Al buscar, encuentra que las mezclas homogéneas son uniformes en todas sus partes, pero las mezclas heterogéneas no lo son. La estudiante realiza los procedimientos que se muestran en la tabla con las sustancias 1 y 2. La sustancia 1 es un líquido de una Vapor sola fase, que al ser calentado produce Fase 1 vapor, quedando un sólido blanco en el Sólidoblanco fondo. La sustancia 2 es un líquido que al ser Fase 1 Fase 1 introducido en un recipiente, se observa Fase 2 la separación de dos fases. Fase 2 Teniendo en cuenta lo observado, ¿qué tipos de mezclas son las sustancias 1 y 2?",
+  "opciones": {
+   "A": "La sustancia 1 es una mezcla homogénea y la sustancia 2 es una mezcla heterogénea.",
+   "B": "La sustancia 1 es una mezcla heterogénea y la sustancia 2 es una mezcla homogénea.",
+   "C": "Ambas sustancias son mezclas homogéneas.",
+   "D": "Ambas sustancias son mezclas heterogéneas."
+  },
+  "clave": "A",
+  "competencia": "uso_comprensivo",
+  "contenido": "Separación de mezclas"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-009|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 9 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Un investigador sumerge un detector de sonido en agua para grabar los sonidos emitidos por los animales. El detector muestra la longitud de onda, la frecuencia, la velocidad de propagación y la distancia a la que se produce el sonido emitido por los animales. El investigador saca el detector del agua y registra un sonido. ¿Cuál cambio de las variables mencionadas le permite asegurar al investigador que el sonido se trasmite por el aire y no por el agua?",
+  "opciones": {
+   "A": "La longitud de onda.",
+   "B": "La frecuencia de la onda.",
+   "C": "La forma de la onda.",
+   "D": "La velocidad de la onda."
+  },
+  "clave": "D",
+  "competencia": "uso_comprensivo",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-013|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 13 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "El profesor de Juan le entrega tres objetos de igual volumen y forma, pero de diferente material, y le pide que los deje caer desde la altura de sus hombros y observe el tiempo de caída al suelo, de cada uno de ellos. Juan observa que los tres tardan tiempos diferentes para llegar al suelo, a pesar de que los tres están sometidos a la misma aceleración gravitacional. Teniendo en cuenta la información anterior, ¿cuál de las siguientes preguntas se puede contestar a partir de las observaciones que realizó Juan?",
+  "opciones": {
+   "A": "¿El tiempo de caída de los objetos depende de la altura de lanzamiento?",
+   "B": "¿La fuerza gravitacional es proporcional a la masa de los objetos?",
+   "C": "¿La fuerza neta que actúa sobre cada uno de los objetos es diferente?",
+   "D": "¿La forma de los objetos está relacionada con diferencias en la fuerza de fricción?"
+  },
+  "clave": "C",
+  "competencia": "indagacion",
+  "contenido": "Campo gravitacional"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-014|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 14 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Opciones gráficas de la pregunta 14 (ICFES).",
+  "enunciado": "Un bus se mueve con una velocidad constante en la dirección que se indica en la figura. Mientras tanto, llueve y las gotas de lluvia caen a velocidad constante. Movimiento del bus Personas fuera del bus Si las personas fuera del bus ven que la lluvia cae de manera vertical, ¿cuál de los siguientes diagramas de vectores representa mejor la velocidad de las gotas de lluvia para las personas que viajan en el bus?",
+  "opciones": {
+   "A": "Opción A",
+   "B": "Opción B",
+   "C": "Opción C",
+   "D": "Opción D"
+  },
+  "clave": "B",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-015|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 15 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "En la extracción minera de oro se emplean cianuro de sodio, zinc y ácidos fuertes durante el proceso de purificación. Los ácidos fuertes que pueden emplearse son ácido sulfúrico (H2SO4) de una concentración volumen-volumen del 78 % o ácido nítrico (HNO3) que contenga 112 mL de ácido por cada 200 mL de solución. Si en la extracción del oro se requiere usar el ácido de mayor concentración, ¿cuál ácido debería emplearse?",
+  "opciones": {
+   "A": "HNO3, porque como su volumen es mayor que el de la solución de H2SO4 tiene una mayor concentración.",
+   "B": "H2SO4, porque la concentración volumen-volumen del HNO3 es del 56 %.",
+   "C": "HNO3, porque su concentración volumen-volumen es del 112 %.",
+   "D": "H2SO4, porque como su volumen es menor que el de la solución de HNO3 se encuentra más concentrado."
+  },
+  "clave": "B",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Cambios químicos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-016|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 16 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "A partir de las cadenas de ARN mensajero se forman las proteínas. En este proceso, por cada tres nucleótidos consecutivos de ARN mensajero se codifica un aminoácido. A continuación, se muestra una secuencia de ARN mensajero. AUGGCAAGAAACGACCACAUCUAGGUAUGC Los nucleótidos AUG codifican únicamente para indicar el inicio de la formación de la proteína y los nucleótidos UAG codifican únicamente para indicar su terminación. Con base en esta información, ¿cuántos aminoácidos conformarán la proteína?",
+  "opciones": {
+   "A": "8",
+   "B": "18",
+   "C": "6",
+   "D": "10"
+  },
+  "clave": "C",
+  "competencia": "uso_comprensivo",
+  "contenido": "Cambios químicos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-017|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 17 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 17 (ICFES).",
+  "enunciado": "El salto bungee es un deporte que se practica generalmente en puentes, como se muestra a continuación. En uno de estos saltos, el deportista se lanzará desde un puente de 65 metros de altura, utilizando una banda elástica que tiene una longitud sin estirar de 30 metros y que puede estirarse 30 metros más. Cuando el deportista ha descendido apenas 20 metros de altura, ¿cuál de las siguientes transformaciones de energía se habrá dado?",
+  "opciones": {
+   "A": "De energía cinética a potencial elástica.",
+   "B": "De energía cinética a potencial gravitacional.",
+   "C": "De energía potencial gravitacional a potencial elástica.",
+   "D": "De energía potencial gravitacional a cinética."
+  },
+  "clave": "D",
+  "competencia": "uso_comprensivo",
+  "contenido": "Energía mecánica"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-018|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 18 y responde de acuerdo con la información presentada.",
+  "recurso": "| Compuesto | Masa molar (g/mol) |\n|---|---|\n| P4 | 124 |\n| Cl2 | 70 |\n| PCl3 | 137 |",
+  "imagen_pie": "",
+  "enunciado": "Considere la siguiente reacción y las masas molares de reactivos y productos: P4 + 6 Cl2 → 4 PCl3. De acuerdo con la información anterior, si reaccionan 124 g de P4 con 210 g de Cl2, ¿cuál es el reactivo límite?",
+  "opciones": {
+   "A": "El Cl2, porque reaccionan en su totalidad 210 gramos de Cl2 y queda la mitad de P4 sin reaccionar.",
+   "B": "El P4, porque su masa en gramos es menor que la del Cl2.",
+   "C": "El Cl2, porque según la relación estequiométrica siempre se necesitan 6 moles de Cl2, sin importar la cantidad de P4.",
+   "D": "El P4, porque su masa molar es casi el doble que la del Cl2."
+  },
+  "clave": "A",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Cambios químicos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-019|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 19 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 19 (ICFES).",
+  "enunciado": "En un metal que pierde electrones, la cantidad de protones es mayor que la de electrones y, por tanto, la carga total es positiva y se representa con signos +. Se tienen dos esferas metálicas idénticas: una esfera (1) inicialmente con carga Q y otra esfera (2) inicialmente neutra. Al ponerlas en contacto y luego separarlas, se observa que las dos esferas quedan con cargas iguales Q/2, como muestra la figura.",
+  "opciones": {
+   "A": "De la esfera 2 pasaron electrones hacia la esfera 1.",
+   "B": "De la esfera 2 pasaron protones hacia la esfera 1.",
+   "C": "De la esfera 1 pasaron electrones hacia la esfera 2.",
+   "D": "De la esfera 1 pasaron protones hacia la esfera 2."
+  },
+  "clave": "A",
+  "competencia": "uso_comprensivo",
+  "contenido": "Cambios químicos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-020|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 20 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 20 (ICFES).",
+  "enunciado": "Un grupo de científicos aisló cepas de la bacteria Streptococcus pneumoniae obtenidas en pacientes enfermos de neumonía, las cultivaron con diferentes antibióticos de prueba y midieron el porcentaje de supervivencia de las cepas. La tabla muestra los resultados. Porcentaje (%) de Antibiótico supervivencia de las cepas Ninguno De acuerdo con la información anterior, ¿cuál de las siguientes hipótesis se relaciona con los resultados del experimento?",
+  "opciones": {
+   "A": "A los enfermos de neumonía no deberían recetarles antibióticos, porque la supervivencia de las bacterias es mínima.",
+   "B": "El Streptococcus pneumoniae es más sensible al antibiótico 4 que a los otros tres antibióticos.",
+   "C": "Los pacientes enfermos de neumonía pueden sufrir de alergia a los antibióticos y empeorar.",
+   "D": "El Streptococcus pneumoniae es una bacteria que habita libremente por el aire y puede contaminar a cualquier ser vivo."
+  },
+  "clave": "B",
+  "competencia": "indagacion",
+  "contenido": "Homeostasis en los seres vivos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-021|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 21 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 21 (ICFES).",
+  "enunciado": "El modelo muestra una red trófica marina. La pesca indiscriminada de varias especies de atún ha llevado a las organizaciones ambientales a implementar estrategias para impedir su extinción. Con base en la información anterior, ¿qué le sucedería al ecosistema marino, a mediano plazo, si se extingue el atún?",
+  "opciones": {
+   "A": "Disminuirían las poblaciones de pez loro debido al aumento de su principal depredador.",
+   "B": "Aumentarían las poblaciones de tiburones, porque podrán alimentarse de todos los otros niveles tróficos.",
+   "C": "Aumentaría la cantidad de zooplancton, porque disminuiría la presión de sus depredadores.",
+   "D": "Disminuiría la abundancia de productores, porque aumentarían los consumidores primarios."
+  },
+  "clave": "A",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Homeostasis en los seres vivos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-022|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 22 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Una estudiante calentó en una estufa, durante 1 minuto, un litro de agua que inicialmente estaba a 15 °C. La temperatura final del agua fue 17 °C. Si ahora calienta 2 litros de agua que inicialmente están a 15 °C, en la misma estufa durante un minuto, ¿cuál será la temperatura final de los 2 litros de agua?",
+  "opciones": {
+   "A": "19 ºC.",
+   "B": "17 ºC.",
+   "C": "16 ºC.",
+   "D": "15 ºC."
+  },
+  "clave": "C",
+  "competencia": "uso_comprensivo",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-023|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 23 y responde de acuerdo con la información presentada.",
+  "recurso": "| | Aluminio neutro | Ion de aluminio |\n|---|---|---|\n| Configuración electrónica | 1s² 2s² 2p⁶ 3s² 3p¹ | 1s² 2s² 2p⁶ |",
+  "imagen_pie": "",
+  "enunciado": "En la tabla se muestra la configuración electrónica de un átomo neutro y de un ion de aluminio. Teniendo en cuenta que el estado de oxidación de un átomo se determina conociendo los cambios en el número de electrones de la configuración electrónica respecto al átomo neutro, ¿por qué es correcto afirmar que el estado de oxidación del ion de aluminio es 3+?",
+  "opciones": {
+   "A": "Porque el último nivel de energía de su configuración electrónica es 3.",
+   "B": "Porque tiene 3 electrones menos en su configuración electrónica que el aluminio neutro.",
+   "C": "Porque tiene 3 electrones más en su configuración electrónica que el aluminio neutro.",
+   "D": "Porque el número total de electrones en su configuración electrónica es 3."
+  },
+  "clave": "B",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Cambios químicos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-024|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 24 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Opciones gráficas de la pregunta 24 (ICFES).",
+  "enunciado": "En un experimento, se midió el peso de dos grupos de una misma especie de planta que creció en condiciones normales de luz, temperatura y nutrientes. Uno de los grupos creció en presencia de una bacteria y el otro grupo creció en ausencia de esta. Al respecto, un estudiante tiene la hipótesis de que la presencia de la bacteria beneficiaría el crecimiento de la planta. ¿Cuál gráfica representa la hipótesis del estudiante? Con bacteria Sin bacteria?",
+  "opciones": {
+   "A": "Opción A",
+   "B": "Opción B",
+   "C": "Opción C",
+   "D": "Opción D"
+  },
+  "clave": "B",
+  "competencia": "indagacion",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-025|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 25 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 25 (ICFES).",
+  "enunciado": "En tres instantes diferentes, un estudiante dibuja el diagrama de cuerpo libre para una piedra que cae en un estanque de agua, como se muestra en la siguiente figura. Si el estudiante mide la aceleración de la piedra después del tercer instante, ¿cómo será su magnitud, respecto a los otros instantes?",
+  "opciones": {
+   "A": "Mayor que la del primer instante, porque el peso hace que la piedra se acelere hacia abajo.",
+   "B": "Mayor que la del primer instante, porque el peso de la piedra disminuye cuando la fuerza de resistencia comienza a aumentar.",
+   "C": "Constante, porque la aceleración de la piedra siempre es igual que la aceleración de la gravedad.",
+   "D": "Nula, porque después del tercer instante, el peso de la piedra y la fuerza de resistencia se cancelan."
+  },
+  "clave": "D",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-026|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 26 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 26 (ICFES).",
+  "enunciado": "Un estudiante sopla una pelota por un tubo vertical y esta sube aceleradamente por el tubo, como se muestra en la siguiente figura: Teniendo en cuenta lo anterior, ¿por qué ocurre esto?",
+  "opciones": {
+   "A": "Porque el peso de la pelota cambia cuando el estudiante sopla aire por el tubo.",
+   "B": "Porque la fuerza que ejerce el aire que sopla el estudiante es igual que el peso de la pelota.",
+   "C": "Porque el peso de la pelota es mayor que la fuerza del aire que sopla el estudiante.",
+   "D": "Porque la fuerza que ejerce el aire que sopla el estudiante es mayor que el peso de la pelota."
+  },
+  "clave": "D",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Homeostasis en los seres vivos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-027|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 27 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 27 (ICFES).",
+  "enunciado": "El siguiente modelo representa la relación entre la altura y la cantidad de partículas de aire. Una olla con agua hierve a una temperatura de 100 °C, cuando la altura es de 0 km. Teniendo en cuenta que el punto de ebullición corresponde a la temperatura a la cual la presión de vapor del líquido iguala a la presión atmosférica, si se pone a calentar la misma cantidad de agua a una altura de 25 km, ¿qué le sucede al agua?",
+  "opciones": {
+   "A": "Hierve a una temperatura menor que 100 °C, porque la presión es menor en esta altura.",
+   "B": "Hierve a una temperatura mayor que 100 °C, porque la presión es menor en esta altura.",
+   "C": "Nunca hierve, porque en esta altura hay muy poca cantidad de aire.",
+   "D": "Se congela, porque al no haber aire el agua pasará a estado sólido."
+  },
+  "clave": "A",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-028|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 28 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 28 (ICFES).",
+  "enunciado": "La materia puede clasificarse analizando su composición como se muestra en el diagrama. Mezcla variable? Mezcla El acero es un material que contiene los elementos hierro y carbono. Dos muestras distintas de acero tienen diferentes cantidades de estos elementos, pero ambas muestras tienen composición uniforme. Usando el diagrama anterior, ¿cómo clasificaría al acero?",
+  "opciones": {
+   "A": "Como una mezcla homogénea, porque está formado por diferentes elementos y es uniforme.",
+   "B": "Como una sustancia pura, porque tiene composición uniforme y es un solo compuesto.",
+   "C": "Como una mezcla heterogénea, porque está formado por diferentes elementos.",
+   "D": "Como una sustancia pura, porque muestras distintas tienen composición diferente."
+  },
+  "clave": "A",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Propiedades de la materia"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-029|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 29 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 29 (ICFES).",
+  "enunciado": "Un grupo de estudiantes realizó un experimento que consistía en sumergir una esponja en líquidos de diferente densidad, para luego medir su volumen y masa. En la gráfica se presentan los resultados de este experimento marcados con puntos, y una línea de tendencia. Un estudiante afirma que, si se usa un líquido con una densidad extremadamente baja, la masa registrada será diferente de cero. ¿Esta afirmación puede considerarse una predicción basada en los datos experimentales?",
+  "opciones": {
+   "A": "Sí, porque la línea de tendencia cruza en un punto diferente de cero.",
+   "B": "No, porque no se observa ningún patrón entre la densidad y la masa.",
+   "C": "No, porque no existen datos que usen líquidos con muy baja densidad.",
+   "D": "Sí, porque todos los datos presentan masas diferentes de cero."
+  },
+  "clave": "A",
+  "competencia": "indagacion",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-030|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 30 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 30 (ICFES).",
+  "enunciado": "La conductividad de una disolución es la capacidad que tiene esta para conducir la corriente eléctrica. Un estudiante realiza una serie de experimentos para estudiar la conductividad del sulfato de magnesio (MgSO4) disuelto en agua, y obtiene los siguientes resultados: Con base en la información anterior, ¿qué se buscaba estudiar con este experimento?",
+  "opciones": {
+   "A": "La influencia de la temperatura sobre la conductividad.",
+   "B": "El efecto de la conductividad de la disolución sobre la concentración de la sal.",
+   "C": "La influencia de la carga de los iones sobre la conductividad.",
+   "D": "El efecto de la concentración de la sal sobre la conductividad de la disolución."
+  },
+  "clave": "D",
+  "competencia": "indagacion",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-031|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 31 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 31 (ICFES).",
+  "enunciado": "La siguiente gráfica muestra la relación entre la resistencia eléctrica y la temperatura para cuatro resistencias eléctricas (R1, R2, R3 y R4). Un estudiante realiza actividades experimentales y encuentra que la corriente eléctrica en un circuito es inversamente proporcional a la resistencia eléctrica. Se le solicita al estudiante construir un circuito usando una de estas resistencias, de forma que pase la menor cantidad de corriente eléctrica a 90 °C. Si las tendencias de resistencia como función de la temperatura se mantienen, ¿cuál resistencia se debe utilizar?",
+  "opciones": {
+   "A": "R1, porque tiene la mayor resistencia eléctrica desde los 40 °C hasta los 80 °C.",
+   "B": "R2, porque su resistencia eléctrica será la mayor a 90 °C.",
+   "C": "R3, porque tiene la menor resistencia desde los 40 °C hasta los 80 °C.",
+   "D": "R4, porque su resistencia eléctrica no depende de la temperatura."
+  },
+  "clave": "B",
+  "competencia": "indagacion",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-032|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 32 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 32 (ICFES).",
+  "enunciado": "Los rayos de luz emitidos por objetos luminosos viajan en línea recta dentro de un mismo medio, como se muestra en la Figura 1. Si un rayo de luz pasa de aire a agua cambia su dirección, como se muestra en la Figura 2. llena de agua Cuando una piscina está vacía, un nadador observa el farol que está en el borde, como se observa en la figura 1; luego, cuando se llena la piscina como se muestra en la figura 2, ¿cómo verá el nadador el farol?",
+  "opciones": {
+   "A": "Más bajo.",
+   "B": "De la misma altura.",
+   "C": "Más alto.",
+   "D": "Invertido."
+  },
+  "clave": "C",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-033|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 33 y responde de acuerdo con la información presentada.",
+  "recurso": "| Agua | Etanol | Aceite | | | |\n|---|---|---|---|---|---|\n| Temperatura | Densidad | Temperatura | Densidad | Temperatura | Densidad |\n| (°C) | (g/cm3) | (°C) | (g/cm3) | (°C) | (g/cm3) |\n| 6 | 0,99999 | 3 | 0,80374 | 10 | 0,92252 |\n| 17 | 0,99886 | 8 | 0,79956 | 20 | 0,91553 |\n| 22 | 0,99786 | 34 | 0,77756 | 30 | 0,90852 |",
+  "imagen_pie": "",
+  "enunciado": "Un estudiante desea comparar los valores de las densidades de tres líquidos (agua, etanol y aceite) y para ello hace tres mediciones de una misma masa de líquido (100 g) a tres temperaturas. Los resultados obtenidos se muestran en la tabla. Densidad Temperatura (°C) (g/cm3) (°C) (g/cm3) (g/cm3) (°C) 0,99999 0,80374 0,92252 0,99886 0,79956 0,91553 0,99786 0,77756 0,90852 Con base en la información anterior, ¿por qué el experimento está mal planteado?",
+  "opciones": {
+   "A": "Porque las temperaturas empleadas no son las mismas, por lo que no se pueden hacer comparaciones entre las densidades de los tres líquidos.",
+   "B": "Porque no se pueden hacer comparaciones sin medir diferentes volúmenes de los tres líquidos en las temperaturas indicadas.",
+   "C": "Porque es necesario realizar otras mediciones a temperaturas más altas, para saber si el valor de la densidad sigue cambiando.",
+   "D": "Porque el aceite posee propiedades físicas y químicas muy diferentes del agua y del etanol y esto hace que no se puedan comparar."
+  },
+  "clave": "A",
+  "competencia": "indagacion",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-034|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 34 y responde de acuerdo con la información presentada.",
+  "recurso": "| Experimento Agua (mL) | Lugol (mL) | Papa (g) | Solución de almidón 10 % (mL) | |\n|---|---|---|---|---|\n| 1 | 10 | 1 | 10 | 0 |\n| 2 | 10 | 1 | 0 | 0 |\n| 3 | 10 | 0 | 5 | 0 |\n| 4 | 10 | 1 | 0 | 2 |",
+  "imagen_pie": "",
+  "enunciado": "El objetivo de una práctica de laboratorio es la detección de almidón en la papa, utilizando lugol como colorante. Se realizan cuatro experimentos con las condiciones que se muestran en la tabla. En esta práctica, ¿por qué es importante el experimento 4?",
+  "opciones": {
+   "A": "Porque permite que el almidón se encuentre soluble.",
+   "B": "Porque contiene el colorante con el cual se logra la detección de almidón.",
+   "C": "Porque contiene más almidón que el que contiene la papa.",
+   "D": "Porque permite establecer el color esperado para la detección de almidón."
+  },
+  "clave": "D",
+  "competencia": "indagacion",
+  "contenido": "Homeostasis en los seres vivos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-035|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 35 y responde de acuerdo con la información presentada.",
+  "recurso": "| Sustancia | Temperatura de fusión (ºC) | Temperatura de ebullición (ºC) |\n|---|---|---|\n| Benceno | 6 | 80 |\n| Agua | 0 | 100 |\n| Acetonitrilo | -45 | 82 |\n| 2-butanol | -115 | 100 |",
+  "imagen_pie": "",
+  "enunciado": "En un experimento, un sólido de identidad desconocida se calienta y se mide su temperatura hasta que se evapora, obteniendo la siguiente gráfica. Para identificar el sólido se cuenta con los datos de la tabla. Agua Acetonitrilo -45 2-butanol -115 Teniendo en cuenta la información anterior, ¿a qué sustancia corresponde el sólido inicial?",
+  "opciones": {
+   "A": "Benceno.",
+   "B": "Agua.",
+   "C": "Acetonitrilo.",
+   "D": "2-butanol."
+  },
+  "clave": "B",
+  "competencia": "uso_comprensivo",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-036|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 36 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "En las células animales, los lisosomas son los organelos encargados de digerir con enzimas los nutrientes que la célula consume. Si todos los lisosomas de una célula se rompieran, ¿qué le sucedería inicialmente a la célula?",
+  "opciones": {
+   "A": "Se degradarían moléculas en su interior.",
+   "B": "Perdería toda el agua del citoplasma.",
+   "C": "No habría respiración celular.",
+   "D": "No se formarían proteínas."
+  },
+  "clave": "A",
+  "competencia": "uso_comprensivo",
+  "contenido": "Homeostasis en los seres vivos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-037|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 37 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 37 (ICFES).",
+  "enunciado": "Una estudiante realiza diferentes ensayos con el objetivo de determinar el efecto de la concentración de los reactivos sobre la velocidad de formación de Z en la reacción X + Y → Z. En cada ensayo mide la velocidad de formación de Z manteniendo constante la concentración de uno de los reactivos y variando la del otro, como se muestra en las siguientes gráficas.",
+  "opciones": {
+   "A": "El cambio de la velocidad de formación de Z no depende de la concentración de los reactivos.",
+   "B": "El cambio de la velocidad de formación de Z depende de la concentración de ambos reactivos.",
+   "C": "El cambio de la velocidad de formación de Z depende solamente de la concentración de X.",
+   "D": "El cambio de la velocidad de formación de Z depende solamente de la concentración de Y."
+  },
+  "clave": "C",
+  "competencia": "indagacion",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-038|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 38 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "En una especie de pato se pueden encontrar individuos con cuello corto e individuos con cuello largo. En esta especie hay una mayor cantidad de patos con cuello largo. En un experimento se aparearon una hembra y un macho de cuello largo; de sus hijos 3/4 son de cuello largo y 1/4 son de cuello corto. Teniendo en cuenta lo anterior, ¿cuál afirmación es correcta sobre el genotipo de los padres?",
+  "opciones": {
+   "A": "Ambos padres eran heterocigotos.",
+   "B": "El macho era heterocigoto y la hembra era homocigoto recesivo.",
+   "C": "El macho era heterocigoto y la hembra era homocigoto dominante.",
+   "D": "Ambos padres eran homocigotos dominantes."
+  },
+  "clave": "A",
+  "competencia": "uso_comprensivo",
+  "contenido": "Homeostasis en los seres vivos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-039|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 39 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 39 (ICFES).",
+  "enunciado": "Una estudiante desea conocer las proteínas presentes en la sangre. Para ello, emplea una técnica que las separa de acuerdo con su peso molecular y produce una respuesta en diferentes instantes de tiempo cada vez que una proteína es detectada. Ella obtiene los resultados mostrados en la siguiente gráfica, en donde cada pico representa una proteína diferente. ¿En qué tiempo podrá separar una proteína de 120 kDa?",
+  "opciones": {
+   "A": "Entre 25 y 35 minutos.",
+   "B": "Entre 5 y 25 minutos.",
+   "C": "Entre 35 y 45 minutos.",
+   "D": "Después de 45 minutos."
+  },
+  "clave": "A",
+  "competencia": "indagacion",
+  "contenido": "Cambios químicos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-040|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 40 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "La polilla grande de la cera es un patógeno que mata las larvas de las abejas y causa grandes pérdidas económicas a los apicultores de todo el mundo, por la gran cantidad de panales que destruye. Según la información anterior, ¿cuál de las siguientes preguntas está relacionada con la problemática descrita y puede resolverse mediante una investigación en el campo de las Ciencias Naturales?",
+  "opciones": {
+   "A": "¿En qué etapa del ciclo biológico la polilla afecta los panales de las abejas?",
+   "B": "¿Cómo se afecta la economía de los apicultores por causa de la polilla?",
+   "C": "¿Cuáles son las características morfológicas de las abejas usadas en la apicultura?",
+   "D": "¿Cuánto invierten al año los apicultores para el control de la polilla en la región?"
+  },
+  "clave": "A",
+  "competencia": "indagacion",
+  "contenido": "Homeostasis en los seres vivos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-041|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 41 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 41 (ICFES).",
+  "enunciado": "Los alcoholes pueden ser oxidados a cetonas, aldehídos o ácidos carboxílicos de acuerdo con el tipo de alcohol que reacciona, como se muestra en la imagen. Para reconocer el tipo de compuesto que se forma en una oxidación se realizan las siguientes pruebas. Prueba de Yoduro- Prueba de Tollens Prueba de Lucas yodoformo Yodato Reconoce la Reconoce la presencia de presencia de Reconoce la Reconoce la aldehídos, si se alcoholes, si presencia de presencia de ácidos, forma un espejo se forma un cetonas, si aparece si una solución con de plata (color precipitado un precipitado de almidón se torna de plateado) en el insoluble en la color amarillo. color morado oscuro. fondo del tubo de reacción. ensayo. Si en un laboratorio se oxida un alcohol de 6 carbonos y se aplican las pruebas de reconocimiento de grupos funcionales obteniendo un espejo de plata y coloración morada con almidón, ¿cuál es la mezcla que se espera se haya formado después de la oxidación?",
+  "opciones": {
+   "A": "Propanal",
+   "B": "Ácido propanoico",
+   "C": "Propanona",
+   "D": "Propanol"
+  },
+  "clave": "B",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Cambios químicos"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-042|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 42 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Opciones gráficas de la pregunta 42 (ICFES).",
+  "enunciado": "De la ley de Coulomb se sabe que la fuerza eléctrica debido a la interacción entre cargas de signos iguales es repulsiva y entre cargas de signos opuestos es atractiva. La siguiente figura muestra un sistema conformado por tres cargas eléctricas. ¿Cuál de las siguientes figuras muestra la fuerza eléctrica que ejercen la carga 2 y la carga 3 sobre la carga 1?",
+  "opciones": {
+   "A": "Opción A",
+   "B": "Opción B",
+   "C": "Opción C",
+   "D": "Opción D"
+  },
+  "clave": "A",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Cinemática"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-043|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 43 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Opciones gráficas de la pregunta 43 (ICFES).",
+  "enunciado": "Un estudiante calculó la energía potencial de un vagón en una montaña rusa. La gráfica representa los datos obtenidos por el estudiante. De los siguientes modelos de montaña rusa, ¿cuál explica la gráfica obtenida por el estudiante?",
+  "opciones": {
+   "A": "Opción A",
+   "B": "Opción B",
+   "C": "Opción C",
+   "D": "Opción D"
+  },
+  "clave": "D",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Energía mecánica"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-044|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 44 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Opciones gráficas de la pregunta 44 (ICFES).",
+  "enunciado": "Los ecosistemas se consideran sistemas abiertos porque en su mantenimiento es fundamental el flujo de materia y energía que intercambian de manera constante con su medio externo. De acuerdo con la información anterior, ¿cuál de los siguientes modelos representa precisamente un ecosistema abierto?",
+  "opciones": {
+   "A": "Opción A",
+   "B": "Opción B",
+   "C": "Opción C",
+   "D": "Opción D"
+  },
+  "clave": "C",
+  "competencia": "explicacion_fenomenos",
+  "contenido": "Energía mecánica"
+ },
+ {
+  "id": "sit-icfes-cien-2026-feb-045|p01",
+  "prueba": "ciencias_naturales",
+  "grado": 11,
+  "contexto": "Lee con atención la situación, la tabla y los datos que aparecen en la pregunta 45 y responde de acuerdo con la información presentada.",
+  "recurso": "",
+  "imagen_pie": "Material gráfico original de la pregunta 45 (ICFES).",
+  "enunciado": "Al agitar una cuerda extendida horizontalmente, cada sección de la cuerda se mueve de arriba abajo en dirección perpendicular a la dirección de propagación de la onda generada; este es un ejemplo de una onda transversal. En contraste, en una onda longitudinal, las partículas del medio vibran en la misma dirección de propagación de la onda. Un grupo de personas quiere representar una onda longitudinal; para esto, se ubican como muestra la figura. La fila representa el medio de propagación y las personas representan las partículas del medio. Para lograr la representación, ¿cuál es el movimiento que debe hacer la primera persona y que las demás deben repetir sucesivamente?",
+  "opciones": {
+   "A": "Alzar y bajar lateralmente los brazos.",
+   "B": "Sentarse y ponerse de pie.",
+   "C": "Balancearse de izquierda a derecha.",
+   "D": "Moverse hacia adelante y atrás."
+  },
+  "clave": "D",
+  "competencia": "uso_comprensivo",
+  "contenido": "Cinemática"
+ }
+]

@@ -1,0 +1,434 @@
+[
+ {
+  "id": "sit-icfes-mate-2026-marzo-049|p01",
+  "justificacion": "Cada año el costo se multiplica por 1 + 0,05 = 1,05, no se le suma una cantidad fija. Al año 1 el metro cuadrado cuesta 800.000 × 1,05 = 840.000; al año 2, 840.000 × 1,05 = 882.000, que equivale a 800.000 × (1,05)^2. Repitiendo el proceso, transcurridos n años el costo es 800.000 × (1 + 0,05)^n, que es la expresión de la opción D: el 5 % se aplica cada año sobre el valor ya acumulado.",
+  "distractores": {
+   "A": "Suma 5n como cantidad fija: trata el 5 % como si fueran $5 por año, sin aplicar el porcentaje sobre el valor anterior.",
+   "B": "Multiplica por 5n de forma lineal, como si el costo creciera cinco veces por año, sin acumulación porcentual.",
+   "C": "Deja el costo constante en 800.000, como si los años transcurridos no produjeran ninguna valorización."
+  }
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-050|p01",
+  "justificacion": "Se comparan las fórmulas de volumen. El cilindro mide V = π r² h = π(1,5)²(2) = 4,5π ≈ 14,14; la caja de base cuadrada, V = L² × h = L² × 2, que con el lado L de la figura queda por debajo de ese valor (por ejemplo, L = 2 da 8); y la esfera, V = \\frac{4}{3} π r³ = \\frac{4}{3} π(1,5)³ = 4,5π ≈ 14,14. Así, el cilindro supera a la caja y la esfera tiene exactamente el mismo volumen que el cilindro.",
+  "distractores": {
+   "B": "Afirma que cilindro y caja tienen igual volumen, pero al reemplazar las medidas el cilindro resulta mayor que la caja.",
+   "C": "Invierte la comparación entre cilindro y caja: el cilindro no es menor, y además la esfera iguala al cilindro, no a la caja.",
+   "D": "Acierta al decir que el cilindro supera a la caja, pero se equivoca al afirmar que la esfera es mayor que el cilindro."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-001|p01",
+  "justificacion": "Famélico significa hambriento, escuálido, consumido por la falta de alimento: el narrador compara el sueño americano de Johnny con un pajarito famélico que se desplomaría a sus pies. Magro, enjuto y esquelético son sinónimos de flaco y confirman esa delgadez extrema. El único adjetivo de sentido opuesto es relleno, que indica un cuerpo lleno, grueso, con abundancia de carne, es decir, lo contrario del hambre.",
+  "distractores": {
+   "A": "Magro significa flaco, de poco peso; refuerza el sentido de famélico en lugar de oponerse a él.",
+   "B": "Enjuto describe a alguien delgado y de pocas carnes, así que es sinónimo y no antónimo del término.",
+   "D": "Esquelético alude a una delgadez extrema, casi de huesos; mantiene la misma idea de escasez corporal."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-001|p02",
+  "justificacion": "La historia la cuenta alguien cercano a Johnny: recuerda que él decía 'me encantaría multiplicar mis ahorros' y que Johnny respondía 'conozco a un tipo'; habla de los moteles 'donde tirábamos', de las langostas 'que nos comíamos' y de los VIP passes 'a los que le gustaba llevarme'. Es decir, alguien que conoce a Johnny y comparte con él sus salidas, no un testigo pasivo que solo mira ni el propio Johnny, que siempre aparece en tercera persona.",
+  "distractores": {
+   "A": "Reduce al narrador a un observador externo, cuando convive con Johnny y participa en lo que relata ('donde tirábamos').",
+   "B": "Johnny no narra: el narrador se refiere a él como 'él' y reproduce sus frases entre comillas.",
+   "C": "El narrador no repite versiones ajenas: cuenta de primera mano lo que vivió junto a Johnny."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-001|p03",
+  "justificacion": "Johnny vive sin trabajar de lo ajeno: 'cobraba un subsidio de desempleo que nadie le controlaba', 'vivía a expensas de su mujer' y 'compraba hasta los calzoncillos de marca', mientras prometía favores por conocer 'a un tipo'. Ese conjunto de rasgos define a un vividor, alguien que se acomoda y disfruta viviendo a costa de otros. No hay datos de generosidad ni de trabajo, y mezquino (tacaño) choca con quien gasta sin medida en lujos.",
+  "distractores": {
+   "B": "No se muestra generoso: gasta en sí mismo (carros, calzoncillos de marca, langostas) y vive del subsidio y de su mujer.",
+   "C": "No trabaja: cobra un subsidio de desempleo y su sustento viene de su esposa.",
+   "D": "Mezquino es tacaño, y Johnny se comporta al revés: derrocha en marcas, viajes y salidas."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-004|p01",
+  "justificacion": "La cita que sostiene la ausencia de pensamiento es la del grillo movido de la entrada: la avispa repite el mismo ritual cuarenta veces sin llevar al grillo directamente adentro. El texto dice: 'La avispa nunca piensa en llevar al grillo directamente a su madriguera. En una ocasión, este procedimiento fue repetido cuarenta veces, siempre con el mismo resultado'. Ese ciclo mecánico, que no aprende ni corrige el error, muestra una conducta instintiva y no un razonamiento.",
+  "distractores": {
+   "A": "Describe la rutina general de la avispa, que el propio texto presenta como aparentemente lógica y llena de propósitos.",
+   "C": "Enuncia la apariencia de lógica que el autor quiere desmontar, no la prueba de que no haya pensamiento.",
+   "D": "Explica el procedimiento normal del insecto, que es justo lo que el ejemplo del grillo movido pone en duda."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-004|p02",
+  "justificacion": "Todo el texto gira alrededor de que la conducta de la avispa Sphex parece inteligente: construye la madriguera, paraliza el grillo, pone los huevos y cierra. Esa 'rutina tan organizada y aparentemente llena de propósitos' sugiere lógica, pero el experimento del grillo movido cuarenta veces revela que repite el guion sin pensar. El tema principal es, entonces, el comportamiento aparentemente inteligente de la avispa, y no el grillo ni la crianza en sí.",
+  "distractores": {
+   "B": "El grillo es solo un recurso del relato: el texto no estudia su papel en la alimentación de la avispa.",
+   "C": "Sostiene lo contrario del texto: el caso se presenta para negar inteligencia, no para probarla.",
+   "D": "La crianza se menciona como parte de la rutina, pero el eje es la apariencia de lógica frente a la repetición mecánica."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-006|p01",
+  "justificacion": "En el esquema, tras '¿RESPIRA?' la ruta 'SI NO RESPIRA' lleva a la respiración boca a boca; luego se pregunta '¿TIENE PULSO?' y, si la respuesta es 'SI NO TIENE PULSO', se pasa a 'HACER MASAJE CARDÍACO': comprimir el tórax entre 4 y 5 cm de forma rítmica y alternar 2 soplos con 15 compresiones. Por eso la reanimación cardíaca se indica únicamente después de comprobar que la víctima no tiene pulso.",
+  "distractores": {
+   "A": "Si la víctima reacciona, la indicación es ubicarla en posición de recuperación; el masaje no se contempla ahí.",
+   "C": "Ante problemas de respiración se indica primero la ventilación boca a boca; el masaje depende de la ausencia de pulso.",
+   "D": "La posición de recuperación corresponde a una víctima que reacciona y respira, no al momento de iniciar compresiones."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-006|p02",
+  "justificacion": "Siguiendo el esquema, cuando en '¿RESPIRA?' la respuesta es 'SI NO RESPIRA', la flecha conduce a 'HACER RESPIRACIÓN BOCA A BOCA': tapar la nariz con una mano, extender la cabeza, elevar el mentón con la otra, sellar la boca y soplar durante dos segundos, quince veces, repitiendo la maniobra dos veces. Solo después se verifica el pulso y, si no lo tiene, se pasa al masaje cardíaco. El paso 5 (tomar el pulso) es la salida cuando sí respira.",
+  "distractores": {
+   "A": "El paso 5 se indica cuando la víctima sí respira; en el esquema funciona como ruta alterna y no como salto.",
+   "B": "Llamar a emergencias es el primer paso general del procedimiento, anterior a la valoración de la respiración.",
+   "D": "La reanimación cardiopulmonar completa aparece más abajo, una vez comprobado que no hay pulso."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-006|p03",
+  "justificacion": "La infografía busca que alguien actúe en una emergencia y las imágenes acompañan cada paso del texto escrito: girar a la víctima boca arriba, extender la cabeza y elevar el mentón, colocar el talón de la mano sobre el esternón, soplar. Su función es complementar la explicación verbal con representaciones gráficas, porque el dibujo muestra la posición del cuerpo y de las manos mejor que la sola palabra.",
+  "distractores": {
+   "B": "No ilustra lugares: representa pasos y posiciones del cuerpo sobre la víctima.",
+   "C": "Las imágenes no añaden técnicas ausentes del texto: repiten y aclaran lo que el texto ya enuncia.",
+   "D": "No sustituyen la descripción verbal: la infografía conserva todas las instrucciones escritas."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-009|p01",
+  "justificacion": "Las dos metáforas son exageraciones irónicas sobre lo poco que prepara Diego cuando le toca cocinar: la mesa es un 'pálido desierto', es decir, un espacio vacío, y 'con suerte' aparece apenas un 'laguito rojo' de un tomate cortado al medio. El texto contrasta esto con lo que sucede cuando la narradora llega tarde: 'de guacamole para arriba habrá de todo'. Así, las expresiones resaltan el escaso esfuerzo de Diego en la cocina.",
+  "distractores": {
+   "B": "El fragmento no explica las causas: describe con ironía el resultado visible sobre la mesa.",
+   "C": "No justifica a Diego: retrata la escasez de su comida y la contrasta con lo que él mismo hace cuando ella llega tarde.",
+   "D": "El tono es irónico: el desierto y el laguito muestran escasez, no un buen trabajo en la cocina."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-009|p02",
+  "justificacion": "La narradora dice que finge enojo 'con mucha confianza y años juntos' y que Diego también 'finge que se sorprende'. El motivo del malestar aparece cuando aclara que imagina 'el infierno bajo la forma de las tareas del hogar como ocupación obligatoria y excluyente'. Por eso le incomoda que Diego la felicite como 'rebuena ama de casa': rechaza que ese sea el papel que se le asigna; el enojo es fingido, pero el motivo de fondo es real.",
+  "distractores": {
+   "B": "El texto afirma que cocina bien y que le gusta hacerlo; lo que rechaza es la etiqueta que acompaña al elogio.",
+   "C": "La comparación con su mamá aparece después, sobre sus aprendizajes domésticos, no como causa del enojo.",
+   "D": "No expresa desprecio por esas mujeres: critica que las tareas del hogar sean obligación exclusiva de la mujer."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-011|p01",
+  "justificacion": "Feyerabend rechaza que el conocimiento sea 'una serie de teorías autoconsistentes que tiende a converger' en la verdad y niega que la tarea del científico sea 'la búsqueda de la verdad' o 'la sistematización de las observaciones'. Esas ideas suponen un método único y correcto. El título 'Tratado contra el método' se corresponde con un texto que critica las concepciones del conocimiento científico como resultado de un método: para él, el conocimiento es un océano de alternativas en competencia.",
+  "distractores": {
+   "A": "Niega la idea de un método único; no propone uno nuevo para investigar.",
+   "B": "No comenta opiniones ajenas sobre el método, sino la concepción misma de conocimiento y de verdad.",
+   "D": "No defiende varios métodos para que cada ciencia halle verdades: rechaza la búsqueda de la verdad como meta."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-011|p02",
+  "justificacion": "La igualdad liberal supone que todos tienen las mismas posibilidades de intervenir. El texto lo aplica al conocimiento cuando afirma que 'toda teoría particular, todo cuento de hadas, todo mito' forman parte del conjunto y todos 'contribuyen' al desarrollo del conocimiento, y cuando invita al debate a 'expertos y profanos, profesionales y diletantes, forjadores de utopías y mentirosos'. Nadie queda excluido ni privilegiado: esa igualdad de participación refleja las ideas liberales.",
+  "distractores": {
+   "A": "Dejar de glorificar a Dios es una crítica religiosa, no la igualdad entre quienes participan del debate.",
+   "C": "Es una consigna sofista sobre el debate; no afirma que todas las voces entren en igualdad de condiciones.",
+   "D": "Niega que el conocimiento converja en la verdad, pero la igualdad liberal se ve en quiénes participan, no en esa negación."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-015|p01",
+  "justificacion": "El régimen anuncia la abolición de todo lo personal: 'No habrá lealtad; no existirá más fidelidad que la que se debe al Partido, ni más amor que el amor al Gran Hermano. No habrá risa... No habrá arte, ni literatura, ni ciencia... Todos los placeres serán destruidos'. Ese programa suprime gustos, vínculos y proyectos propios del individuo para que solo exista el Partido; por eso la política compatible es que la individualidad debe ser eliminada.",
+  "distractores": {
+   "A": "La unión del pueblo no es el objetivo: solo queda la fidelidad al Partido, no la solidaridad entre ciudadanos.",
+   "C": "El régimen no llama a ser fiel a uno mismo: precisamente anula la vida propia del individuo.",
+   "D": "El texto no asocia el poder con un pueblo ignorante: la ignorancia se impone como sometimiento, no como fuente de poder."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-015|p02",
+  "justificacion": "El régimen se define por 'el afán de poder, la sed de dominio' y por 'la sensación de pisotear a un enemigo indefenso'. La imagen de 'una bota aplastando un rostro humano... incesantemente' traduce ese dominio en el trato que recibe la gente: una fuerza que aplasta sin descanso. El rostro aplastado es el del ciudadano común, de modo que la frase ilustra las condiciones de vida de los ciudadanos bajo el régimen.",
+  "distractores": {
+   "A": "No enumera medidas ni planes concretos: describe con una imagen la experiencia del sometido.",
+   "B": "Es una figura dirigida a Winston por su interlocutor, no un mensaje transmitido al pueblo.",
+   "C": "El propósito ya fue enunciado antes ('el afán de poder'); la imagen muestra el efecto sobre la gente, no lo enuncia."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-017|p01",
+  "justificacion": "En 'Las fotografías son la prueba irrecusable de que se hizo la excursión, se cumplió el programa, se gozó del viaje', el adjetivo califica una prueba que no admite duda ni objeción: la foto demuestra que el viaje ocurrió. Concluyente conserva ese sentido de evidencia definitiva. Irremplazable, en cambio, alude a lo que no se puede sustituir, e inminente a lo que está por ocurrir, mientras que cuestionable dice justo lo contrario: lo dudoso.",
+  "distractores": {
+   "A": "Inminente significa que algo está por suceder, y aquí se habla de un hecho ya ocurrido y demostrado.",
+   "C": "Irremplazable alude a lo que no puede sustituirse, no a la fuerza probatoria de una evidencia.",
+   "D": "Cuestionable es el antónimo: expresa duda, cuando la prueba se presenta como indiscutible."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-017|p02",
+  "justificacion": "El resumen atribuye a los cosmopolitas y luego a japoneses, alemanes y estadounidenses la necesidad de fotografiar, y concluye que la práctica termina siendo un reemplazo del trabajo. El texto, en cambio, dice que el acto de fotografiar 'satisface las mismas necesidades para los cosmopolitas... que para los turistas de clase media', y que el método 'seduce sobre todo' a esos tres pueblos. El resumen restringe a un grupo lo que vale para los turistas en general.",
+  "distractores": {
+   "A": "No hay ideas contrarias: la necesidad de fotografiar y el reemplazo del trabajo sí aparecen en el texto.",
+   "C": "El resumen no está obligado a reproducir el tono; su falla es el alcance restringido que le da a la idea.",
+   "D": "Es un resumen breve y general, sin exceso de datos secundarios ni minucias."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-019|p01",
+  "justificacion": "Aguado incluye la descripción en 'el relato de las campañas del capitán Galarza y sus soldados en los actuales territorios del Tolima', es decir, en la entrada militar de los españoles y el sometimiento de los pobladores ancestrales, antes de fundar ciudades. El propio texto señala que las narraciones giran alrededor de 'la entrada de los colonizadores... del sometimiento de sus pobladores... y la subsiguiente fundación'. La descripción corresponde, entonces, a la etapa de conquista.",
+  "distractores": {
+   "A": "Los indios de Ibagué son descritos durante la campaña de Galarza, ya en presencia de los españoles.",
+   "B": "La fundación es un paso posterior al sometimiento y en el relato de la campaña todavía no ha ocurrido.",
+   "D": "Sí hay referencias cronológicas: se ubica en las campañas de Galarza en los actuales territorios del Tolima."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-019|p02",
+  "justificacion": "El texto presenta a fray Pedro de Aguado, cita su descripción de los indios de Ibagué y luego recoge la tesis de Borja: ese 'es un indio retórico, que surge de una realidad textual y no de una realidad aprehendida por la experiencia', armado con imágenes de la tradición cristiana y de los imaginarios bíblicos. El eje es cómo la crónica construye retóricamente al indígena en lugar de describirlo, así que el título que mejor se ajusta es el de esa construcción retórica.",
+  "distractores": {
+   "A": "El texto no desarrolla la oposición civilización y barbarie: analiza cómo se fabrica la imagen del indio.",
+   "C": "El canibalismo es solo un rasgo citado entre varios; no constituye el tema central.",
+   "D": "Los clásicos no son el asunto: se habla de imágenes de la tradición cristiana y de los imaginarios bíblicos."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-026|p01",
+  "justificacion": "El autor usa a Rubens como ejemplo de la inclinación a lo bello: 'Cuando el gran artista flamenco Rubens dibujó a su hijo, estaba orgulloso de sus agradables facciones y deseaba que también nosotros admiráramos al pequeño'. Con eso ilustra que a muchos artistas les gusta recoger en sus obras lo bello, del mismo modo que a la gente le gusta ver en los cuadros lo que vería en la realidad. Ese es el papel del ejemplo en el párrafo inicial.",
+  "distractores": {
+   "A": "Rubens no prueba que el arte recoja toda la belleza natural: ilustra la preferencia por los temas agradables.",
+   "B": "El autor dice que el público agradece a los artistas, no que exija reflejar la realidad.",
+   "D": "Rubens aparece antes de la advertencia sobre lo nocivo; no sirve para concluirla ni para cerrar el texto."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-026|p02",
+  "justificacion": "Un juicio de valor evalúa y no se limita a informar. El autor reconoce que no sabe si los golfillos de Murillo eran 'estrictamente bellos', y aun así afirma que 'tal como fueron pintados por él, poseen desde luego gran encanto': esa es su valoración estética del resultado de la pintura. Los otros enunciados describen hechos del texto: quién pintó qué, qué sentía Rubens o qué cree el público sobre la hermosura de un cuadro.",
+  "distractores": {
+   "A": "Es un dato comparativo entre dos casos, sin valoración estética añadida por el autor.",
+   "C": "Repite una información sobre el orgullo y el deseo de Rubens: describe una situación, no la juzga.",
+   "D": "Atribuye una idea general al público; el juicio de valor del autor está en su apreciación de Murillo."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-026|p03",
+  "justificacion": "El texto examina la preferencia por los temas bellos y concluye que 'la hermosura de un cuadro no reside realmente en la belleza de su tema': el dibujo de Durero con su madre vieja y los golfillos de Murillo valen por cómo están pintados. La cuestión de fondo es qué lugar ocupa la belleza en la representación artística, sin defender el mal gusto ni proponer el arte como copia de la realidad; por eso 'La representación de la belleza en el arte' es el título más adecuado.",
+  "distractores": {
+   "A": "El autor no reivindica lo feo ni el mal gusto: advierte que rechazar los temas desagradables es un error.",
+   "B": "No plantea el arte como modelo de la realidad, sino la hermosura de la obra frente a la hermosura del tema.",
+   "D": "Rubens, Durero y Murillo son ejemplos concretos; con sus nombres se anunciaría el muestrario, no el tema."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-029|p01",
+  "justificacion": "El texto sostiene que 'nadie es justo por voluntad sino porque no tiene el poder de cometer injusticias' y que, con el anillo de Giges, 'el hombre justo no haría nada diferente del injusto'. Si alguien se mantuviera justo aun pudiendo ser injusto, esa tesis se caería. Por eso la afirmación que la contradice es que algunas personas actúan justamente a pesar de poder actuar de manera injusta: es exactamente lo que el autor niega.",
+  "distractores": {
+   "B": "El autor presenta la injusticia como lo natural y más ventajoso, así que esta idea no contradice el texto.",
+   "C": "Es parte de su tesis: 'todo hombre piensa que la injusticia le brinda más ventajas individuales que la justicia'.",
+   "D": "El texto deriva la injusticia del deseo natural y no de la obligación, de modo que la frase le es afín."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-029|p02",
+  "justificacion": "Para afirmar que la injusticia da 'más ventajas individuales' que la justicia hay que suponer que ambas dan ventajas, aunque en distinta medida; si la justicia no aportara ningún beneficio individual, la comparación carecería de sentido. Por eso el supuesto subyacente es que la justicia, al igual que la injusticia, brinda ventajas individuales. El autor añade que la justicia se sigue solo porque 'la fuerza de la ley obliga a seguir el camino del respeto por la igualdad'.",
+  "distractores": {
+   "A": "El texto las compara como desiguales: la injusticia da más ventajas; esta opción las iguala.",
+   "C": "Dice lo contrario del texto: la injusticia no aporta pocas ventajas, aporta más que la justicia.",
+   "D": "Exagera: si la justicia no diera ninguna ventaja, la expresión 'más ventajas' perdería su punto de comparación."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-029|p03",
+  "justificacion": "La tesis es que nadie es justo por voluntad, sino por falta de poder para ser injusto. La razón que la respalda es la del anillo: cuando alguien tiene la libertad de cometer injusticias, 'las comete', porque piensa que le reportan más ventajas individuales. Si basta la ausencia de frenos para obrar mal, la justicia que se observa se explica por la obligación de la ley y no por la voluntad propia. Ese es el argumento que sostiene la tesis principal.",
+  "distractores": {
+   "A": "Repite la tesis como si fuera su razón: la obligación es el hecho que hay que explicar, no el argumento.",
+   "B": "El texto no argumenta con la eficacia de la ley ni del respeto, sino con lo que haría alguien liberado de ella.",
+   "C": "Niega la comparación de ventajas que sostiene el autor: para él la injusticia rinde más que la justicia."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-029|p04",
+  "justificacion": "El primer párrafo arranca con 'Nadie es justo por voluntad sino porque no tiene el poder de cometer injusticias'. Si se concede a las personas el poder de obrar como quieran, el justo 'toma el mismo camino que el injusto', porque toda criatura persigue su interés y es 'la fuerza de la ley' la que lo obliga a respetar la igualdad. Ser justo resulta, entonces, de una imposición externa y no de una convicción moral propia.",
+  "distractores": {
+   "A": "El texto niega la conciencia moral: no hay un deber interno que sostenga la justicia.",
+   "C": "El autor no habla de ilusión: explica la justicia por la coacción de la ley, no por un engaño sobre ella.",
+   "D": "No la presenta como ideal inalcanzable, sino como efecto de no tener el poder de cometer injusticias."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-029|p05",
+  "justificacion": "El relato de Giges funciona como prueba de la tesis: al descubrir que el anillo lo vuelve invisible, Giges seduce a la reina, mata al rey y se apodera del reino. Con ese caso el autor busca convencer a la audiencia de que cualquiera cometerá injusticias si tiene la oportunidad, pues el deseo de ventaja lo empuja a ello; por eso concluye que 'ninguno perseveraría en la justicia' si tuviera un anillo como ese. Lo alcanza mostrando el experimento mental en acción.",
+  "distractores": {
+   "A": "El ejemplo no aconseja ser injusto: describe lo que ocurriría para criticar el poder sin frenos.",
+   "C": "Giges no era un justo hipócrita: era un pastor que nunca antes había tenido ese poder.",
+   "D": "El relato no ilustra la fuerza de voluntad, sino la ausencia de frenos, que es lo que libera al deseo."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-034|p01",
+  "justificacion": "El autor sitúa históricamente el amor como razón del matrimonio: 'la idea de que este deba ser la razón última del enlace es bastante reciente: aparece en el siglo XVIII y se afianza en el XIX, con el movimiento romántico'. Antes, el matrimonio era 'una institución económica y política', y el enamoramiento incluso se tenía por incompatible con él en algunas culturas. El amor es, entonces, una idea vinculada recientemente al matrimonio y a la familia.",
+  "distractores": {
+   "A": "Es lo que 'se tiende a pensar en nuestra sociedad', y el autor lo matiza como una creencia reciente, no como base real.",
+   "B": "La amenaza al respeto y la solidaridad solo se menciona en la China tradicional, y no como tesis del autor.",
+   "D": "Llama irracional al enamoramiento en su contexto histórico, pero no afirma que contradiga el deber ser del matrimonio."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-034|p02",
+  "justificacion": "'Sin embargo' une dos ideas que no se anulan entre sí: primero se aclara que, aunque el matrimonio no se basara en el amor, la gente sí se enamoraba; después se añade que en algunas culturas enamorarse era incompatible con el matrimonio. La segunda idea restringe la primera, pero no la invalida: sigue siendo cierto que las personas se enamoraban. La función del conector es, por tanto, contrastar lo anterior sin llegar a negarlo.",
+  "distractores": {
+   "A": "No abre un tema nuevo: sigue tratando la relación entre el amor y el matrimonio.",
+   "B": "No niega lo anterior: reafirma que el enamoramiento existía, solo que separado del matrimonio.",
+   "C": "No agrega un detalle del mismo tipo: marca un contraste entre dos afirmaciones del mismo asunto."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-034|p03",
+  "justificacion": "En el texto, la dote es lo que la mujer aporta al enlace: 'constituía el mayor ingreso de dinero, bienes o tierras que un hombre iba a recibir en toda su vida'. Es decir, una contribución de patrimonio, dinero, bienes o tierras, que entra a la nueva familia. 'Aporte patrimonial' recoge exactamente esa idea de bienes que se aportan, sin reducirla a ahorros de la esposa ni confundirla con la ceremonia.",
+  "distractores": {
+   "A": "Reduce la dote a ahorros de la mujer, cuando el texto incluye bienes y tierras y no los llama ahorros.",
+   "B": "Desdibuja el origen: la dote la aportaba la mujer o su familia al matrimonio, no 'los familiares' en general.",
+   "D": "Confunde la dote, que son bienes, con la boda o ceremonia matrimonial."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-034|p04",
+  "justificacion": "El tercer párrafo trae el caso de la China tradicional: 'una atracción excesiva entre los esposos era tenida como una amenaza al respeto y solidaridad debida a la familia', el amor solo se aplicaba a relaciones ilícitas y hasta la década de 1920 se inventó un término para el cariño entre cónyuges. Es un ejemplo que muestra que asociar amor y matrimonio no ha sido igual en todos los tiempos ni en todas las culturas.",
+  "distractores": {
+   "A": "No hay paralelo con Occidente en ese párrafo: el caso chino se presenta por separado.",
+   "B": "La amenaza se menciona como creencia de esa cultura, sin demostrar que el enamoramiento lo fuera.",
+   "C": "No sintetiza razones generales: ilustra con un caso particular de una sola cultura."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-034|p05",
+  "justificacion": "El enunciado que respalda la idea es histórico: 'la idea de que este deba ser la razón última del enlace es bastante reciente: aparece en el siglo XVIII y se afianza en el XIX, con el movimiento romántico'. Si la asociación entre amor y matrimonio nace en ese momento, antes no regía; el propio texto agrega que hasta entonces el matrimonio era ante todo una institución económica y política, ajena al enamoramiento.",
+  "distractores": {
+   "A": "Habla de roles masculinos y femeninos en los años 50, no de cuándo el amor pasó a ser base de la familia.",
+   "C": "Repite la creencia actual sobre el empeño de la pareja, sin información histórica que la respalde.",
+   "D": "Invierte la historia: el siglo XIX afianzó el amor romántico como razón del enlace, no el amor como invención."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-034|p06",
+  "justificacion": "El texto define el matrimonio como institución económica y política: 'Para las élites, era una manera excelente de consolidar la riqueza, fusionar recursos y forjar uniones políticas', y añade que 'desde la Edad Media, la dote de boda de la mujer constituía el mayor ingreso de dinero, bienes o tierras que un hombre iba a recibir en toda su vida'. La dote es justamente un aporte de bienes que ilustra ese carácter económico y político de la alianza.",
+  "distractores": {
+   "B": "El dato de los fulbes ilustra la separación entre amor y matrimonio, no su función económica.",
+   "C": "El cambio de los siglos XVIII y XIX ejemplifica una transformación cultural, no el carácter económico del enlace.",
+   "D": "El término chino de 1920 muestra que la idea de cariño conyugal es nueva, no la función económica del matrimonio."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-034|p07",
+  "justificacion": "El texto dice que 'muchas de sus mujeres niegan vehementemente cualquier apego hacia el marido' y que otras aceptan el amor 'pero nunca antes de que el matrimonio haya cumplido su objetivo primordial'. De ahí se sigue que el enlace no exige amor previo: entre los fulbes el amor no es condición necesaria para casarse. Negar el apego no prueba que no exista, solo que no se lo considera requisito ni centro del matrimonio.",
+  "distractores": {
+   "A": "Generaliza de más: 'niegan cualquier apego' no autoriza a concluir que nunca haya amor entre esposos.",
+   "C": "Confunde la desaprobación cultural del apego con un sentimiento de temor de las mujeres.",
+   "D": "El texto no afirma nada sobre la correspondencia o no del amor entre esposos en esa comunidad."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-034|p08",
+  "justificacion": "El texto muestra que el matrimonio cambió con el tiempo y el lugar: fue 'ante todo una institución económica y política' hasta que el amor se volvió su razón, idea que aparece en el siglo XVIII y se afianza en el XIX; además ofrece casos donde el amor se separa del enlace, como la China tradicional o los fulbes. Con esa variedad histórica y cultural se concluye que el matrimonio es una institución que varía según el contexto.",
+  "distractores": {
+   "A": "El 'únicamente' excluye el amor, pero el texto reconoce que hoy se le considera la base del matrimonio.",
+   "B": "El texto presenta el amor como creencia reciente de nuestra sociedad, no como base de todas las culturas.",
+   "D": "Recoge lo que 'se tiende a pensar', no lo que el autor concluye tras el recorrido histórico."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-042|p01",
+  "justificacion": "La conjunción 'a pesar de' marca un contraste entre dos datos del enunciado: los países de ingresos medios tienen solo la mitad de los vehículos existentes en el mundo y, sin embargo, sufren el 80 % de las muertes por accidente de tránsito. Si el número de vehículos fuera la causa, la proporción de muertes debería ser menor; que sea tan alta pone el acento en lo elevado del índice de muertes dadas las condiciones particulares de esos países.",
+  "distractores": {
+   "B": "Invierte los datos: los vehículos son la MITAD del total, no un número alto, y las muertes el 80 %.",
+   "C": "No afirma que exista relación causal entre número de autos y muertes: precisamente contraponía ambas cifras.",
+   "D": "No hay mención a cifras oficiales ni a que el índice real pueda ser superior al reportado."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-042|p02",
+  "justificacion": "La descripción afirma que la infografía muestra 'la frecuencia de los accidentes de tránsito en el mundo y ejemplos relacionados' y datos 'por número de vehículos'. La infografía, en cambio, presenta cifras de mortalidad por accidentes de tránsito, por género, por ingresos, por tipo de vehículo y por región, no el número de accidentes ocurridos ni ejemplos asociados. Por eso es insatisfactoria: expone información que no está presente en la gráfica.",
+  "distractores": {
+   "A": "No omite datos esenciales: su lista recorre las variables de mortalidad que la infografía sí trae.",
+   "B": "El orden no es el criterio evaluado: la descripción recorre los mismos campos que aparecen en la imagen.",
+   "D": "No se le reprocha falta de evidencias, sino añadir contenidos y variables que la infografía no muestra."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-042|p03",
+  "justificacion": "La gráfica de muertes según el tipo de usuario de la vía agrupa a los fallecidos en peatones, ciclistas, motociclistas y una categoría de 'otros' usuarios, que reúne a los ocupantes de automóviles y a los casos no clasificados en los grupos anteriores. Esa última porción es la mayor de la gráfica, superior a cada uno de los grupos tomados por separado. Como la probabilidad de un suceso es proporcional a su porcentaje, lo más probable es que el fallecido se desplazara en ese otro tipo de vehículo.",
+  "distractores": {
+   "A": "Los peatones suman una porción considerable, pero menor que la de la categoría agregada de 'otros'.",
+   "B": "Los motociclistas aportan una porción grande de las muertes, aunque no la mayor de la gráfica.",
+   "C": "Los ciclistas son el grupo con menor participación porcentual, no el más probable."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-042|p04",
+  "justificacion": "El cuadro inferior izquierdo presenta los datos por región: la cantidad relativa de muertes por accidentes de tránsito en cada zona geográfica, es decir, cuántas muertes ocurren en proporción a la población de esa región. Ese tipo de tasa es un indicador de riesgo y permite comparar en qué zonas es mayor la probabilidad de morir en un accidente de tránsito. No informa sobre uso de vehículos, igualdad de cifras absolutas ni estado de las vías.",
+  "distractores": {
+   "A": "La gráfica no mide el uso de vehículos motorizados por país, sino muertes según la región.",
+   "B": "Diferencia las zonas por tasas relativas; no afirma que alguna tenga el mismo número de muertes.",
+   "D": "Nada indica el estado de las vías: la infografía reporta mortalidad, no infraestructura vial."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-042|p05",
+  "justificacion": "Los países de ingresos medios tienen solo la mitad de los vehículos del mundo y sufren el 80 % de las muertes; los de ingresos altos concentran la otra mitad de los vehículos y una fracción pequeña de las muertes. Con un parque automotor semejante, la enorme diferencia en muertes no puede explicarse por la cantidad de vehículos, sino por factores humanos y de gestión: mayor cultura vial, educación y control en esos países.",
+  "distractores": {
+   "A": "Los datos dicen que el número de vehículos es comparable entre ambos grupos; no hay indicio de más vehículos por persona.",
+   "B": "La infografía no informa sobre preferencia por el automóvil particular ni por otras formas de transporte.",
+   "D": "No hay dato alguno sobre multas ni sobre el control diferenciado que se ejerza en cada grupo de países."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-042|p06",
+  "justificacion": "El cuadro afirma que '3 de 4 de los fallecidos en accidentes de tránsito son del sexo masculino' y las figuras que lo acompañan repiten esa proporción con siluetas de hombres y mujeres. Esas figuras no agregan datos ni amplían la explicación: representan visualmente el mismo porcentaje, lo que permite captarlo de inmediato. Su función es ilustrar la información presentada en el texto del cuadro.",
+  "distractores": {
+   "B": "Las figuras no profundizan: no añaden explicaciones sobre causas ni sobre el porqué de la proporción.",
+   "C": "No proporcionan información adicional: la proporción ya está enunciada en el texto del cuadro.",
+   "D": "No ejemplifican casos particulares: presentan la proporción sobre el total de fallecidos."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-042|p07",
+  "justificacion": "La infografía reúne cifras de mortalidad por accidentes de tránsito, por sexo, por nivel de ingresos del país, por tipo de vehículo y por región, y con ellas hace visible la magnitud del problema: tres de cada cuatro fallecidos son hombres y el 80 % de las muertes ocurre en países de ingresos medios. Su propósito es sensibilizar al espectador sobre los riesgos de morir en un accidente de tránsito. No promueve la movilidad alternativa ni una conducción sobria.",
+  "distractores": {
+   "B": "No hay recomendaciones de movilidad: los datos no promueven ninguna forma de transporte sobre otra.",
+   "C": "Los íconos y figuras acompañan datos numéricos; no se apela a testimonios ni a imágenes que conmuevan por sí mismas.",
+   "D": "No se menciona el alcohol ni la velocidad: el foco son las cifras de mortalidad y el riesgo de muerte."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-042|p08",
+  "justificacion": "La infografía clasifica la muerte en accidentes de tránsito por género (3 de cada 4 son hombres), por nivel de ingresos del país (80 % en países de ingresos medios), por región y por tipo de usuario de la vía. Esos datos permiten estimar el riesgo según el perfil de cada persona, información que se adecúa a una campaña que busque promover la adquisición de seguros de vida. No serviría a una protesta ecológica ni a un estudio sobre asesinatos.",
+  "distractores": {
+   "A": "La infografía no trata el impacto ambiental de los vehículos ni convoca a restringir su uso.",
+   "B": "No presenta al transporte público como alternativa de movilidad ni lo compara con el automóvil.",
+   "D": "Los datos son muertes por accidentes de tránsito, no homicidios; no corresponden a un estudio sobre asesinatos."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-022|p01",
+  "justificacion": "Para criticar al gobierno, el autor trae un caso concreto: 'Somos testigos de la actual guerra con México, obra de unos pocos individuos comparativamente, que utilizan como herramienta al gobierno actual; en principio, el pueblo no habría aprobado esta medida'. Ese ejemplo muestra que el gobierno puede ser instrumento de unos pocos contra la voluntad del pueblo y que, igual que el ejército permanente, está sujeto al abuso y la corrupción.",
+  "distractores": {
+   "B": "Las objeciones al ejército permanente se mencionan como argumento análogo, pero no se citan abusos concretos del ejército.",
+   "C": "La tiranía de la mayoría aparece como razonamiento sobre la fuerza física, no como ejemplo de abuso gubernamental.",
+   "D": "La debilidad de las minorías es parte del razonamiento sobre por qué manda la mayoría, no un ejemplo."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-022|p02",
+  "justificacion": "Escamotear significa hacer desaparecer algo con habilidad, sustraerlo o esquivarlo sin que se note. El enunciado dice que los sistemas filosóficos difieren más en su manera de escamotear los problemas que en la manera de resolverlos: es decir, en cómo los ocultan o los eluden. Entre las opciones, la que conserva ese sentido es 'la manera de esquivar los problemas'; ni resolverlos ni burlarse de ellos equivalen a escamotearlos.",
+  "distractores": {
+   "A": "El enunciado no compara la manera de plantearlos, y menos aún la de resolverlos, que es donde dice que menos difieren.",
+   "B": "La manera de resolver los problemas es precisamente el aspecto en que, según el enunciado, menos difieren.",
+   "D": "Burlarse de los problemas es otra cosa: escamotear es hacer desaparecer o esquivar, no ridiculizar."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-024|p01",
+  "justificacion": "La autora confiesa que antes creía 'que no era científico discutir sobre el comportamiento en términos de motivación o propósito'. Ese reparo supone que la ciencia del comportamiento debe excluir toda referencia a intenciones, motivos o fines, y limitarse a causas observables. El prejuicio que cuestiona es, entonces, que las explicaciones científicas de la conducta no deban tener en cuenta la intención; al llamarlo así y reconocer que lo abandonó, lo está rechazando.",
+  "distractores": {
+   "A": "Es una posición distinta de la que la autora defiende: no se trata de atribuir emociones ni personalidad a los animales.",
+   "B": "La etología que descarta lo subjetivo es justamente lo que la autora critica, no el prejuicio que denuncia.",
+   "D": "La variabilidad individual no aparece en el enunciado; el reparo se refiere a motivación y propósito."
+  }
+ },
+ {
+  "id": "sit-icfes-lect-2026-sept-024|p02",
+  "justificacion": "En la historieta, el filósofo afirma que lo que existe se divide en lo que depende de nosotros y lo que no, y precisa que de nosotros dependen el juicio, el deseo y lo que hacemos: 'por eso depende de mí separarme de ti', pues 'mi cuerpo puede seguirte, pero mi mente ya no'. Alejarse de alguien es, entonces, una decisión propia; sostener que 'alejarnos de alguien no depende de nosotros mismos' contradice directamente esa tesis.",
+  "distractores": {
+   "A": "Se queda en el alcance de la división (si abarca todo) y no toca el punto central: que separarse depende de uno mismo.",
+   "C": "Confunde el planteamiento de la historieta: allí el filósofo distingue su mente de su cuerpo, no los iguala.",
+   "D": "Invierte el reparto de la tesis: en la historieta el juicio y el deseo son justamente lo que sí depende de nosotros."
+  }
+ }
+]

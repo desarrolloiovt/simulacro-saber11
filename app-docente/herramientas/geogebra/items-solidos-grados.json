@@ -1,0 +1,3826 @@
+[
+ {
+  "titulo": "Reconocer la esfera",
+  "contexto": "En la feria de ciencias del colegio un grupo de estudiantes presentó varios cuerpos geométricos construidos en cartón; cada uno debe reconocerse por su forma tal como aparece en la figura.",
+  "enunciado": "¿Cuál de los siguientes cuerpos geométricos corresponde a la figura?",
+  "opciones": {
+   "A": "Esfera",
+   "B": "Cilindro",
+   "C": "Cono",
+   "D": "Cubo"
+  },
+  "clave_resp": "A",
+  "justificacion": "La figura es un(a) esfera: su superficie es curva y todos sus puntos están a la misma distancia del centro. Los otros cuerpos tienen caras o superficies distintas, por eso no coinciden con el dibujo.",
+  "distractores": {
+   "B": "Confunde el cuerpo con otro de superficie curva.",
+   "C": "Elige un cuerpo con dos bases en lugar de una.",
+   "D": "Elige un cuerpo de caras planas cuando la figura es curva."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "esf=Sphere((0,0,0),3)"
+  ],
+  "etiquetas": [],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g5-01",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "1"
+ },
+ {
+  "titulo": "Reconocer el cilindro",
+  "contexto": "En la feria de ciencias del colegio un grupo de estudiantes presentó varios cuerpos geométricos construidos en cartón; cada uno debe reconocerse por su forma tal como aparece en la figura.",
+  "enunciado": "¿Cuál de los siguientes cuerpos geométricos corresponde a la figura?",
+  "opciones": {
+   "B": "Cilindro",
+   "A": "Esfera",
+   "C": "Cono",
+   "D": "Cubo"
+  },
+  "clave_resp": "B",
+  "justificacion": "La figura es un(a) cilindro: tiene dos bases circulares iguales y una superficie lateral curva. Los otros cuerpos tienen caras o superficies distintas, por eso no coinciden con el dibujo.",
+  "distractores": {
+   "A": "Confunde el cuerpo con otro de superficie curva.",
+   "C": "Elige un cuerpo con dos bases en lugar de una.",
+   "D": "Elige un cuerpo de caras planas cuando la figura es curva."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),2)",
+   "cil=Cylinder(base,5)"
+  ],
+  "etiquetas": [],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g5-02",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "1"
+ },
+ {
+  "titulo": "Reconocer el cono",
+  "contexto": "En la feria de ciencias del colegio un grupo de estudiantes presentó varios cuerpos geométricos construidos en cartón; cada uno debe reconocerse por su forma tal como aparece en la figura.",
+  "enunciado": "¿Cuál de los siguientes cuerpos geométricos corresponde a la figura?",
+  "opciones": {
+   "C": "Cono",
+   "A": "Esfera",
+   "B": "Cilindro",
+   "D": "Cubo"
+  },
+  "clave_resp": "C",
+  "justificacion": "La figura es un(a) cono: tiene una sola base circular y termina en punta. Los otros cuerpos tienen caras o superficies distintas, por eso no coinciden con el dibujo.",
+  "distractores": {
+   "A": "Confunde el cuerpo con otro de superficie curva.",
+   "B": "Elige un cuerpo con dos bases en lugar de una.",
+   "D": "Elige un cuerpo de caras planas cuando la figura es curva."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),2.5)",
+   "cono=Cone(base,5)"
+  ],
+  "etiquetas": [],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g5-03",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "1"
+ },
+ {
+  "titulo": "Reconocer el cubo",
+  "contexto": "En la feria de ciencias del colegio un grupo de estudiantes presentó varios cuerpos geométricos construidos en cartón; cada uno debe reconocerse por su forma tal como aparece en la figura.",
+  "enunciado": "¿Cuál de los siguientes cuerpos geométricos corresponde a la figura?",
+  "opciones": {
+   "D": "Cubo",
+   "A": "Esfera",
+   "B": "Cilindro",
+   "C": "Cono"
+  },
+  "clave_resp": "D",
+  "justificacion": "La figura es un(a) cubo: tiene seis caras cuadradas iguales. Los otros cuerpos tienen caras o superficies distintas, por eso no coinciden con el dibujo.",
+  "distractores": {
+   "A": "Confunde el cuerpo con otro de superficie curva.",
+   "B": "Elige un cuerpo con dos bases en lugar de una.",
+   "C": "Elige un cuerpo de caras planas cuando la figura es curva."
+  },
+  "competencia": "interpretacion",
+  "evidencia": "1.1",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "A=(0,0,0)",
+   "B=(4,0,0)",
+   "cubo=Cube(A,B)"
+  ],
+  "etiquetas": [],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g5-04",
+  "grado": 5,
+  "dificultad": "baja",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "1"
+ },
+ {
+  "titulo": "Volumen de un cubo pequeño",
+  "contexto": "En una feria matemática se construyó un dado gigante con la forma de la figura; las medidas en centímetros se usarán para forrar sus caras con papel.",
+  "enunciado": "¿Cuál es el volumen del cubo de la figura?",
+  "opciones": {
+   "A": "27 cm³",
+   "B": "9 cm³",
+   "C": "54 cm³",
+   "D": "36 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El volumen de un cubo es lado al cubo: 3 × 3 × 3 = 27 cm³.",
+  "distractores": {
+   "B": "Calcula el área de una cara y la presenta como volumen.",
+   "C": "Calcula el área total de las seis caras.",
+   "D": "Multiplica solo cuatro caras del cubo."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 3 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g5-05",
+  "grado": 5,
+  "dificultad": "media",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una caja cúbica",
+  "contexto": "En una empresa de mensajería se empacan objetos en cajas cuya forma aparece en la figura; las medidas están en centímetros y sirven para calcular el espacio disponible.",
+  "enunciado": "¿Cuál es el volumen del cubo de la figura?",
+  "opciones": {
+   "B": "64 cm³",
+   "A": "16 cm³",
+   "C": "96 cm³",
+   "D": "65 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El volumen de un cubo es lado al cubo: 4 × 4 × 4 = 64 cm³.",
+  "distractores": {
+   "A": "Calcula el área de una cara y la presenta como volumen.",
+   "C": "Calcula el área total de las seis caras.",
+   "D": "Multiplica solo cuatro caras del cubo."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 4 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g5-06",
+  "grado": 5,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área total de un cubo",
+  "contexto": "En una empresa de mensajería se empacan objetos en cajas cuya forma aparece en la figura; las medidas están en centímetros y sirven para calcular el espacio disponible.",
+  "enunciado": "¿Cuál es el área total del cubo de la figura?",
+  "opciones": {
+   "C": "150 cm²",
+   "A": "125 cm²",
+   "B": "25 cm²",
+   "D": "100 cm²"
+  },
+  "clave_resp": "C",
+  "justificacion": "El cubo tiene 6 caras iguales de 5 × 5 = 25 cm², así que el área total es 6 × 25 = 150 cm².",
+  "distractores": {
+   "A": "Confunde el volumen con el área.",
+   "B": "Calcula una sola cara y no la multiplica por seis.",
+   "D": "Cuenta solo las cuatro caras laterales."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 5 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g5-07",
+  "grado": 5,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un prisma pequeño",
+  "contexto": "En la construcción de un muro se usan ladrillos con la forma de la figura. El maestro anotó el largo, el ancho y la altura en centímetros para cotizar el material.",
+  "enunciado": "¿Cuál es el volumen del prisma rectangular de la figura?",
+  "opciones": {
+   "D": "24 cm³",
+   "A": "12 cm³",
+   "B": "52 cm³",
+   "C": "9 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "El área de la base es 4 × 3 = 12 cm²; al multiplicar por la altura 2 cm el volumen es 24 cm³.",
+  "distractores": {
+   "A": "Calcula el área de la base y no la multiplica por la altura.",
+   "B": "Suma las áreas de las caras en lugar del volumen.",
+   "C": "Suma las tres medidas como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,4.5,0))",
+   "a3=Segment((6,4.5,0),(0,4.5,0))",
+   "a4=Segment((0,4.5,0),(0,0,0))",
+   "b1=Segment((0,0,3),(6,0,3))",
+   "b2=Segment((6,0,3),(6,4.5,3))",
+   "b3=Segment((6,4.5,3),(0,4.5,3))",
+   "b4=Segment((0,4.5,3),(0,0,3))",
+   "v1=Segment((0,0,0),(0,0,3))",
+   "v2=Segment((6,0,0),(6,0,3))",
+   "v3=Segment((6,4.5,0),(6,4.5,3))",
+   "v4=Segment((0,4.5,0),(0,4.5,3))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "4 cm"
+   ],
+   [
+    "a2",
+    "3 cm"
+   ],
+   [
+    "v2",
+    "alto = 2 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g5-08",
+  "grado": 5,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un molde",
+  "contexto": "En una obra de construcción se necesita calcular cuánta arena cabe en un molde con la forma que muestra la figura; las medidas están en centímetros y las tomó el maestro de obra.",
+  "enunciado": "¿Cuál es el volumen del prisma rectangular de la figura?",
+  "opciones": {
+   "A": "30 cm³",
+   "B": "10 cm³",
+   "C": "62 cm³",
+   "D": "31 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área de la base es 5 × 2 = 10 cm²; al multiplicar por la altura 3 cm el volumen es 30 cm³.",
+  "distractores": {
+   "B": "Calcula el área de la base y no la multiplica por la altura.",
+   "C": "Suma las áreas de las caras en lugar del volumen.",
+   "D": "Suma las tres medidas como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,2.4,0))",
+   "a3=Segment((6,2.4,0),(0,2.4,0))",
+   "a4=Segment((0,2.4,0),(0,0,0))",
+   "b1=Segment((0,0,3.6),(6,0,3.6))",
+   "b2=Segment((6,0,3.6),(6,2.4,3.6))",
+   "b3=Segment((6,2.4,3.6),(0,2.4,3.6))",
+   "b4=Segment((0,2.4,3.6),(0,0,3.6))",
+   "v1=Segment((0,0,0),(0,0,3.6))",
+   "v2=Segment((6,0,0),(6,0,3.6))",
+   "v3=Segment((6,2.4,0),(6,2.4,3.6))",
+   "v4=Segment((0,2.4,0),(0,2.4,3.6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "5 cm"
+   ],
+   [
+    "a2",
+    "2 cm"
+   ],
+   [
+    "v2",
+    "alto = 3 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g5-09",
+  "grado": 5,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Capacidad de un cubo en litros",
+  "contexto": "En la cocina del restaurante se compró un envase para aceite con la forma de la figura. La figura muestra las medidas en centímetros para calcular cuánto aceite contiene.",
+  "enunciado": "Si el recipiente cúbico de la figura se llena de agua, ¿cuántos litros caben? (1 L = 1000 cm³)",
+  "opciones": {
+   "B": "1 L",
+   "A": "0,6 L",
+   "C": "1000 L",
+   "D": "10 L"
+  },
+  "clave_resp": "B",
+  "justificacion": "El volumen es 1000 cm³. Como 1000 cm³ equivalen a 1 L, caben 1000 ÷ 1000 = 1 L.",
+  "distractores": {
+   "A": "Divide el área total entre 1000.",
+   "C": "No convierte de cm³ a litros.",
+   "D": "Divide entre 100 en lugar de 1000."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 10 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g5-10",
+  "grado": 5,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un cubo",
+  "contexto": "En una feria matemática se construyó un dado gigante con la forma de la figura; las medidas en centímetros se usarán para forrar sus caras con papel.",
+  "enunciado": "¿Cuál es el volumen del cubo de la figura?",
+  "opciones": {
+   "C": "216 cm³",
+   "A": "36 cm³",
+   "B": "217 cm³",
+   "D": "144 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "El volumen de un cubo es lado al cubo: 6 × 6 × 6 = 216 cm³.",
+  "distractores": {
+   "A": "Calcula el área de una cara y la presenta como volumen.",
+   "B": "Calcula el área total de las seis caras.",
+   "D": "Multiplica solo cuatro caras del cubo."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 6 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g6-01",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área total del cubo",
+  "contexto": "En una feria matemática se construyó un dado gigante con la forma de la figura; las medidas en centímetros se usarán para forrar sus caras con papel.",
+  "enunciado": "¿Cuál es el área total del cubo de la figura?",
+  "opciones": {
+   "D": "96 cm²",
+   "A": "64 cm²",
+   "B": "16 cm²",
+   "C": "97 cm²"
+  },
+  "clave_resp": "D",
+  "justificacion": "El cubo tiene 6 caras iguales de 4 × 4 = 16 cm², así que el área total es 6 × 16 = 96 cm².",
+  "distractores": {
+   "A": "Confunde el volumen con el área.",
+   "B": "Calcula una sola cara y no la multiplica por seis.",
+   "C": "Cuenta solo las cuatro caras laterales."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 4 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g6-02",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "matematico_cientifico",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una caja",
+  "contexto": "En una empresa de mensajería se empacan objetos en cajas cuya forma aparece en la figura; las medidas están en centímetros y sirven para calcular el espacio disponible.",
+  "enunciado": "¿Cuál es el volumen del prisma rectangular de la figura?",
+  "opciones": {
+   "A": "120 cm³",
+   "B": "24 cm³",
+   "C": "148 cm³",
+   "D": "15 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área de la base es 6 × 4 = 24 cm²; al multiplicar por la altura 5 cm el volumen es 120 cm³.",
+  "distractores": {
+   "B": "Calcula el área de la base y no la multiplica por la altura.",
+   "C": "Suma las áreas de las caras en lugar del volumen.",
+   "D": "Suma las tres medidas como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,4,0))",
+   "a3=Segment((6,4,0),(0,4,0))",
+   "a4=Segment((0,4,0),(0,0,0))",
+   "b1=Segment((0,0,5),(6,0,5))",
+   "b2=Segment((6,0,5),(6,4,5))",
+   "b3=Segment((6,4,5),(0,4,5))",
+   "b4=Segment((0,4,5),(0,0,5))",
+   "v1=Segment((0,0,0),(0,0,5))",
+   "v2=Segment((6,0,0),(6,0,5))",
+   "v3=Segment((6,4,0),(6,4,5))",
+   "v4=Segment((0,4,0),(0,4,5))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "6 cm"
+   ],
+   [
+    "a2",
+    "4 cm"
+   ],
+   [
+    "v2",
+    "alto = 5 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g6-03",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un ladrillo grande",
+  "contexto": "En la construcción de un muro se usan ladrillos con la forma de la figura. El maestro anotó el largo, el ancho y la altura en centímetros para cotizar el material.",
+  "enunciado": "¿Cuál es el volumen del prisma rectangular de la figura?",
+  "opciones": {
+   "B": "160 cm³",
+   "A": "40 cm³",
+   "C": "184 cm³",
+   "D": "17 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área de la base es 8 × 5 = 40 cm²; al multiplicar por la altura 4 cm el volumen es 160 cm³.",
+  "distractores": {
+   "A": "Calcula el área de la base y no la multiplica por la altura.",
+   "C": "Suma las áreas de las caras en lugar del volumen.",
+   "D": "Suma las tres medidas como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,3.75,0))",
+   "a3=Segment((6,3.75,0),(0,3.75,0))",
+   "a4=Segment((0,3.75,0),(0,0,0))",
+   "b1=Segment((0,0,3),(6,0,3))",
+   "b2=Segment((6,0,3),(6,3.75,3))",
+   "b3=Segment((6,3.75,3),(0,3.75,3))",
+   "b4=Segment((0,3.75,3),(0,0,3))",
+   "v1=Segment((0,0,0),(0,0,3))",
+   "v2=Segment((6,0,0),(6,0,3))",
+   "v3=Segment((6,3.75,0),(6,3.75,3))",
+   "v4=Segment((0,3.75,0),(0,3.75,3))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "8 cm"
+   ],
+   [
+    "a2",
+    "5 cm"
+   ],
+   [
+    "v2",
+    "alto = 4 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g6-04",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Capacidad de un recipiente",
+  "contexto": "En una vivienda rural del municipio se recoge agua de lluvia en un recipiente. La figura muestra sus medidas en centímetros, tomadas por la familia para saber cuánta agua puede almacenar.",
+  "enunciado": "Si el recipiente de la figura se llena, ¿cuántos litros caben? (1 L = 1000 cm³)",
+  "opciones": {
+   "C": "1 L",
+   "A": "1000 L",
+   "B": "100 L",
+   "D": "10 L"
+  },
+  "clave_resp": "C",
+  "justificacion": "El volumen es 10 × 10 × 10 = 1000 cm³, que equivale a 1 L.",
+  "distractores": {
+   "A": "No convierte de cm³ a litros.",
+   "B": "Usa el área de la base como capacidad.",
+   "D": "Divide entre 100 en lugar de 1000."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "10 cm"
+   ],
+   [
+    "a2",
+    "10 cm"
+   ],
+   [
+    "v2",
+    "alto = 10 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g6-05",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un vaso cilíndrico",
+  "contexto": "En la cafetería del colegio se venden bebidas en un vaso con la forma de la figura. La figura muestra las medidas en centímetros para calcular cuánta bebida cabe.",
+  "enunciado": "¿Cuál es el volumen del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "D": "75,36 cm³",
+   "A": "37,68 cm³",
+   "B": "12,56 cm³",
+   "C": "76,36 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "El volumen del cilindro es π r² h = 3,14 × 4 × 6 = 75,36 cm³.",
+  "distractores": {
+   "A": "Olvida elevar el radio al cuadrado.",
+   "B": "Calcula el área de la base y no la multiplica por la altura.",
+   "C": "Calcula el área lateral en lugar del volumen."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),2)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(2,0,0))",
+   "sAltura=Segment((2,0,0),(2,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 2 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 6 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g6-06",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un envase cilíndrico",
+  "contexto": "En la tienda del barrio se vende leche en un envase cuya forma aparece en la figura. El tendero anotó las medidas en centímetros para calcular cuánto producto contiene cada envase.",
+  "enunciado": "¿Cuál es el volumen del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "141,3 cm³",
+   "B": "47,1 cm³",
+   "C": "28,26 cm³",
+   "D": "94,2 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El volumen del cilindro es π r² h = 3,14 × 9 × 5 = 141,3 cm³.",
+  "distractores": {
+   "B": "Olvida elevar el radio al cuadrado.",
+   "C": "Calcula el área de la base y no la multiplica por la altura.",
+   "D": "Calcula el área lateral en lugar del volumen."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cil=Cylinder(base,5)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((3,0,0),(3,0,5))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 3 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 5 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g6-07",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Superficie de un cubo",
+  "contexto": "En una empresa de mensajería se empacan objetos en cajas cuya forma aparece en la figura; las medidas están en centímetros y sirven para calcular el espacio disponible.",
+  "enunciado": "¿Cuál es el área total del cubo de la figura?",
+  "opciones": {
+   "B": "294 cm²",
+   "A": "343 cm²",
+   "C": "49 cm²",
+   "D": "196 cm²"
+  },
+  "clave_resp": "B",
+  "justificacion": "El cubo tiene 6 caras iguales de 7 × 7 = 49 cm², así que el área total es 6 × 49 = 294 cm².",
+  "distractores": {
+   "A": "Confunde el volumen con el área.",
+   "C": "Calcula una sola cara y no la multiplica por seis.",
+   "D": "Cuenta solo las cuatro caras laterales."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 7 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g6-08",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un molde cuadrado",
+  "contexto": "En una obra de construcción se necesita calcular cuánta arena cabe en un molde con la forma que muestra la figura; las medidas están en centímetros y las tomó el maestro de obra.",
+  "enunciado": "¿Cuál es el volumen del prisma rectangular de la figura?",
+  "opciones": {
+   "C": "200 cm³",
+   "A": "25 cm³",
+   "B": "210 cm³",
+   "D": "18 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área de la base es 5 × 5 = 25 cm²; al multiplicar por la altura 8 cm el volumen es 200 cm³.",
+  "distractores": {
+   "A": "Calcula el área de la base y no la multiplica por la altura.",
+   "B": "Suma las áreas de las caras en lugar del volumen.",
+   "D": "Suma las tres medidas como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(3.75,0,0))",
+   "a2=Segment((3.75,0,0),(3.75,3.75,0))",
+   "a3=Segment((3.75,3.75,0),(0,3.75,0))",
+   "a4=Segment((0,3.75,0),(0,0,0))",
+   "b1=Segment((0,0,6),(3.75,0,6))",
+   "b2=Segment((3.75,0,6),(3.75,3.75,6))",
+   "b3=Segment((3.75,3.75,6),(0,3.75,6))",
+   "b4=Segment((0,3.75,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((3.75,0,0),(3.75,0,6))",
+   "v3=Segment((3.75,3.75,0),(3.75,3.75,6))",
+   "v4=Segment((0,3.75,0),(0,3.75,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "5 cm"
+   ],
+   [
+    "a2",
+    "5 cm"
+   ],
+   [
+    "v2",
+    "alto = 8 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g6-09",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Capacidad de un depósito cúbico",
+  "contexto": "En una finca del departamento se instaló un tanque para almacenar agua, con la forma y las medidas en centímetros que aparecen en la figura. El administrador quiere saber cuánta agua cabe.",
+  "enunciado": "Si el recipiente cúbico de la figura se llena de agua, ¿cuántos litros caben? (1 L = 1000 cm³)",
+  "opciones": {
+   "D": "8 L",
+   "A": "2,4 L",
+   "B": "8000 L",
+   "C": "80 L"
+  },
+  "clave_resp": "D",
+  "justificacion": "El volumen es 8000 cm³. Como 1000 cm³ equivalen a 1 L, caben 8000 ÷ 1000 = 8 L.",
+  "distractores": {
+   "A": "Divide el área total entre 1000.",
+   "B": "No convierte de cm³ a litros.",
+   "C": "Divide entre 100 en lugar de 1000."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 20 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g6-10",
+  "grado": 6,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un prisma",
+  "contexto": "En una empresa de mensajería se empacan objetos en cajas cuya forma aparece en la figura; las medidas están en centímetros y sirven para calcular el espacio disponible.",
+  "enunciado": "¿Cuál es el volumen del prisma rectangular de la figura?",
+  "opciones": {
+   "A": "240 cm³",
+   "B": "30 cm³",
+   "C": "236 cm³",
+   "D": "19 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área de la base es 6 × 5 = 30 cm²; al multiplicar por la altura 8 cm el volumen es 240 cm³.",
+  "distractores": {
+   "B": "Calcula el área de la base y no la multiplica por la altura.",
+   "C": "Suma las áreas de las caras en lugar del volumen.",
+   "D": "Suma las tres medidas como si fuera un perímetro."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(4.5,0,0))",
+   "a2=Segment((4.5,0,0),(4.5,3.75,0))",
+   "a3=Segment((4.5,3.75,0),(0,3.75,0))",
+   "a4=Segment((0,3.75,0),(0,0,0))",
+   "b1=Segment((0,0,6),(4.5,0,6))",
+   "b2=Segment((4.5,0,6),(4.5,3.75,6))",
+   "b3=Segment((4.5,3.75,6),(0,3.75,6))",
+   "b4=Segment((0,3.75,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((4.5,0,0),(4.5,0,6))",
+   "v3=Segment((4.5,3.75,0),(4.5,3.75,6))",
+   "v4=Segment((0,3.75,0),(0,3.75,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "6 cm"
+   ],
+   [
+    "a2",
+    "5 cm"
+   ],
+   [
+    "v2",
+    "alto = 8 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g7-01",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un tanque cilíndrico",
+  "contexto": "En una finca del departamento se instaló un tanque para almacenar agua, con la forma y las medidas en centímetros que aparecen en la figura. El administrador quiere saber cuánta agua cabe.",
+  "enunciado": "¿Cuál es el volumen del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "B": "197,82 cm³",
+   "A": "65,94 cm³",
+   "C": "28,26 cm³",
+   "D": "131,88 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El volumen del cilindro es π r² h = 3,14 × 9 × 7 = 197,82 cm³.",
+  "distractores": {
+   "A": "Olvida elevar el radio al cuadrado.",
+   "C": "Calcula el área de la base y no la multiplica por la altura.",
+   "D": "Calcula el área lateral en lugar del volumen."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),2.5714)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(2.5714,0,0))",
+   "sAltura=Segment((2.5714,0,0),(2.5714,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 3 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 7 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g7-02",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un envase cilíndrico",
+  "contexto": "En la tienda del barrio se vende leche en un envase cuya forma aparece en la figura. El tendero anotó las medidas en centímetros para calcular cuánto producto contiene cada envase.",
+  "enunciado": "¿Cuál es el volumen del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "C": "301,44 cm³",
+   "A": "75,36 cm³",
+   "B": "50,24 cm³",
+   "D": "150,72 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "El volumen del cilindro es π r² h = 3,14 × 16 × 6 = 301,44 cm³.",
+  "distractores": {
+   "A": "Olvida elevar el radio al cuadrado.",
+   "B": "Calcula el área de la base y no la multiplica por la altura.",
+   "D": "Calcula el área lateral en lugar del volumen."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cil=Cylinder(base,4.5)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((3,0,0),(3,0,4.5))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 4 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 6 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g7-03",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un vaso alto",
+  "contexto": "En la cafetería del colegio se venden bebidas en un vaso con la forma de la figura. La figura muestra las medidas en centímetros para calcular cuánta bebida cabe.",
+  "enunciado": "¿Cuál es el volumen del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "D": "100,48 cm³",
+   "A": "50,24 cm³",
+   "B": "12,56 cm³",
+   "C": "101,48 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "El volumen del cilindro es π r² h = 3,14 × 4 × 8 = 100,48 cm³.",
+  "distractores": {
+   "A": "Olvida elevar el radio al cuadrado.",
+   "B": "Calcula el área de la base y no la multiplica por la altura.",
+   "C": "Calcula el área lateral en lugar del volumen."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),1.5)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(1.5,0,0))",
+   "sAltura=Segment((1.5,0,0),(1.5,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 2 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 8 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g7-04",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área lateral de un cilindro",
+  "contexto": "En una finca del departamento se instaló un tanque para almacenar agua, con la forma y las medidas en centímetros que aparecen en la figura. El administrador quiere saber cuánta agua cabe.",
+  "enunciado": "¿Cuál es el área lateral del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "113,04 cm²",
+   "B": "56,52 cm²",
+   "C": "169,56 cm²",
+   "D": "28,26 cm²"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área lateral es 2 π r h = 2 × 3,14 × 3 × 6 = 113,04 cm².",
+  "distractores": {
+   "B": "Omite el factor 2 de la fórmula.",
+   "C": "Calcula el volumen del cilindro.",
+   "D": "Calcula solo el área de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((3,0,0),(3,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 3 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 6 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g7-05",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un prisma triangular",
+  "contexto": "En el polideportivo se construyó una rampa de concreto con la forma de la figura. Las medidas en centímetros aparecen rotuladas y sirven para calcular el concreto utilizado.",
+  "enunciado": "¿Cuál es el volumen del prisma triangular de la figura?",
+  "opciones": {
+   "B": "120 cm³",
+   "A": "240 cm³",
+   "C": "12 cm³",
+   "D": "60 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El triángulo de la base mide 6 × 4 ÷ 2 = 12 cm²; por el largo de 10 cm el volumen es 120 cm³.",
+  "distractores": {
+   "A": "Multiplica base, altura y largo sin dividir entre dos.",
+   "C": "Se queda en el área del triángulo de la base.",
+   "D": "Multiplica base por largo y olvida la altura del triángulo."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(3.6,0,0))",
+   "a2=Segment((3.6,0,0),(0,2.4,0))",
+   "a3=Segment((0,2.4,0),(0,0,0))",
+   "b1=Segment((0,0,6),(3.6,0,6))",
+   "b2=Segment((3.6,0,6),(0,2.4,6))",
+   "b3=Segment((0,2.4,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((3.6,0,0),(3.6,0,6))",
+   "v3=Segment((0,2.4,0),(0,2.4,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "base = 6 cm"
+   ],
+   [
+    "a3",
+    "altura = 4 cm"
+   ],
+   [
+    "v1",
+    "largo = 10 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g7-06",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una rampa de concreto",
+  "contexto": "En el polideportivo se construyó una rampa de concreto con la forma de la figura. Las medidas en centímetros aparecen rotuladas y sirven para calcular el concreto utilizado.",
+  "enunciado": "¿Cuál es el volumen del prisma triangular de la figura?",
+  "opciones": {
+   "C": "120 cm³",
+   "A": "240 cm³",
+   "B": "20 cm³",
+   "D": "48 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "El triángulo de la base mide 8 × 5 ÷ 2 = 20 cm²; por el largo de 6 cm el volumen es 120 cm³.",
+  "distractores": {
+   "A": "Multiplica base, altura y largo sin dividir entre dos.",
+   "B": "Se queda en el área del triángulo de la base.",
+   "D": "Multiplica base por largo y olvida la altura del triángulo."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(0,3.75,0))",
+   "a3=Segment((0,3.75,0),(0,0,0))",
+   "b1=Segment((0,0,4.5),(6,0,4.5))",
+   "b2=Segment((6,0,4.5),(0,3.75,4.5))",
+   "b3=Segment((0,3.75,4.5),(0,0,4.5))",
+   "v1=Segment((0,0,0),(0,0,4.5))",
+   "v2=Segment((6,0,0),(6,0,4.5))",
+   "v3=Segment((0,3.75,0),(0,3.75,4.5))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "base = 8 cm"
+   ],
+   [
+    "a3",
+    "altura = 5 cm"
+   ],
+   [
+    "v1",
+    "largo = 6 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g7-07",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un cono de helado",
+  "contexto": "En la tienda escolar se venden conos de helado y la vendedora quiere saber cuánto producto cabe en cada uno. En la figura aparecen el radio y la altura en centímetros.",
+  "enunciado": "¿Cuál es el volumen del cono de la figura? (usa π = 3,14)",
+  "opciones": {
+   "D": "47,1 cm³",
+   "A": "141,3 cm³",
+   "B": "15,7 cm³",
+   "C": "28,26 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "El cono es un tercio del cilindro con la misma base y altura: π r² h ÷ 3 = 3,14 × 9 × 5 ÷ 3 = 47,1 cm³.",
+  "distractores": {
+   "A": "Calcula el cilindro completo y olvida dividir entre tres.",
+   "B": "Omite el cuadrado del radio.",
+   "C": "Calcula el área del círculo de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cono=Cone(base,5)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((0,0,0),(0,0,5))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 3 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 5 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g7-08",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Capacidad de un recipiente rectangular",
+  "contexto": "En una vivienda rural del municipio se recoge agua de lluvia en un recipiente. La figura muestra sus medidas en centímetros, tomadas por la familia para saber cuánta agua puede almacenar.",
+  "enunciado": "Si el recipiente de la figura se llena, ¿cuántos litros caben? (1 L = 1000 cm³)",
+  "opciones": {
+   "A": "0,4 L",
+   "B": "400 L",
+   "C": "80 L",
+   "D": "4 L"
+  },
+  "clave_resp": "A",
+  "justificacion": "El volumen es 10 × 8 × 5 = 400 cm³, que equivale a 0,4 L.",
+  "distractores": {
+   "B": "No convierte de cm³ a litros.",
+   "C": "Usa el área de la base como capacidad.",
+   "D": "Divide entre 100 en lugar de 1000."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,4.8,0))",
+   "a3=Segment((6,4.8,0),(0,4.8,0))",
+   "a4=Segment((0,4.8,0),(0,0,0))",
+   "b1=Segment((0,0,3),(6,0,3))",
+   "b2=Segment((6,0,3),(6,4.8,3))",
+   "b3=Segment((6,4.8,3),(0,4.8,3))",
+   "b4=Segment((0,4.8,3),(0,0,3))",
+   "v1=Segment((0,0,0),(0,0,3))",
+   "v2=Segment((6,0,0),(6,0,3))",
+   "v3=Segment((6,4.8,0),(6,4.8,3))",
+   "v4=Segment((0,4.8,0),(0,4.8,3))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "10 cm"
+   ],
+   [
+    "a2",
+    "8 cm"
+   ],
+   [
+    "v2",
+    "alto = 5 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g7-09",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Capacidad en litros de un cubo",
+  "contexto": "En la cocina del restaurante se compró un envase para aceite con la forma de la figura. La figura muestra las medidas en centímetros para calcular cuánto aceite contiene.",
+  "enunciado": "Si el recipiente cúbico de la figura se llena de agua, ¿cuántos litros caben? (1 L = 1000 cm³)",
+  "opciones": {
+   "B": "3,38 L",
+   "A": "1,35 L",
+   "C": "3375 L",
+   "D": "33,75 L"
+  },
+  "clave_resp": "B",
+  "justificacion": "El volumen es 3375 cm³. Como 1000 cm³ equivalen a 1 L, caben 3375 ÷ 1000 = 3,38 L.",
+  "distractores": {
+   "A": "Divide el área total entre 1000.",
+   "C": "No convierte de cm³ a litros.",
+   "D": "Divide entre 100 en lugar de 1000."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 15 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g7-10",
+  "grado": 7,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un tanque grande",
+  "contexto": "En una finca del departamento se instaló un tanque para almacenar agua, con la forma y las medidas en centímetros que aparecen en la figura. El administrador quiere saber cuánta agua cabe.",
+  "enunciado": "¿Cuál es el volumen del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "C": "502,4 cm³",
+   "A": "125,6 cm³",
+   "B": "50,24 cm³",
+   "D": "251,2 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "El volumen del cilindro es π r² h = 3,14 × 16 × 10 = 502,4 cm³.",
+  "distractores": {
+   "A": "Olvida elevar el radio al cuadrado.",
+   "B": "Calcula el área de la base y no la multiplica por la altura.",
+   "D": "Calcula el área lateral en lugar del volumen."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),2.4)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(2.4,0,0))",
+   "sAltura=Segment((2.4,0,0),(2.4,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 4 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 10 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g8-01",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un depósito cilíndrico",
+  "contexto": "En una vivienda rural del municipio se recoge agua de lluvia en un recipiente. La figura muestra sus medidas en centímetros, tomadas por la familia para saber cuánta agua puede almacenar.",
+  "enunciado": "¿Cuál es el volumen del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "D": "628 cm³",
+   "A": "125,6 cm³",
+   "B": "78,5 cm³",
+   "C": "251,2 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "El volumen del cilindro es π r² h = 3,14 × 25 × 8 = 628 cm³.",
+  "distractores": {
+   "A": "Olvida elevar el radio al cuadrado.",
+   "B": "Calcula el área de la base y no la multiplica por la altura.",
+   "C": "Calcula el área lateral en lugar del volumen."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cil=Cylinder(base,4.8)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((3,0,0),(3,0,4.8))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 5 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 8 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g8-02",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área lateral de un envase",
+  "contexto": "En la tienda del barrio se vende leche en un envase cuya forma aparece en la figura. El tendero anotó las medidas en centímetros para calcular cuánto producto contiene cada envase.",
+  "enunciado": "¿Cuál es el área lateral del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "226,08 cm²",
+   "B": "113,04 cm²",
+   "C": "452,16 cm²",
+   "D": "50,24 cm²"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área lateral es 2 π r h = 2 × 3,14 × 4 × 9 = 226,08 cm².",
+  "distractores": {
+   "B": "Omite el factor 2 de la fórmula.",
+   "C": "Calcula el volumen del cilindro.",
+   "D": "Calcula solo el área de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),2.6667)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(2.6667,0,0))",
+   "sAltura=Segment((2.6667,0,0),(2.6667,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 4 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 9 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g8-03",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un prisma triangular",
+  "contexto": "En el polideportivo se construyó una rampa de concreto con la forma de la figura. Las medidas en centímetros aparecen rotuladas y sirven para calcular el concreto utilizado.",
+  "enunciado": "¿Cuál es el volumen del prisma triangular de la figura?",
+  "opciones": {
+   "B": "360 cm³",
+   "A": "720 cm³",
+   "C": "30 cm³",
+   "D": "120 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El triángulo de la base mide 10 × 6 ÷ 2 = 30 cm²; por el largo de 12 cm el volumen es 360 cm³.",
+  "distractores": {
+   "A": "Multiplica base, altura y largo sin dividir entre dos.",
+   "C": "Se queda en el área del triángulo de la base.",
+   "D": "Multiplica base por largo y olvida la altura del triángulo."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(5,0,0))",
+   "a2=Segment((5,0,0),(0,3,0))",
+   "a3=Segment((0,3,0),(0,0,0))",
+   "b1=Segment((0,0,6),(5,0,6))",
+   "b2=Segment((5,0,6),(0,3,6))",
+   "b3=Segment((0,3,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((5,0,0),(5,0,6))",
+   "v3=Segment((0,3,0),(0,3,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "base = 10 cm"
+   ],
+   [
+    "a3",
+    "altura = 6 cm"
+   ],
+   [
+    "v1",
+    "largo = 12 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g8-04",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un prisma triangular de concreto",
+  "contexto": "En la construcción de un muro se usan ladrillos con la forma de la figura. El maestro anotó el largo, el ancho y la altura en centímetros para cotizar el material.",
+  "enunciado": "¿Cuál es el volumen del prisma triangular de la figura?",
+  "opciones": {
+   "C": "240 cm³",
+   "A": "480 cm³",
+   "B": "24 cm³",
+   "D": "80 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "El triángulo de la base mide 8 × 6 ÷ 2 = 24 cm²; por el largo de 10 cm el volumen es 240 cm³.",
+  "distractores": {
+   "A": "Multiplica base, altura y largo sin dividir entre dos.",
+   "B": "Se queda en el área del triángulo de la base.",
+   "D": "Multiplica base por largo y olvida la altura del triángulo."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(4.8,0,0))",
+   "a2=Segment((4.8,0,0),(0,3.6,0))",
+   "a3=Segment((0,3.6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(4.8,0,6))",
+   "b2=Segment((4.8,0,6),(0,3.6,6))",
+   "b3=Segment((0,3.6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((4.8,0,0),(4.8,0,6))",
+   "v3=Segment((0,3.6,0),(0,3.6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "base = 8 cm"
+   ],
+   [
+    "a3",
+    "altura = 6 cm"
+   ],
+   [
+    "v1",
+    "largo = 10 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g8-05",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un cono grande",
+  "contexto": "En la tienda escolar se venden conos de helado y la vendedora quiere saber cuánto producto cabe en cada uno. En la figura aparecen el radio y la altura en centímetros.",
+  "enunciado": "¿Cuál es el volumen del cono de la figura? (usa π = 3,14)",
+  "opciones": {
+   "D": "150,72 cm³",
+   "A": "452,16 cm³",
+   "B": "37,68 cm³",
+   "C": "50,24 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "El cono es un tercio del cilindro con la misma base y altura: π r² h ÷ 3 = 3,14 × 16 × 9 ÷ 3 = 150,72 cm³.",
+  "distractores": {
+   "A": "Calcula el cilindro completo y olvida dividir entre tres.",
+   "B": "Omite el cuadrado del radio.",
+   "C": "Calcula el área del círculo de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),2.6667)",
+   "cono=Cone(base,6)",
+   "sRadio=Segment((0,0,0),(2.6667,0,0))",
+   "sAltura=Segment((0,0,0),(0,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 4 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 9 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g8-06",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una matera cónica",
+  "contexto": "En el proyecto de jardinería escolar se compró una matera con la forma que muestra la figura. Las medidas en centímetros permiten calcular cuánta tierra se necesita para llenarla.",
+  "enunciado": "¿Cuál es el volumen del cono de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "157 cm³",
+   "B": "471 cm³",
+   "C": "31,4 cm³",
+   "D": "78,5 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El cono es un tercio del cilindro con la misma base y altura: π r² h ÷ 3 = 3,14 × 25 × 6 ÷ 3 = 157 cm³.",
+  "distractores": {
+   "B": "Calcula el cilindro completo y olvida dividir entre tres.",
+   "C": "Omite el cuadrado del radio.",
+   "D": "Calcula el área del círculo de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cono=Cone(base,3.6)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((0,0,0),(0,0,3.6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 5 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 6 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g8-07",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Capacidad de un tanque en litros",
+  "contexto": "En una finca del departamento se instaló un tanque para almacenar agua, con la forma y las medidas en centímetros que aparecen en la figura. El administrador quiere saber cuánta agua cabe.",
+  "enunciado": "Si el tanque cilíndrico de la figura se llena, ¿cuántos litros de agua caben? (π = 3,14; 1 L = 1000 cm³)",
+  "opciones": {
+   "B": "0,79 L",
+   "A": "785 L",
+   "C": "78,5 L",
+   "D": "157 L"
+  },
+  "clave_resp": "B",
+  "justificacion": "El volumen es 3,14 × 25 × 10 = 785 cm³, que equivale a 0,79 L.",
+  "distractores": {
+   "A": "No convierte de cm³ a litros.",
+   "C": "Usa el área de la base como capacidad.",
+   "D": "Olvida elevar el radio al cuadrado."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((3,0,0),(3,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 5 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 10 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g8-08",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Capacidad de una caja cúbica",
+  "contexto": "En una empresa de mensajería se empacan objetos en cajas cuya forma aparece en la figura; las medidas están en centímetros y sirven para calcular el espacio disponible.",
+  "enunciado": "Si el recipiente cúbico de la figura se llena de agua, ¿cuántos litros caben? (1 L = 1000 cm³)",
+  "opciones": {
+   "C": "1,73 L",
+   "A": "0,86 L",
+   "B": "1728 L",
+   "D": "17,28 L"
+  },
+  "clave_resp": "C",
+  "justificacion": "El volumen es 1728 cm³. Como 1000 cm³ equivalen a 1 L, caben 1728 ÷ 1000 = 1,73 L.",
+  "distractores": {
+   "A": "Divide el área total entre 1000.",
+   "B": "No convierte de cm³ a litros.",
+   "D": "Divide entre 100 en lugar de 1000."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 12 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g8-09",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Capacidad de un recipiente rectangular",
+  "contexto": "En una vivienda rural del municipio se recoge agua de lluvia en un recipiente. La figura muestra sus medidas en centímetros, tomadas por la familia para saber cuánta agua puede almacenar.",
+  "enunciado": "Si el recipiente de la figura se llena, ¿cuántos litros caben? (1 L = 1000 cm³)",
+  "opciones": {
+   "D": "0,96 L",
+   "A": "960 L",
+   "B": "120 L",
+   "C": "9,6 L"
+  },
+  "clave_resp": "D",
+  "justificacion": "El volumen es 12 × 10 × 8 = 960 cm³, que equivale a 0,96 L.",
+  "distractores": {
+   "A": "No convierte de cm³ a litros.",
+   "B": "Usa el área de la base como capacidad.",
+   "C": "Divide entre 100 en lugar de 1000."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,5,0))",
+   "a3=Segment((6,5,0),(0,5,0))",
+   "a4=Segment((0,5,0),(0,0,0))",
+   "b1=Segment((0,0,4),(6,0,4))",
+   "b2=Segment((6,0,4),(6,5,4))",
+   "b3=Segment((6,5,4),(0,5,4))",
+   "b4=Segment((0,5,4),(0,0,4))",
+   "v1=Segment((0,0,0),(0,0,4))",
+   "v2=Segment((6,0,0),(6,0,4))",
+   "v3=Segment((6,5,0),(6,5,4))",
+   "v4=Segment((0,5,0),(0,5,4))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "12 cm"
+   ],
+   [
+    "a2",
+    "10 cm"
+   ],
+   [
+    "v2",
+    "alto = 8 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g8-10",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un cono",
+  "contexto": "En la tienda escolar se venden conos de helado y la vendedora quiere saber cuánto producto cabe en cada uno. En la figura aparecen el radio y la altura en centímetros.",
+  "enunciado": "¿Cuál es el volumen del cono de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "301,44 cm³",
+   "B": "904,32 cm³",
+   "C": "50,24 cm³",
+   "D": "113,04 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El cono es un tercio del cilindro con la misma base y altura: π r² h ÷ 3 = 3,14 × 36 × 8 ÷ 3 = 301,44 cm³.",
+  "distractores": {
+   "B": "Calcula el cilindro completo y olvida dividir entre tres.",
+   "C": "Omite el cuadrado del radio.",
+   "D": "Calcula el área del círculo de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cono=Cone(base,4)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((0,0,0),(0,0,4))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 6 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 8 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g9-01",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una matera cónica",
+  "contexto": "En el proyecto de jardinería escolar se compró una matera con la forma que muestra la figura. Las medidas en centímetros permiten calcular cuánta tierra se necesita para llenarla.",
+  "enunciado": "¿Cuál es el volumen del cono de la figura? (usa π = 3,14)",
+  "opciones": {
+   "B": "200,96 cm³",
+   "A": "602,88 cm³",
+   "C": "50,24 cm³",
+   "D": "201,96 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El cono es un tercio del cilindro con la misma base y altura: π r² h ÷ 3 = 3,14 × 16 × 12 ÷ 3 = 200,96 cm³.",
+  "distractores": {
+   "A": "Calcula el cilindro completo y olvida dividir entre tres.",
+   "C": "Omite el cuadrado del radio.",
+   "D": "Calcula el área del círculo de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),2)",
+   "cono=Cone(base,6)",
+   "sRadio=Segment((0,0,0),(2,0,0))",
+   "sAltura=Segment((0,0,0),(0,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 4 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 12 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g9-02",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una pirámide",
+  "contexto": "Para la feria del colegio se va a armar una carpa con la forma de la figura. Las medidas en centímetros aparecen rotuladas y sirven para saber el espacio interior disponible.",
+  "enunciado": "¿Cuál es el volumen de la pirámide de la figura?",
+  "opciones": {
+   "C": "96 cm³",
+   "A": "288 cm³",
+   "B": "16 cm³",
+   "D": "97 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "El volumen de la pirámide es un tercio del área de la base por la altura: (6 × 6) × 8 ÷ 3 = 96 cm³.",
+  "distractores": {
+   "A": "Multiplica el área de la base por la altura y olvida dividir entre tres.",
+   "B": "Usa un solo lado en lugar del área de la base.",
+   "D": "Calcula el área de las caras laterales."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(4.5,0,0))",
+   "a2=Segment((4.5,0,0),(4.5,4.5,0))",
+   "a3=Segment((4.5,4.5,0),(0,4.5,0))",
+   "a4=Segment((0,4.5,0),(0,0,0))",
+   "e1=Segment((0,0,0),(2.25,2.25,6))",
+   "e2=Segment((4.5,0,0),(2.25,2.25,6))",
+   "e3=Segment((4.5,4.5,0),(2.25,2.25,6))",
+   "e4=Segment((0,4.5,0),(2.25,2.25,6))",
+   "sAltura=Segment((2.25,2.25,0),(2.25,2.25,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado de la base = 6 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 8 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g9-03",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una carpa piramidal",
+  "contexto": "Para la feria del colegio se va a armar una carpa con la forma de la figura. Las medidas en centímetros aparecen rotuladas y sirven para saber el espacio interior disponible.",
+  "enunciado": "¿Cuál es el volumen de la pirámide de la figura?",
+  "opciones": {
+   "D": "300 cm³",
+   "A": "900 cm³",
+   "B": "30 cm³",
+   "C": "180 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "El volumen de la pirámide es un tercio del área de la base por la altura: (10 × 10) × 9 ÷ 3 = 300 cm³.",
+  "distractores": {
+   "A": "Multiplica el área de la base por la altura y olvida dividir entre tres.",
+   "B": "Usa un solo lado en lugar del área de la base.",
+   "C": "Calcula el área de las caras laterales."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "e1=Segment((0,0,0),(3,3,5.4))",
+   "e2=Segment((6,0,0),(3,3,5.4))",
+   "e3=Segment((6,6,0),(3,3,5.4))",
+   "e4=Segment((0,6,0),(3,3,5.4))",
+   "sAltura=Segment((3,3,0),(3,3,5.4))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado de la base = 10 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 9 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g9-04",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un tanque",
+  "contexto": "En una finca del departamento se instaló un tanque para almacenar agua, con la forma y las medidas en centímetros que aparecen en la figura. El administrador quiere saber cuánta agua cabe.",
+  "enunciado": "¿Cuál es el volumen del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "1356,48 cm³",
+   "B": "226,08 cm³",
+   "C": "113,04 cm³",
+   "D": "452,16 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El volumen del cilindro es π r² h = 3,14 × 36 × 12 = 1356,48 cm³.",
+  "distractores": {
+   "B": "Olvida elevar el radio al cuadrado.",
+   "C": "Calcula el área de la base y no la multiplica por la altura.",
+   "D": "Calcula el área lateral en lugar del volumen."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((3,0,0),(3,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 6 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 12 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g9-05",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área total de un envase cilíndrico",
+  "contexto": "En la tienda del barrio se vende leche en un envase cuya forma aparece en la figura. El tendero anotó las medidas en centímetros para calcular cuánto producto contiene cada envase.",
+  "enunciado": "¿Cuál es el área total del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "B": "471 cm²",
+   "A": "314 cm²",
+   "C": "78,5 cm²",
+   "D": "785 cm²"
+  },
+  "clave_resp": "B",
+  "justificacion": "El área total suma las dos tapas y el lateral: 2 × 3,14 × 25 + 2 × 3,14 × 5 × 10 = 157 + 314 = 471 cm².",
+  "distractores": {
+   "A": "Cuenta solo el área lateral y olvida las dos tapas.",
+   "C": "Calcula solo una tapa.",
+   "D": "Calcula el volumen en lugar del área."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((3,0,0),(3,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 5 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 10 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g9-06",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una rampa",
+  "contexto": "En el polideportivo se construyó una rampa de concreto con la forma de la figura. Las medidas en centímetros aparecen rotuladas y sirven para calcular el concreto utilizado.",
+  "enunciado": "¿Cuál es el volumen del prisma triangular de la figura?",
+  "opciones": {
+   "C": "720 cm³",
+   "A": "1440 cm³",
+   "B": "48 cm³",
+   "D": "180 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "El triángulo de la base mide 12 × 8 ÷ 2 = 48 cm²; por el largo de 15 cm el volumen es 720 cm³.",
+  "distractores": {
+   "A": "Multiplica base, altura y largo sin dividir entre dos.",
+   "B": "Se queda en el área del triángulo de la base.",
+   "D": "Multiplica base por largo y olvida la altura del triángulo."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(4.8,0,0))",
+   "a2=Segment((4.8,0,0),(0,3.2,0))",
+   "a3=Segment((0,3.2,0),(0,0,0))",
+   "b1=Segment((0,0,6),(4.8,0,6))",
+   "b2=Segment((4.8,0,6),(0,3.2,6))",
+   "b3=Segment((0,3.2,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((4.8,0,0),(4.8,0,6))",
+   "v3=Segment((0,3.2,0),(0,3.2,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "base = 12 cm"
+   ],
+   [
+    "a3",
+    "altura = 8 cm"
+   ],
+   [
+    "v1",
+    "largo = 15 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g9-07",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un prisma triangular",
+  "contexto": "En la construcción de un muro se usan ladrillos con la forma de la figura. El maestro anotó el largo, el ancho y la altura en centímetros para cotizar el material.",
+  "enunciado": "¿Cuál es el volumen del prisma triangular de la figura?",
+  "opciones": {
+   "D": "378 cm³",
+   "A": "756 cm³",
+   "B": "27 cm³",
+   "C": "126 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "El triángulo de la base mide 9 × 6 ÷ 2 = 27 cm²; por el largo de 14 cm el volumen es 378 cm³.",
+  "distractores": {
+   "A": "Multiplica base, altura y largo sin dividir entre dos.",
+   "B": "Se queda en el área del triángulo de la base.",
+   "C": "Multiplica base por largo y olvida la altura del triángulo."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(3.8571,0,0))",
+   "a2=Segment((3.8571,0,0),(0,2.5714,0))",
+   "a3=Segment((0,2.5714,0),(0,0,0))",
+   "b1=Segment((0,0,6),(3.8571,0,6))",
+   "b2=Segment((3.8571,0,6),(0,2.5714,6))",
+   "b3=Segment((0,2.5714,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((3.8571,0,0),(3.8571,0,6))",
+   "v3=Segment((0,2.5714,0),(0,2.5714,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "base = 9 cm"
+   ],
+   [
+    "a3",
+    "altura = 6 cm"
+   ],
+   [
+    "v1",
+    "largo = 14 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g9-08",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un tanque alto",
+  "contexto": "En una finca del departamento se instaló un tanque para almacenar agua, con la forma y las medidas en centímetros que aparecen en la figura. El administrador quiere saber cuánta agua cabe.",
+  "enunciado": "¿Cuál es el volumen del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "1177,5 cm³",
+   "B": "235,5 cm³",
+   "C": "78,5 cm³",
+   "D": "471 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El volumen del cilindro es π r² h = 3,14 × 25 × 15 = 1177,5 cm³.",
+  "distractores": {
+   "B": "Olvida elevar el radio al cuadrado.",
+   "C": "Calcula el área de la base y no la multiplica por la altura.",
+   "D": "Calcula el área lateral en lugar del volumen."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),2)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(2,0,0))",
+   "sAltura=Segment((2,0,0),(2,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 5 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 15 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g9-09",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área total de un cubo grande",
+  "contexto": "En una empresa de mensajería se empacan objetos en cajas cuya forma aparece en la figura; las medidas están en centímetros y sirven para calcular el espacio disponible.",
+  "enunciado": "¿Cuál es el área total del cubo de la figura?",
+  "opciones": {
+   "B": "864 cm²",
+   "A": "1728 cm²",
+   "C": "144 cm²",
+   "D": "576 cm²"
+  },
+  "clave_resp": "B",
+  "justificacion": "El cubo tiene 6 caras iguales de 12 × 12 = 144 cm², así que el área total es 6 × 144 = 864 cm².",
+  "distractores": {
+   "A": "Confunde el volumen con el área.",
+   "C": "Calcula una sola cara y no la multiplica por seis.",
+   "D": "Cuenta solo las cuatro caras laterales."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 12 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g9-10",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de la carpa del colegio",
+  "contexto": "Para la feria del colegio se va a armar una carpa con la forma de la figura. Las medidas en centímetros aparecen rotuladas y sirven para saber el espacio interior disponible.",
+  "enunciado": "¿Cuál es el volumen de la pirámide de la figura?",
+  "opciones": {
+   "C": "256 cm³",
+   "A": "768 cm³",
+   "B": "32 cm³",
+   "D": "192 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "El volumen de la pirámide es un tercio del área de la base por la altura: (8 × 8) × 12 ÷ 3 = 256 cm³.",
+  "distractores": {
+   "A": "Multiplica el área de la base por la altura y olvida dividir entre tres.",
+   "B": "Usa un solo lado en lugar del área de la base.",
+   "D": "Calcula el área de las caras laterales."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(4,0,0))",
+   "a2=Segment((4,0,0),(4,4,0))",
+   "a3=Segment((4,4,0),(0,4,0))",
+   "a4=Segment((0,4,0),(0,0,0))",
+   "e1=Segment((0,0,0),(2,2,6))",
+   "e2=Segment((4,0,0),(2,2,6))",
+   "e3=Segment((4,4,0),(2,2,6))",
+   "e4=Segment((0,4,0),(2,2,6))",
+   "sAltura=Segment((2,2,0),(2,2,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado de la base = 8 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 12 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-01",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una pirámide grande",
+  "contexto": "Para la feria del colegio se va a armar una carpa con la forma de la figura. Las medidas en centímetros aparecen rotuladas y sirven para saber el espacio interior disponible.",
+  "enunciado": "¿Cuál es el volumen de la pirámide de la figura?",
+  "opciones": {
+   "D": "480 cm³",
+   "A": "1440 cm³",
+   "B": "40 cm³",
+   "C": "240 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "El volumen de la pirámide es un tercio del área de la base por la altura: (12 × 12) × 10 ÷ 3 = 480 cm³.",
+  "distractores": {
+   "A": "Multiplica el área de la base por la altura y olvida dividir entre tres.",
+   "B": "Usa un solo lado en lugar del área de la base.",
+   "C": "Calcula el área de las caras laterales."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "e1=Segment((0,0,0),(3,3,5))",
+   "e2=Segment((6,0,0),(3,3,5))",
+   "e3=Segment((6,6,0),(3,3,5))",
+   "e4=Segment((0,6,0),(3,3,5))",
+   "sAltura=Segment((3,3,0),(3,3,5))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado de la base = 12 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 10 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-02",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una esfera",
+  "contexto": "En la clase de educación física se infló un balón. Los estudiantes midieron su radio en centímetros y lo anotaron en la figura para calcular cuánto aire contiene.",
+  "enunciado": "¿Cuál es el volumen de la esfera de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "113,04 cm³",
+   "B": "84,78 cm³",
+   "C": "114,04 cm³",
+   "D": "169,56 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El volumen de la esfera es 4/3 × π × r³ = 4/3 × 3,14 × 27 = 113,04 cm³.",
+  "distractores": {
+   "B": "Olvida el factor 4/3.",
+   "C": "Calcula la superficie de la esfera.",
+   "D": "Duplica π en lugar de aplicar 4/3."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "esf=Sphere((0,0,0),3)",
+   "sRadio=Segment((0,0,0),(3,0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 3 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-03",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un balón grande",
+  "contexto": "En la clase de educación física se infló un balón. Los estudiantes midieron su radio en centímetros y lo anotaron en la figura para calcular cuánto aire contiene.",
+  "enunciado": "¿Cuál es el volumen de la esfera de la figura? (usa π = 3,14)",
+  "opciones": {
+   "B": "904,32 cm³",
+   "A": "678,24 cm³",
+   "C": "452,16 cm³",
+   "D": "1356,48 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El volumen de la esfera es 4/3 × π × r³ = 4/3 × 3,14 × 216 = 904,32 cm³.",
+  "distractores": {
+   "A": "Olvida el factor 4/3.",
+   "C": "Calcula la superficie de la esfera.",
+   "D": "Duplica π en lugar de aplicar 4/3."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "esf=Sphere((0,0,0),3)",
+   "sRadio=Segment((0,0,0),(3,0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 6 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-04",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Capacidad de un cono en litros",
+  "contexto": "En la cafetería del colegio se venden bebidas en un vaso con la forma de la figura. La figura muestra las medidas en centímetros para calcular cuánta bebida cabe.",
+  "enunciado": "Si el cono de la figura se llena de líquido, ¿cuántos litros caben? (π = 3,14; 1 L = 1000 cm³)",
+  "opciones": {
+   "C": "0,31 L",
+   "A": "314 L",
+   "B": "0,94 L",
+   "D": "62,8 L"
+  },
+  "clave_resp": "C",
+  "justificacion": "El volumen es 3,14 × 25 × 12 ÷ 3 = 314 cm³, es decir, 0,31 L.",
+  "distractores": {
+   "A": "No convierte de cm³ a litros.",
+   "B": "Olvida dividir entre tres.",
+   "D": "Omite el cuadrado del radio."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),2.5)",
+   "cono=Cone(base,6)",
+   "sRadio=Segment((0,0,0),(2.5,0,0))",
+   "sAltura=Segment((0,0,0),(0,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 5 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 12 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-05",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área total de un tanque",
+  "contexto": "En una finca del departamento se instaló un tanque para almacenar agua, con la forma y las medidas en centímetros que aparecen en la figura. El administrador quiere saber cuánta agua cabe.",
+  "enunciado": "¿Cuál es el área total del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "D": "602,88 cm²",
+   "A": "376,8 cm²",
+   "B": "113,04 cm²",
+   "C": "1130,4 cm²"
+  },
+  "clave_resp": "D",
+  "justificacion": "El área total suma las dos tapas y el lateral: 2 × 3,14 × 36 + 2 × 3,14 × 6 × 10 = 226,08 + 376,8 = 602,88 cm².",
+  "distractores": {
+   "A": "Cuenta solo el área lateral y olvida las dos tapas.",
+   "B": "Calcula solo una tapa.",
+   "C": "Calcula el volumen en lugar del área."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cil=Cylinder(base,5)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((3,0,0),(3,0,5))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 6 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 10 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-06",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un sólido compuesto",
+  "contexto": "En el proyecto de jardinería escolar se compró una matera con la forma que muestra la figura. Las medidas en centímetros permiten calcular cuánta tierra se necesita para llenarla.",
+  "enunciado": "El sólido de la figura está formado por un cilindro y un cono. ¿Cuál es su volumen total? (usa π = 3,14)",
+  "opciones": {
+   "A": "502,4 cm³",
+   "B": "703,36 cm³",
+   "C": "401,92 cm³",
+   "D": "100,48 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "Cilindro: 3,14 × 16 × 8 = 401,92 cm³. Cono: 3,14 × 16 × 6 ÷ 3 = 100,48 cm³. Total: 401,92 + 100,48 = 502,4 cm³.",
+  "distractores": {
+   "B": "Calcula todo como cilindro y olvida que el cono es un tercio.",
+   "C": "Calcula solo el cilindro.",
+   "D": "Calcula solo el cono."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),1.7143)",
+   "cil=Cylinder(base,3.4286)",
+   "base2=Circle((0,0,3.4286),1.7143)",
+   "cono=Cone(base2,2.5714)",
+   "sRadio=Segment((0,0,0),(1.7143,0,0))",
+   "sAlturaCil=Segment((1.7143,0,0),(1.7143,0,3.4286))",
+   "sAlturaCono=Segment((0,0,3.4286),(0,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 4 cm"
+   ],
+   [
+    "sAlturaCil",
+    "cilindro = 8 cm"
+   ],
+   [
+    "sAlturaCono",
+    "cono = 6 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-07",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una carpa alta",
+  "contexto": "Para la feria del colegio se va a armar una carpa con la forma de la figura. Las medidas en centímetros aparecen rotuladas y sirven para saber el espacio interior disponible.",
+  "enunciado": "¿Cuál es el volumen de la pirámide de la figura?",
+  "opciones": {
+   "B": "378 cm³",
+   "A": "1134 cm³",
+   "C": "42 cm³",
+   "D": "252 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El volumen de la pirámide es un tercio del área de la base por la altura: (9 × 9) × 14 ÷ 3 = 378 cm³.",
+  "distractores": {
+   "A": "Multiplica el área de la base por la altura y olvida dividir entre tres.",
+   "C": "Usa un solo lado en lugar del área de la base.",
+   "D": "Calcula el área de las caras laterales."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(3.8571,0,0))",
+   "a2=Segment((3.8571,0,0),(3.8571,3.8571,0))",
+   "a3=Segment((3.8571,3.8571,0),(0,3.8571,0))",
+   "a4=Segment((0,3.8571,0),(0,0,0))",
+   "e1=Segment((0,0,0),(1.9286,1.9286,6))",
+   "e2=Segment((3.8571,0,0),(1.9286,1.9286,6))",
+   "e3=Segment((3.8571,3.8571,0),(1.9286,1.9286,6))",
+   "e4=Segment((0,3.8571,0),(1.9286,1.9286,6))",
+   "sAltura=Segment((1.9286,1.9286,0),(1.9286,1.9286,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado de la base = 9 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 14 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-08",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un balón",
+  "contexto": "En la clase de educación física se infló un balón. Los estudiantes midieron su radio en centímetros y lo anotaron en la figura para calcular cuánto aire contiene.",
+  "enunciado": "¿Cuál es el volumen de la esfera de la figura? (usa π = 3,14)",
+  "opciones": {
+   "C": "267,95 cm³",
+   "A": "200,96 cm³",
+   "B": "268,95 cm³",
+   "D": "401,92 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "El volumen de la esfera es 4/3 × π × r³ = 4/3 × 3,14 × 64 = 267,95 cm³.",
+  "distractores": {
+   "A": "Olvida el factor 4/3.",
+   "B": "Calcula la superficie de la esfera.",
+   "D": "Duplica π en lugar de aplicar 4/3."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "esf=Sphere((0,0,0),3)",
+   "sRadio=Segment((0,0,0),(3,0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 4 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-09",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un cono ancho",
+  "contexto": "En la tienda escolar se venden conos de helado y la vendedora quiere saber cuánto producto cabe en cada uno. En la figura aparecen el radio y la altura en centímetros.",
+  "enunciado": "¿Cuál es el volumen del cono de la figura? (usa π = 3,14)",
+  "opciones": {
+   "D": "461,58 cm³",
+   "A": "1384,74 cm³",
+   "B": "65,94 cm³",
+   "C": "153,86 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "El cono es un tercio del cilindro con la misma base y altura: π r² h ÷ 3 = 3,14 × 49 × 9 ÷ 3 = 461,58 cm³.",
+  "distractores": {
+   "A": "Calcula el cilindro completo y olvida dividir entre tres.",
+   "B": "Omite el cuadrado del radio.",
+   "C": "Calcula el área del círculo de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cono=Cone(base,3.8571)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((0,0,0),(0,0,3.8571))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 7 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 9 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-10",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una esfera grande",
+  "contexto": "En la clase de educación física se infló un balón. Los estudiantes midieron su radio en centímetros y lo anotaron en la figura para calcular cuánto aire contiene.",
+  "enunciado": "¿Cuál es el volumen de la esfera de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "3052,08 cm³",
+   "B": "2289,06 cm³",
+   "C": "1017,36 cm³",
+   "D": "4578,12 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El volumen de la esfera es 4/3 × π × r³ = 4/3 × 3,14 × 729 = 3052,08 cm³.",
+  "distractores": {
+   "B": "Olvida el factor 4/3.",
+   "C": "Calcula la superficie de la esfera.",
+   "D": "Duplica π en lugar de aplicar 4/3."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "esf=Sphere((0,0,0),3)",
+   "sRadio=Segment((0,0,0),(3,0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 9 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-01",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una esfera",
+  "contexto": "En la clase de educación física se infló un balón. Los estudiantes midieron su radio en centímetros y lo anotaron en la figura para calcular cuánto aire contiene.",
+  "enunciado": "¿Cuál es el volumen de la esfera de la figura? (usa π = 3,14)",
+  "opciones": {
+   "B": "523,33 cm³",
+   "A": "392,5 cm³",
+   "C": "314 cm³",
+   "D": "785 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El volumen de la esfera es 4/3 × π × r³ = 4/3 × 3,14 × 125 = 523,33 cm³.",
+  "distractores": {
+   "A": "Olvida el factor 4/3.",
+   "C": "Calcula la superficie de la esfera.",
+   "D": "Duplica π en lugar de aplicar 4/3."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "esf=Sphere((0,0,0),3)",
+   "sRadio=Segment((0,0,0),(3,0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 5 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-02",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un tanque con tapa cónica",
+  "contexto": "En una finca del departamento se instaló un tanque para almacenar agua, con la forma y las medidas en centímetros que aparecen en la figura. El administrador quiere saber cuánta agua cabe.",
+  "enunciado": "El sólido de la figura está formado por un cilindro y un cono. ¿Cuál es su volumen total? (usa π = 3,14)",
+  "opciones": {
+   "C": "994,33 cm³",
+   "A": "1413 cm³",
+   "B": "785 cm³",
+   "D": "209,33 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "Cilindro: 3,14 × 25 × 10 = 785 cm³. Cono: 3,14 × 25 × 8 ÷ 3 = 209,33 cm³. Total: 785 + 209,33 = 994,33 cm³.",
+  "distractores": {
+   "A": "Calcula todo como cilindro y olvida que el cono es un tercio.",
+   "B": "Calcula solo el cilindro.",
+   "D": "Calcula solo el cono."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),1.6667)",
+   "cil=Cylinder(base,3.3333)",
+   "base2=Circle((0,0,3.3333),1.6667)",
+   "cono=Cone(base2,2.6667)",
+   "sRadio=Segment((0,0,0),(1.6667,0,0))",
+   "sAlturaCil=Segment((1.6667,0,0),(1.6667,0,3.3333))",
+   "sAlturaCono=Segment((0,0,3.3333),(0,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 5 cm"
+   ],
+   [
+    "sAlturaCil",
+    "cilindro = 10 cm"
+   ],
+   [
+    "sAlturaCono",
+    "cono = 8 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-03",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un adorno compuesto",
+  "contexto": "En el proyecto de jardinería escolar se compró una matera con la forma que muestra la figura. Las medidas en centímetros permiten calcular cuánta tierra se necesita para llenarla.",
+  "enunciado": "El sólido de la figura está formado por un cilindro y un cono. ¿Cuál es su volumen total? (usa π = 3,14)",
+  "opciones": {
+   "D": "423,9 cm³",
+   "A": "593,46 cm³",
+   "B": "339,12 cm³",
+   "C": "84,78 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "Cilindro: 3,14 × 9 × 12 = 339,12 cm³. Cono: 3,14 × 9 × 9 ÷ 3 = 84,78 cm³. Total: 339,12 + 84,78 = 423,9 cm³.",
+  "distractores": {
+   "A": "Calcula todo como cilindro y olvida que el cono es un tercio.",
+   "B": "Calcula solo el cilindro.",
+   "C": "Calcula solo el cono."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),0.8571)",
+   "cil=Cylinder(base,3.4286)",
+   "base2=Circle((0,0,3.4286),0.8571)",
+   "cono=Cone(base2,2.5714)",
+   "sRadio=Segment((0,0,0),(0.8571,0,0))",
+   "sAlturaCil=Segment((0.8571,0,0),(0.8571,0,3.4286))",
+   "sAlturaCono=Segment((0,0,3.4286),(0,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 3 cm"
+   ],
+   [
+    "sAlturaCil",
+    "cilindro = 12 cm"
+   ],
+   [
+    "sAlturaCono",
+    "cono = 9 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-04",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un cono alto",
+  "contexto": "En la tienda escolar se venden conos de helado y la vendedora quiere saber cuánto producto cabe en cada uno. En la figura aparecen el radio y la altura en centímetros.",
+  "enunciado": "¿Cuál es el volumen del cono de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "527,52 cm³",
+   "B": "1582,56 cm³",
+   "C": "87,92 cm³",
+   "D": "113,04 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El cono es un tercio del cilindro con la misma base y altura: π r² h ÷ 3 = 3,14 × 36 × 14 ÷ 3 = 527,52 cm³.",
+  "distractores": {
+   "B": "Calcula el cilindro completo y olvida dividir entre tres.",
+   "C": "Omite el cuadrado del radio.",
+   "D": "Calcula el área del círculo de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),2.5714)",
+   "cono=Cone(base,6)",
+   "sRadio=Segment((0,0,0),(2.5714,0,0))",
+   "sAltura=Segment((0,0,0),(0,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 6 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 14 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-05",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una carpa",
+  "contexto": "Para la feria del colegio se va a armar una carpa con la forma de la figura. Las medidas en centímetros aparecen rotuladas y sirven para saber el espacio interior disponible.",
+  "enunciado": "¿Cuál es el volumen de la pirámide de la figura?",
+  "opciones": {
+   "B": "500 cm³",
+   "A": "1500 cm³",
+   "C": "50 cm³",
+   "D": "300 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El volumen de la pirámide es un tercio del área de la base por la altura: (10 × 10) × 15 ÷ 3 = 500 cm³.",
+  "distractores": {
+   "A": "Multiplica el área de la base por la altura y olvida dividir entre tres.",
+   "C": "Usa un solo lado en lugar del área de la base.",
+   "D": "Calcula el área de las caras laterales."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(4,0,0))",
+   "a2=Segment((4,0,0),(4,4,0))",
+   "a3=Segment((4,4,0),(0,4,0))",
+   "a4=Segment((0,4,0),(0,0,0))",
+   "e1=Segment((0,0,0),(2,2,6))",
+   "e2=Segment((4,0,0),(2,2,6))",
+   "e3=Segment((4,4,0),(2,2,6))",
+   "e4=Segment((0,4,0),(2,2,6))",
+   "sAltura=Segment((2,2,0),(2,2,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado de la base = 10 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 15 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-06",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área total de un tanque grande",
+  "contexto": "En una finca del departamento se instaló un tanque para almacenar agua, con la forma y las medidas en centímetros que aparecen en la figura. El administrador quiere saber cuánta agua cabe.",
+  "enunciado": "¿Cuál es el área total del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "C": "835,24 cm²",
+   "A": "527,52 cm²",
+   "B": "153,86 cm²",
+   "D": "1846,32 cm²"
+  },
+  "clave_resp": "C",
+  "justificacion": "El área total suma las dos tapas y el lateral: 2 × 3,14 × 49 + 2 × 3,14 × 7 × 12 = 307,72 + 527,52 = 835,24 cm².",
+  "distractores": {
+   "A": "Cuenta solo el área lateral y olvida las dos tapas.",
+   "B": "Calcula solo una tapa.",
+   "D": "Calcula el volumen en lugar del área."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cil=Cylinder(base,5.1429)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((3,0,0),(3,0,5.1429))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 7 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 12 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-07",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un tanque con remate cónico",
+  "contexto": "En una finca del departamento se instaló un tanque para almacenar agua, con la forma y las medidas en centímetros que aparecen en la figura. El administrador quiere saber cuánta agua cabe.",
+  "enunciado": "El sólido de la figura está formado por un cilindro y un cono. ¿Cuál es su volumen total? (usa π = 3,14)",
+  "opciones": {
+   "D": "1959,36 cm³",
+   "A": "2712,96 cm³",
+   "B": "1582,56 cm³",
+   "C": "376,8 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "Cilindro: 3,14 × 36 × 14 = 1582,56 cm³. Cono: 3,14 × 36 × 10 ÷ 3 = 376,8 cm³. Total: 1582,56 + 376,8 = 1959,36 cm³.",
+  "distractores": {
+   "A": "Calcula todo como cilindro y olvida que el cono es un tercio.",
+   "B": "Calcula solo el cilindro.",
+   "C": "Calcula solo el cono."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),1.5)",
+   "cil=Cylinder(base,3.5)",
+   "base2=Circle((0,0,3.5),1.5)",
+   "cono=Cone(base2,2.5)",
+   "sRadio=Segment((0,0,0),(1.5,0,0))",
+   "sAlturaCil=Segment((1.5,0,0),(1.5,0,3.5))",
+   "sAlturaCono=Segment((0,0,3.5),(0,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 6 cm"
+   ],
+   [
+    "sAlturaCil",
+    "cilindro = 14 cm"
+   ],
+   [
+    "sAlturaCono",
+    "cono = 10 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-08",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un tanque esférico",
+  "contexto": "En la clase de educación física se infló un balón. Los estudiantes midieron su radio en centímetros y lo anotaron en la figura para calcular cuánto aire contiene.",
+  "enunciado": "¿Cuál es el volumen de la esfera de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "7234,56 cm³",
+   "B": "5425,92 cm³",
+   "C": "1808,64 cm³",
+   "D": "10851,84 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El volumen de la esfera es 4/3 × π × r³ = 4/3 × 3,14 × 1728 = 7234,56 cm³.",
+  "distractores": {
+   "B": "Olvida el factor 4/3.",
+   "C": "Calcula la superficie de la esfera.",
+   "D": "Duplica π en lugar de aplicar 4/3."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "esf=Sphere((0,0,0),3)",
+   "sRadio=Segment((0,0,0),(3,0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 12 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-09",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "comunitario_social",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un tanque de reserva",
+  "contexto": "En una vivienda rural del municipio se recoge agua de lluvia en un recipiente. La figura muestra sus medidas en centímetros, tomadas por la familia para saber cuánta agua puede almacenar.",
+  "enunciado": "¿Cuál es el volumen del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "B": "3014,4 cm³",
+   "A": "376,8 cm³",
+   "C": "200,96 cm³",
+   "D": "753,6 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El volumen del cilindro es π r² h = 3,14 × 64 × 15 = 3014,4 cm³.",
+  "distractores": {
+   "A": "Olvida elevar el radio al cuadrado.",
+   "C": "Calcula el área de la base y no la multiplica por la altura.",
+   "D": "Calcula el área lateral en lugar del volumen."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Sólidos y figuras geométricas, como pirámides y polígonos de más de cuatro lados",
+  "tipo_contenido": "no_generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cil=Cylinder(base,5.625)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((3,0,0),(3,0,5.625))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 8 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 15 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-10",
+  "grado": 11,
+  "dificultad": "media",
+  "tipo_contexto": "familiar_personal",
+  "afirmacion": "2"
+ }
+]

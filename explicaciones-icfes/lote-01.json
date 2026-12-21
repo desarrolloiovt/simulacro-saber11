@@ -1,0 +1,866 @@
+[
+ {
+  "id": "sit-icfes-mate-2026-marzo-001|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 1. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "| Curso | I | II | III | IV |\n|---|---|---|---|---|\n| Promedio año anterior | 63 | 61 | 50 | 53 |\n| Promedio año actual | 65 | 45 | 53 | 54 |",
+  "imagen_pie": "",
+  "enunciado": "Cuatro cursos, cada uno con igual número de estudiantes, presentan anualmente una prueba de matemáticas. La tabla muestra el puntaje promedio obtenido por cada curso. Promedios de los puntajes en el examen por cursos Curso I II III IV Promedio año anterior Promedio año actual Al revisar los puntajes de la tabla, una persona afirma que hubo un aumento en el puntaje respecto al año anterior. Esta afirmación es",
+  "opciones": {
+   "A": "Correcta, ya que el promedio de la mayoría de los cursos aumentó respecto al año anterior.",
+   "B": "Incorrecta, ya que el promedio total en el año anterior es superior al promedio total en el año actual.",
+   "C": "Correcta, ya que al observar todos los promedios, el mayor corresponde al curso I en el año actual.",
+   "D": "Incorrecta, ya que se necesita el puntaje de cada estudiante para realizar la comparación."
+  },
+  "clave": "B",
+  "competencia": "argumentacion",
+  "contenido": "Promedio y rango estadístico"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-002|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 2. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Una persona que vive en Colombia tiene inversiones en dólares en Estados Unidos, y sabe que la tasa de cambio del dólar respecto al peso colombiano se mantendrá constante este mes, siendo 1 dólar equivalente a 4.000 pesos colombianos y que su inversión, en dólares, le dará ganancias del 3 % en el mismo periodo. Un amigo le asegura que en pesos sus ganancias también serán del 3 %. ¿La afirmación de su amigo es correcta?",
+  "opciones": {
+   "A": "Sí, porque, sin importar las variaciones en la tasa de cambio, la proporción en que aumenta la inversión en dólares es la misma que en pesos.",
+   "B": "No, porque debería conocerse el valor exacto de la inversión para poder calcular la cantidad de dinero que ganará.",
+   "C": "Sí, porque el 3 % representa una proporción fija en cualquiera de las dos monedas, puesto que la tasa de cambio permanecerá constante.",
+   "D": "No, porque el 3 % representa un incremento, que será mayor en pesos colombianos, pues en esta moneda cada dólar representa un valor 4.000 veces mayor."
+  },
+  "clave": "C",
+  "competencia": "argumentacion",
+  "contenido": "Relaciones lineales y afines y razones de cambio (tasas de interés, tasas cambiarias, velocidad, aceleración, etcétera)"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-003|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 3. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "| Franja | Horario | Cantidad máxima de estudiantes | Precio entrada por estudiante |\n|---|---|---|---|\n| 1 | 8:00 - 10:00 | 50 | $ 35.000 |\n| 2 | 10:00 - 12:00 | 40 | $ 40.000 |\n| 3 | 12:00 - 14:00 | 30 | $ 50.000 |\n| 4 | 14:00 - 16:00 | 60 | $ 45.000 |",
+  "imagen_pie": "",
+  "enunciado": "Las directivas de un colegio tienen que organizar un viaje a un museo con 140 estudiantes, quienes deben dividirse en 3 grupos. Cada grupo irá en una franja diferente, pero el costo total de las entradas se asumirá equitativamente por los estudiantes. En la tabla se muestran los horarios disponibles, la máxima cantidad de estudiantes y los precios respectivos de cada horario. Cantidad máxima Precio entrada por Franja Horario de estudiantes estudiante 8:00 - 10:00 $ 35.000 10:00 - 12:00 $ 40.000 12:00 - 14:00 $ 50.000 14:00 - 16:00 $ 45.000 Con el fin de que todos los estudiantes asistan y paguen el menor precio, las directivas eligieron las franjas 1, 3 y 4. ¿Esta elección garantiza que asistan todos los estudiantes al menor precio posible?",
+  "opciones": {
+   "A": "Sí, porque esas franjas suman exactamente 140 estudiantes.",
+   "B": "No, porque es posible obtener un precio menor eligiendo la franja 2 en lugar de la franja 3.",
+   "C": "Sí, porque se incluyó la franja 1 que es la de menor precio por estudiante.",
+   "D": "No, porque en la franja 3 la cantidad máxima de estudiantes es 30."
+  },
+  "clave": "B",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-004|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Para capacitar en informática básica a los trabajadores de algunas dependencias de una empresa, se contrata una institución que ofrece un plan educativo de 4 módulos (ver la tabla). La capacitación de cada módulo se hace con cursos de mínimo 20 y máximo 30 personas, de la misma dependencia.",
+  "recurso": "| Módulo | Nombre del módulo | Intensidad horaria | Valor por hora |\n|---|---|---|---|\n| I | Fundamentación | 40 h | $ 35.000 |\n| II | Procesador de texto | 30 h | $ 30.000 |\n| III | Hoja de cálculo | 40 h | $ 40.000 |\n| IV | Presentación con diapositivas | 10 h | $ 45.000 |",
+  "imagen_pie": "",
+  "enunciado": "La empresa pagará $4.200.000 por capacitar a los trabajadores de la dependencia “Insumos” en el módulo I, ¿cuántos empleados tiene esta dependencia?",
+  "opciones": {
+   "A": "Entre 20 y 30 trabajadores.",
+   "B": "Entre 41 y 60 trabajadores.",
+   "C": "Entre 61 y 90 trabajadores.",
+   "D": "Entre 80 y 120 trabajadores."
+  },
+  "clave": "C",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-004|p02",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Para capacitar en informática básica a los trabajadores de algunas dependencias de una empresa, se contrata una institución que ofrece un plan educativo de 4 módulos (ver la tabla). La capacitación de cada módulo se hace con cursos de mínimo 20 y máximo 30 personas, de la misma dependencia.",
+  "recurso": "| Módulo | Nombre del módulo | Intensidad horaria | Valor por hora |\n|---|---|---|---|\n| I | Fundamentación | 40 h | $ 35.000 |\n| II | Procesador de texto | 30 h | $ 30.000 |\n| III | Hoja de cálculo | 40 h | $ 40.000 |\n| IV | Presentación con diapositivas | 10 h | $ 45.000 |",
+  "imagen_pie": "",
+  "enunciado": "Si se les cobrara a los 50 trabajadores de la dependencia “Recursos Humanos” la capacitación del módulo II, y todos pagaran el mismo valor, ¿cuánto debería pagar cada uno por esa capacitación?",
+  "opciones": {
+   "A": "$ 18.000",
+   "B": "$ 36.000",
+   "C": "$ 450.000",
+   "D": "$ 900.000"
+  },
+  "clave": "B",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-004|p03",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Para capacitar en informática básica a los trabajadores de algunas dependencias de una empresa, se contrata una institución que ofrece un plan educativo de 4 módulos (ver la tabla). La capacitación de cada módulo se hace con cursos de mínimo 20 y máximo 30 personas, de la misma dependencia.",
+  "recurso": "| Módulo | Nombre del módulo | Intensidad horaria | Valor por hora |\n|---|---|---|---|\n| I | Fundamentación | 40 h | $ 35.000 |\n| II | Procesador de texto | 30 h | $ 30.000 |\n| III | Hoja de cálculo | 40 h | $ 40.000 |\n| IV | Presentación con diapositivas | 10 h | $ 45.000 |",
+  "imagen_pie": "",
+  "enunciado": "La empresa paga $ 900.000 por la capacitación de los 40 funcionarios de la dependencia “Importaciones”. De acuerdo con el valor pagado, ¿cuál de los siguientes módulos corresponde al tomado por la dependencia \"Importaciones\"?",
+  "opciones": {
+   "A": "I.",
+   "B": "II.",
+   "C": "III.",
+   "D": "IV."
+  },
+  "clave": "D",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-007|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 7. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 7 (ICFES).",
+  "enunciado": "La figura muestra el portalápices de Eliécer. Él sabe que es posible colocar un caucho de 18 cm de perímetro alrededor de la base sin estirarlo, pero a medida que sube el caucho por el portalápices, este se estira hasta que, en la boca del portalápices, su perímetro es 24 cm. Caucho estirado, en la boca del portalápices. Caucho sin estirar, en la base del portalápices. El portalápices tiene base y boca cuadrada, por lo cual Eliécer afirma: “Como los perímetros de la base y la boca del portalápices están en relación =, el área de la base debe ser también tres cuartas partes del área de la boca del portalápices”. ¿Es verdadera esta afirmación?",
+  "opciones": {
+   "A": "No, porque la medición se realiza con el mismo caucho y, por tanto, las áreas de la base y la boca deben ser iguales.",
+   "B": "Sí, porque el caucho se estira dependiendo del área que encierre, por lo que las relaciones de las áreas y los perímetros son iguales.",
+   "C": "No, porque la relación obtenida se cumple para las longitudes de los lados, pero al calcular las áreas, la razón obtenida se eleva al cuadrado.",
+   "D": "Sí, porque como las figuras son semejantes, todas sus medidas deben tener la misma razón que los perímetros."
+  },
+  "clave": "C",
+  "competencia": "argumentacion",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-008|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 8. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Un grupo de montañistas sabe que cada vez que aumenta la altitud en 100 m, la temperatura disminuye en 1 °C. Si el grupo se encuentra a una altitud de 1.000 m, donde la temperatura es de 20 °C, ¿cuál de las siguientes expresiones les permite determinar la temperatura que habrá cuando se encuentren a 4.000 m de altitud?",
+  "opciones": {
+   "A": "Temperatura = \\frac{Altitud}{100} + 10",
+   "B": "Temperatura = − Altitud × 100 + 30",
+   "C": "Temperatura = − \\frac{Altitud}{100} + 30",
+   "D": "Temperatura = Altitud × 100 + 10"
+  },
+  "clave": "C",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-009|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, W y Z, un comerciante utiliza tres camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a $ 400.000 la tonelada de banano y a $ 500.000 la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.",
+  "recurso": "| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Pago por trabajador por viaje | Costo transporte por camión |\n|---|---|---|---|---|\n| W | $ 1.000.000 | $ 1.300.000 | $ 150.000 | $ 180.000 |\n| Z | $ 1.200.000 | $ 1.350.000 | $ 180.000 | $ 200.000 |",
+  "imagen_pie": "",
+  "enunciado": "Una persona afirma que para el comerciante es más rentable vender 6 toneladas de mango en la ciudad Z que en la ciudad W. ¿Por qué la afirmación de esta persona es correcta?",
+  "opciones": {
+   "A": "Porque el dinero recibido en la venta del producto en la ciudad Z es mayor que el recibido en la ciudad W.",
+   "B": "Porque la diferencia entre el precio de venta por tonelada es mayor que la diferencia entre el costo de transporte por camión.",
+   "C": "Porque la diferencia entre las ventas totales en cada ciudad es mayor que la diferencia entre los gastos totales.",
+   "D": "Porque el dinero total gastado en empleados y transporte es mayor en la ciudad W que en la ciudad Z."
+  },
+  "clave": "C",
+  "competencia": "argumentacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-009|p02",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, W y Z, un comerciante utiliza tres camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a $ 400.000 la tonelada de banano y a $ 500.000 la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.",
+  "recurso": "| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Pago por trabajador por viaje | Costo transporte por camión |\n|---|---|---|---|---|\n| W | $ 1.000.000 | $ 1.300.000 | $ 150.000 | $ 180.000 |\n| Z | $ 1.200.000 | $ 1.350.000 | $ 180.000 | $ 200.000 |",
+  "imagen_pie": "",
+  "enunciado": "Los tres (3) camiones se cargan con 5 toneladas de banano cada uno para venderse en la ciudad W. El comerciante necesita conocer la ganancia al hacer este negocio, ejecutando el siguiente procedimiento: Paso 1. Halla el número de toneladas de banano que hay en los 3 camiones. Paso 2. Halla la diferencia entre el precio de venta de una tonelada de banano en la ciudad W y el precio de compra. Paso 3. Multiplica los valores hallados en los pasos 1 y 2. Paso 4. Encuentra los costos totales de transporte y le suma el pago total de los trabajadores en los tres viajes. Paso 5. Halla la diferencia entre el valor obtenido en el paso 3 y el paso 4. ¿Cuál es la ganancia que obtiene el comerciante?",
+  "opciones": {
+   "A": "$ 5.670.000",
+   "B": "$ 5.970.000",
+   "C": "$ 7.470.000",
+   "D": "$ 8.010.000"
+  },
+  "clave": "C",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-009|p03",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, W y Z, un comerciante utiliza tres camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a $ 400.000 la tonelada de banano y a $ 500.000 la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.",
+  "recurso": "| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Pago por trabajador por viaje | Costo transporte por camión |\n|---|---|---|---|---|\n| W | $ 1.000.000 | $ 1.300.000 | $ 150.000 | $ 180.000 |\n| Z | $ 1.200.000 | $ 1.350.000 | $ 180.000 | $ 200.000 |",
+  "imagen_pie": "",
+  "enunciado": "Para diciembre, el comerciante decidió que por cada 5 toneladas del producto transportado en camión y vendido en alguna de las ciudades, cada uno de los dos empleados necesarios por camión recibirá un bono de 0,3 % del dinero recibido en la venta de esas 5 toneladas. En ese mes, dos empleados transportaron y vendieron 47 toneladas de mango a la ciudad W. Para hallar el bono recibido por cada uno de ellos, se ejecutó el siguiente procedimiento: Paso 1. Se dividió el número de toneladas vendidas entre 5 y se halló su residuo. Paso 2. Se restó del número de toneladas vendidas, el valor obtenido en el paso 1. Paso 3. Se multiplicó el valor obtenido en el paso 2 por el valor de venta de la tonelada del producto. Paso 4. Al valor obtenido en el paso 3, se le sacó el 0,3 %. ¿De que valor fue, aproximadamente, el bono recibido por cada empleado?",
+  "opciones": {
+   "A": "526.000 pesos.",
+   "B": "175.000 pesos.",
+   "C": "148.000 pesos.",
+   "D": "87.000 pesos."
+  },
+  "clave": "B",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-009|p04",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, W y Z, un comerciante utiliza tres camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a $ 400.000 la tonelada de banano y a $ 500.000 la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.",
+  "recurso": "| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Pago por trabajador por viaje | Costo transporte por camión |\n|---|---|---|---|---|\n| W | $ 1.000.000 | $ 1.300.000 | $ 150.000 | $ 180.000 |\n| Z | $ 1.200.000 | $ 1.350.000 | $ 180.000 | $ 200.000 |",
+  "imagen_pie": "Opciones gráficas de la pregunta 12 (ICFES).",
+  "enunciado": "Si se transportan 7 toneladas de fruta a la ciudad W y 10 toneladas de fruta a la ciudad Z, ¿cuál es la gráfica que muestra correctamente la relación de costos por ciudad?",
+  "opciones": {
+   "A": "Gráfica A",
+   "B": "Gráfica B",
+   "C": "Gráfica C",
+   "D": "Gráfica D"
+  },
+  "clave": "B",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-009|p05",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Para transportar mango y banano desde un pueblo cercano a dos ciudades, W y Z, un comerciante utiliza tres camiones con capacidad de 5 toneladas cada uno; por cada camión contrata dos trabajadores en cada viaje. El comerciante compra a $ 400.000 la tonelada de banano y a $ 500.000 la de mango. En la tabla se muestra el precio de venta por tonelada de cada producto y los gastos de transporte y de trabajadores para cada ciudad.",
+  "recurso": "| Ciudad | Precio de venta tonelada de banano | Precio de venta tonelada de mango | Pago por trabajador por viaje | Costo transporte por camión |\n|---|---|---|---|---|\n| W | $ 1.000.000 | $ 1.300.000 | $ 150.000 | $ 180.000 |\n| Z | $ 1.200.000 | $ 1.350.000 | $ 180.000 | $ 200.000 |",
+  "imagen_pie": "",
+  "enunciado": "Durante enero, el comerciante vendió 100 toneladas de mango y 50 de banano, y contrató 10 trabajadores. ¿Qué se puede determinar con esta información?",
+  "opciones": {
+   "A": "La ganancia de los productores.",
+   "B": "El pago que recibirá cada trabajador en enero.",
+   "C": "Los costos totales del comerciante.",
+   "D": "El número mínimo de viajes que se realizaron desde el pueblo."
+  },
+  "clave": "D",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-014|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 14. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Si en un rectángulo se aumenta la longitud de uno de sus lados en 100 %, ¿Qué se puede concluir de su área?",
+  "opciones": {
+   "A": "Aumenta en un 50 %.",
+   "B": "Se duplica.",
+   "C": "No cambia.",
+   "D": "Aumenta en 100 unidades."
+  },
+  "clave": "B",
+  "competencia": "formulacion",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-015|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 15. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 15 (ICFES).",
+  "enunciado": "Las sombras proyectadas por dos postes paralelos de 10 metros y 5 metros se muestran en la figura. El ángulo entre la acera horizontal y la sombra del poste 1 es α = 30°. De acuerdo con esto, se puede afirmar que el ángulo entre la acera horizontal y la sombra del poste 2 es",
+  "opciones": {
+   "A": "β = 5°",
+   "B": "β = 15°",
+   "C": "β = 30°",
+   "D": "β = 60°"
+  },
+  "clave": "C",
+  "competencia": "argumentacion",
+  "contenido": "Relaciones de paralelismo y ortogonalidad entre rectas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-016|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 16. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Una escuela de natación cuenta con un total de 16 estudiantes. Para las clases se usan 2 piscinas con distinta profundidad. Por seguridad, las personas con una estatura inferior a 1,80 m se envían a la piscina menos profunda, y las demás, a la más profunda. Un día, el director de la escuela escucha que el promedio de estatura de las 16 personas es 1,70 m e insiste en aumentar la cantidad de alumnos para que el promedio sea 1,80 m, afirmando que de esta manera se logrará igualar la cantidad de personas en las dos piscinas. ¿Por qué es errónea la afirmación del director?",
+  "opciones": {
+   "A": "Porque las 16 personas se encuentran actualmente en la piscina menos profunda. El director de la escuela debe aceptar otros 16 alumnos con una estatura superior a 1,80 m.",
+   "B": "Porque con el promedio es imposible determinar la cantidad de personas en las piscinas. Es necesario utilizar otras medidas, como la estatura máxima o mínima de las personas, en lugar de esta.",
+   "C": "Porque incrementar el promedio a 1,80 m es insuficiente. El director de la escuela debe aceptar más estudiantes con una altura de 1,80 m hasta que la cantidad de alumnos sea igual en ambas piscinas.",
+   "D": "Porque aunque el promedio de estatura de las 16 personas sea inferior a 1,80 m, no significa que la cantidad de personas en las piscinas sea diferente."
+  },
+  "clave": "D",
+  "competencia": "argumentacion",
+  "contenido": "Promedio y rango estadístico"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-017|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 17. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 17 (ICFES).",
+  "enunciado": "La longitud de las aristas de la caja de la figura son l, a y h. ¿Cuál de las siguientes expresiones determina la longitud total de las aristas de la caja?",
+  "opciones": {
+   "A": "l·a·h",
+   "B": "4·l·a·h",
+   "C": "l + a + h",
+   "D": "4l + 4a + 4h"
+  },
+  "clave": "D",
+  "competencia": "formulacion",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-018|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 18. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 18 (ICFES).",
+  "enunciado": "Un barco navega entre dos faros, ubicados en la parte inferior de la figura. En el instante en que el ángulo formado entre el barco, el faro superior y cualquiera de los otros faros es de 45°, ¿cuál es la distancia x entre el faro superior y el barco?",
+  "opciones": {
+   "A": "x = \\frac{2 sen(30º)}{sen(45º)}",
+   "B": "x = \\frac{2 sen(60º)}{sen(45º)}",
+   "C": "x = \\frac{sen(60º)}{sen(75º)}",
+   "D": "x = \\frac{sen(30º)}{sen(60º)}"
+  },
+  "clave": "C",
+  "competencia": "formulacion",
+  "contenido": "Relaciones de paralelismo y ortogonalidad entre rectas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-019|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 19. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "En una feria robótica, el robot P y el robot Q disputan un juego de tenis de mesa. En el momento que el marcador se encuentra 7 a 2 a favor del robot P, estos se reprograman de tal forma que por cada 2 puntos que anota el robot P, el robot Q anota 3. ¿Cuál de las siguientes ecuaciones permite determinar cuándo igualará en puntos el robot Q al robot P?",
+  "opciones": {
+   "A": "\\frac{3}{2}·x = 0. Donde x es la cantidad de puntos que anotará P.",
+   "B": "7 + x = \\frac{3}{2}·x + 2. Donde x es la cantidad de puntos que anotará P.",
+   "C": "7 + 3x = 2 + 2y. Donde x es la cantidad de puntos que anotará P, y y es la cantidad de puntos que anotará Q.",
+   "D": "x + y = 7 + 2. Donde x es la cantidad de puntos que anotará P, y y es la cantidad de puntos que anotará Q."
+  },
+  "clave": "B",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-020|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 20. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "| Año | Gasto en publicidad* | Ganancia obtenida* |\n|---|---|---|\n| 2020 | 200 | 8.000 |\n| 2021 | 280 | 10.400 |\n| 2022 | 250 | 9.500 | \\* Datos en millones de pesos.",
+  "imagen_pie": "",
+  "enunciado": "La tabla presenta la información sobre el gasto en publicidad y las ganancias de una empresa durante los años 2020 a 2022. ¿Cuál es la función que representa la ganancia obtenida G, en millones de pesos, en función del gasto en publicidad p?",
+  "opciones": {
+   "A": "G(p) = 30p + 2.000",
+   "B": "G(p) = 10p",
+   "C": "G(p) = 40p",
+   "D": "G(p) = 40p − 800"
+  },
+  "clave": "A",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-021|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 21. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "En una tienda se venden mesas a $ 40.000 y sillas a $ 20.000. El dueño de la tienda olvidó registrar la cantidad total de mesas y sillas que se vendieron, pero sabe que los ingresos por ventas del mes fueron de $ 1.400.000 y que se vendieron 3 veces más sillas que mesas. Para determinar la cantidad vendida de cada artículo, siendo M la cantidad de mesas y S la de sillas vendidas, representó la información con las siguientes ecuaciones: Ecuación 1. 40.000M + 20.000S = 1.400.000 Ecuación 2. M = 3S ¿Las ecuaciones representan correctamente la situación?",
+  "opciones": {
+   "A": "No, porque aunque la ecuación 1 relaciona cada precio con la variable adecuada de forma correcta, la ecuación 2 significa que se venden 3 veces más mesas que sillas.",
+   "B": "Sí, porque la ecuación 1 relaciona cada precio con la variable adecuada y la ecuación 2 tiene en cuenta que la cantidad de sillas es 3 veces mayor que la de mesas.",
+   "C": "No, porque aunque la ecuación 2 tiene en cuenta que la cantidad de sillas es 3 veces mayor que la de mesas, en la ecuación 1 los precios deberían estar dividiendo y no multiplicando.",
+   "D": "Sí, porque al solucionar las dos ecuaciones se obtiene un número entero, lo cual es consistente con las condiciones iniciales del problema."
+  },
+  "clave": "A",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-022|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 22. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 22 (ICFES).",
+  "enunciado": "La línea punteada en la figura muestra un corte realizado a un triángulo. El corte es paralelo a la base y corta por la mitad a la altura, h, que es perpendicular a la base. h Para realizar el corte, se determinó la altura del triángulo usando la fórmula sen(45°) =; luego √2 sen(45°) = ≈ 0,71, ¿cuál fue, aproximadamente, la distancia a la que se cortó la altura del se dividió h entre dos. Realizando este procedimiento, y teniendo en cuenta que triángulo?",
+  "opciones": {
+   "A": "85 cm.",
+   "B": "60 cm.",
+   "C": "42 cm.",
+   "D": "30 cm."
+  },
+  "clave": "C",
+  "competencia": "interpretacion",
+  "contenido": "Relaciones de paralelismo y ortogonalidad entre rectas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-023|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 23. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 23 (ICFES).",
+  "enunciado": "Un cartabón es una plantilla que se utiliza en dibujo técnico y que tiene forma de triángulo rectángulo escaleno, de modo que su hipotenusa mide el doble del cateto de menor longitud. Si el cateto más largo de un cartabón mide 32 centímetros, como muestra la figura, ¿cuál de las siguientes medidas corresponde a su cateto menor?",
+  "opciones": {
+   "A": "16 cm",
+   "B": "\\frac{32}{√3} cm",
+   "C": "27 cm",
+   "D": "\\frac{64}{√3} cm"
+  },
+  "clave": "B",
+  "competencia": "interpretacion",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-024|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 24. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 24 (ICFES).",
+  "enunciado": "Una profesora de Matemáticas le entrega a sus estudiantes un cuadrado cuya área es 1 dm². En el cuadrado se encuentra la construcción de la Figura 1, donde P, Q, R y S son los puntos medios de cada lado. La profesora les pide calcular el área del paralelogramo sombreado, para lo cual Eloísa razona: «Si se mueven los triángulos de las esquinas es posible obtener una figura con cuatro paralelogramos congruentes al sombreado» (Figura 2). Eloísa concluye: «Como el área de esta figura es igual al área del cuadrado inicial, cada paralelogramo tiene un área de \\frac{1}{4} dm²». La profesora le responde: «Excelente idea; usa una estrategia similar para hallar el área del cuadrado sombreado en la Figura 3. Recuerda que el cuadrado grande tiene 1 dm² de área». ¿Cuál es el área del cuadrado sombreado en la Figura 3?",
+  "opciones": {
+   "A": "\\frac{1}{9} dm²",
+   "B": "\\frac{1}{8} dm²",
+   "C": "\\frac{1}{6} dm²",
+   "D": "\\frac{1}{5} dm²"
+  },
+  "clave": "D",
+  "competencia": "formulacion",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-025|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 25. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "El sistema de comunicaciones de un hotel utiliza los dígitos 2, 3, 4 y 5 para asignar un número de extensión telefónica de 4 dígitos diferentes a cada habitación. ¿Cuántas habitaciones del hotel pueden tener extensión telefónica?",
+  "opciones": {
+   "A": "24",
+   "B": "56",
+   "C": "120",
+   "D": "256"
+  },
+  "clave": "A",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-026|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 26. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 26 (ICFES).",
+  "enunciado": "A continuación, se muestran los resultados de una encuesta que indagó sobre el parque automotor del transporte intermunicipal en Colombia. Según la información anterior, ¿cuál de las siguientes afirmaciones es verdadera?",
+  "opciones": {
+   "A": "La mayor parte del parque automotor son automóviles, camionetas y camperos.",
+   "B": "La mitad del parque automotor corresponde a automóviles, camionetas y camperos.",
+   "C": "La mayor parte del parque automotor son buses, microbuses y busetas.",
+   "D": "La mitad del parque automotor corresponde a buses, microbuses y busetas."
+  },
+  "clave": "C",
+  "competencia": "argumentacion",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-027|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 27. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Una prueba atlética tiene un récord mundial de 10,49 segundos y un récord olímpico de 10,50 segundos. ¿Es posible que un atleta registre un tiempo, en el mismo tipo de prueba, que rompa el récord olímpico pero no el mundial?",
+  "opciones": {
+   "A": "Sí, porque puede registrar, por ejemplo, un tiempo de 10,497 segundos, que está entre los dos tiempos récord.",
+   "B": "Sí, porque puede registrar un tiempo menor que 10,4 y marcaría un nuevo récord.",
+   "C": "No, porque no existe un registro posible entre los dos tiempos récord.",
+   "D": "No, porque cualquier registro menor que el récord olímpico va a ser menor que el récord mundial."
+  },
+  "clave": "A",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-028|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 28. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "| | Curso 11A | Curso 11B | Total |\n|---|---|---|---|\n| Número de mujeres | 22 | 23 | 45 |\n| Número de hombres | 18 | 12 | 30 |\n| Total | 40 | 35 | 75 |",
+  "imagen_pie": "",
+  "enunciado": "En una institución educativa hay dos cursos en grado undécimo. El número de hombres y mujeres de cada curso se relaciona en la tabla: Curso 11A Curso 11B Total Número de mujeres Número de hombres Total La probabilidad de escoger un estudiante de grado undécimo, de esta institución, que sea mujer es de. Si se sabe que uno de los valores de esta razón es el número total de mujeres, ¿Cuál es el otro valor?",
+  "opciones": {
+   "A": "El número total de estudiantes de grado undécimo.",
+   "B": "El número total de hombres de grado undécimo.",
+   "C": "El número total de mujeres del curso 11 B.",
+   "D": "El número total de hombres del curso 11 A."
+  },
+  "clave": "A",
+  "competencia": "formulacion",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-029|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 29. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 29 (ICFES).",
+  "enunciado": "Para fijar un aviso publicitario se coloca sobre un muro una escalera a 12 metros del suelo, como se muestra en la figura. ¿Cuál es el coseno del ángulo θ que forman el suelo y la escalera?",
+  "opciones": {
+   "A": "\\frac{12}{13}",
+   "B": "\\frac{12}{5}",
+   "C": "\\frac{5}{13}",
+   "D": "\\frac{13}{5}"
+  },
+  "clave": "C",
+  "competencia": "formulacion",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-030|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 30. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 30 (ICFES).",
+  "enunciado": "En la tabla se presentan las cartas que conforman una baraja de póquer. Si la probabilidad de escoger una carta que cumpla dos características determinadas es cero, ¿cuáles características podrían ser?",
+  "opciones": {
+   "A": "Ser una carta negra y ser un número par.",
+   "B": "Ser una carta roja y ser de picas.",
+   "C": "Ser una carta de corazones y ser un número impar.",
+   "D": "Ser una carta roja K y ser de diamantes."
+  },
+  "clave": "B",
+  "competencia": "formulacion",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-031|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 31. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "(x + 2)(x + 3) = 5(x + 3). Un profesor de Matemáticas les pide a sus estudiantes solucionar la siguiente ecuación: María, Nelson y Óscar realizan, cada uno, los siguientes procedimientos: x2 + 5x + 6 = 5x + 15 (x + 2)(x + 3) − 5(x + 3) = 0 x + 2 + x + 3 = 5 + x + 3 María Nelson Óscar x2 + 6 = 15 (x + 3)[(x + 2) − 5] = 0 2x + 5 = x + 8 2x − x = 8 − 5 x2 = 15 − 6 (x + 3)(x − 3) = 0 x = 3 x2 = 9 x2 − 9 = 0 x = ±3 x2 = 9 x = ±3 ¿Cuál(es) estudiante(s) desarrolló(aron) un procedimiento correcto para solucionar la ecuación?",
+  "opciones": {
+   "A": "Solo Nelson y Óscar.",
+   "B": "Solo María y Nelson.",
+   "C": "Solamente Óscar.",
+   "D": "Solamente María."
+  },
+  "clave": "B",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-032|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 32. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Un trapecio isósceles es un trapecio cuyos lados no paralelos son congruentes. En un plano cartesiano se dibuja un trapecio isósceles de modo que el eje y divide al trapecio en dos figuras iguales. Si las coordenadas de dos de los vértices del trapecio son (−4, 2) y (−2, 8), ¿cuáles son las coordenadas de los otros dos vértices?",
+  "opciones": {
+   "A": "(8, 2) y (2, 4)",
+   "B": "(2, 8) y (4, 2)",
+   "C": "(−2, −4) y (−8, −2)",
+   "D": "(−4, −2) y (−2, −8)"
+  },
+  "clave": "B",
+  "competencia": "interpretacion",
+  "contenido": "Sistemas de coordenadas cartesianas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-033|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 33. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 33 (ICFES).",
+  "enunciado": "En una fábrica se aplica una encuesta a los empleados para saber el medio de transporte que usan para llegar al trabajo, y luego decidir si se implementa un servicio de ruta. Los resultados mostraron, entre otras, estas tres conclusiones sobre un grupo de 100 empleados que viven cerca de la fábrica y que se desplazan únicamente en bus o a pie: » El 60 % del grupo son mujeres. » El 20 % de las mujeres se desplazan en bus. » El 40 % de los hombres se desplazan caminando. ¿Cuál de las siguientes tablas representa correctamente la información obtenida de ese grupo?",
+  "opciones": {
+   "A": "En bus: 40 hombres y 60 mujeres; caminando: 60 hombres y 40 mujeres.",
+   "B": "En bus: 34 hombres y 12 mujeres; caminando: 16 hombres y 38 mujeres.",
+   "C": "En bus: 0 hombres y 20 mujeres; caminando: 40 hombres y 40 mujeres.",
+   "D": "En bus: 24 hombres y 12 mujeres; caminando: 16 hombres y 48 mujeres."
+  },
+  "clave": "D",
+  "competencia": "argumentacion",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-034|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 34. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Una regla usada en física indica que, para aumentar el nivel de intensidad del sonido en 10 dB (dB es decibelios, la unidad de medida del nivel de intensidad del sonido), es necesario que la intensidad medida se multiplique por 10. Ramiro es el encargado de aumentar en 20 dB la medida del nivel de intensidad del sistema de sonido de un evento y, según su interpretación de la regla, multiplica por 20 la intensidad actual del sistema. ¿Es correcta su interpretación?",
+  "opciones": {
+   "A": "No, porque la regla no considera aumentos de 20 dB, solamente de 10 dB; no hay consideraciones para aumentos mayores.",
+   "B": "Sí, porque la regla presentada indica que para aumentar en x unidades el nivel de la medida de intensidad se agrega x a la intensidad.",
+   "C": "No, porque aumentar 20 dB equivale a aumentar 10 dB dos veces, es decir, multiplicar por 10 la intensidad dos veces; en total, multiplicar por 100.",
+   "D": "Sí, porque el resultado de multiplicar dos veces por 10 la intensidad es multiplicarla por 20; así, se ahorra un paso y obtiene el resultado correcto."
+  },
+  "clave": "C",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-035|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 35. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "En una librería se ofrece un descuento del 10 % sobre el precio original de todos los libros impresos. Juan tiene un cupón de descuento adicional del 10 % sobre el precio de venta, el cual incluye el descuento inicial. Para saber cuánto debe pagar por un libro cuyo precio original es de $ 50, Juan efectúa el siguiente procedimiento: Paso 1. Multiplica el precio original del libro por 9. Paso 2. Divide el resultado del paso 1 entre 10. Paso 3. Multiplica el resultado del paso 2 por 10. Paso 4. Divide el resultado del paso 3 entre 100. ¿En cuál paso del procedimiento hay un error?",
+  "opciones": {
+   "A": "En el paso 1, porque el precio de venta es el 90 % del precio original, por tanto, debe multiplicarse por 90 y no por 9.",
+   "B": "En el paso 3, porque el precio final es el 90 % del precio de venta, por tanto, debe multiplicarse por 90 y no por 10.",
+   "C": "En el paso 2, porque para calcular el precio al aplicar un porcentaje de descuento es necesario dividir entre 100 y no entre 10.",
+   "D": "En el paso 4, porque solo es necesario dividir una vez para calcular el precio final; es suficiente con la división del paso 2."
+  },
+  "clave": "B",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-036|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 36. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "En una bolsa hay 3 bolas rojas, 3 negras y 12 blancas. Una persona afirma que al sacar una bola al azar, los tres colores tienen la misma probabilidad de salir. ¿Es verdadera esta afirmación?",
+  "opciones": {
+   "A": "Sí, pues el número de bolas de cada color no importa.",
+   "B": "No, pues no se sabe el número total de bolas en la bolsa.",
+   "C": "No, pues hay más bolas de un color que de los otros dos.",
+   "D": "Sí, pues las bolas están repartidas de igual manera."
+  },
+  "clave": "C",
+  "competencia": "argumentacion",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-037|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 37. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Sobre una circunferencia de centro O se localizan dos puntos P y P’ diferentes. De las siguientes, ¿cuál figura NO puede resultar al unir entre sí los tres puntos P, P’ y O?",
+  "opciones": {
+   "A": "Un triángulo isósceles.",
+   "B": "Un radio de la circunferencia.",
+   "C": "Un triángulo equilátero.",
+   "D": "Un diámetro de la circunferencia."
+  },
+  "clave": "B",
+  "competencia": "interpretacion",
+  "contenido": "Relaciones de paralelismo y ortogonalidad entre rectas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-038|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 38. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Carolina administra una pizzería y, registró en una tabla la información correspondiente a los pedidos realizados por los 110 clientes que entraron a la pizzería el domingo. Clientes que eligieron bebida caliente Clientes que eligieron bebida fría Clientes que eligieron pizza Clientes que eligieron bebida caliente y bebida fría Con la información de la tabla, ¿cuáles de los siguientes datos se pueden calcular?",
+  "opciones": {
+   "A": "El total de clientes que eligieron pizza y también bebida caliente.",
+   "B": "El total de clientes que eligieron pizza o bebida caliente.",
+   "C": "El total de clientes que solo eligieron pizza.",
+   "D": "El total de clientes que solo eligieron bebida fría."
+  },
+  "clave": "C",
+  "competencia": "formulacion",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-039|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 39. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Un sistema de información requiere que los usuarios ingresen una contraseña de solo tres caracteres de entre las 26 letras posibles, en minúscula o mayúscula y los 10 dígitos del 0 al 9. Un ingeniero propone las siguientes posibles restricciones para la contraseña: Restricción R1: utilizar tres dígitos cualesquiera. Restricción R2: utilizar tres dígitos distintos. Restricción R3: utilizar una letra mayúscula, luego una minúscula y al final un dígito. Restricción R4: utilizar una letra cualquiera, mayúscula o minúscula, y luego dos dígitos. Si se calcula el número de posibles contraseñas de acuerdo con cada una de las restricciones, ¿cuál es el orden de las restricciones, de menor a mayor, según el número de posibles contraseñas?",
+  "opciones": {
+   "A": "R1, R2, R4 y R3.",
+   "B": "R1, R2, R3 y R4.",
+   "C": "R2, R1, R4 y R3.",
+   "D": "R2, R3, R1 y R4."
+  },
+  "clave": "C",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-040|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 40. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Se puede encontrar números racionales mayores que un número entero k, de manera que sean cada vez más cercanos a él, calculando k + \\frac{1}{j} (con j entero positivo). Cuanto más grande sea j, más cercano a k será el racional construido. ¿Cuántos números racionales se pueden construir cercanos a k y menores que k + \\frac{1}{11}?",
+  "opciones": {
+   "A": "10, que es la cantidad de racionales menores que 11.",
+   "B": "Una cantidad infinita, pues existen infinitos números enteros mayores que 11.",
+   "C": "11, que es el número que equivale en este caso a j.",
+   "D": "Uno, pues el racional más cercano a k se halla con j = 10, es decir, con k + 0,1."
+  },
+  "clave": "B",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-041|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 41. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Un terreno con forma triangular se debe encerrar, cumpliendo con los siguientes requerimientos: Requerimiento 1. Uno de sus ángulos interiores debe ser de 90°. Requerimiento 2. Dos lados deben medir 7 metros y el otro debe medir 18 metros. Requerimiento 3. Uno de sus ángulos interiores debe ser menor que 45°. Requerimiento 4. La suma de sus ángulos interiores debe ser de 180°. ¿Cuál de los requerimientos es imposible de cumplir?",
+  "opciones": {
+   "A": "Requerimiento 1.",
+   "B": "Requerimiento 2.",
+   "C": "Requerimiento 3.",
+   "D": "Requerimiento 4."
+  },
+  "clave": "B",
+  "competencia": "formulacion",
+  "contenido": "Desigualdad triangular"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-042|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 42. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 42 (ICFES).",
+  "enunciado": "En la figura se representa una cancha de fútbol con las medidas de sus lados. Un arquitecto realiza una maqueta del diseño de la cancha, con medida de los lados cien veces menor que las medidas originales. ¿Cuál de los siguientes diseños representa correctamente las medidas de la maqueta?",
+  "opciones": {
+   "A": "6 × 10⁻² metros y 1 × 10⁻² metros",
+   "B": "6 × 10⁻² centímetros y 1 × 10⁻² centímetros",
+   "C": "6 × 10¹ metros y 1 × 10² metros",
+   "D": "6 × 10¹ centímetros y 1 × 10² centímetros"
+  },
+  "clave": "D",
+  "competencia": "interpretacion",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-043|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 43. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Opciones gráficas de la pregunta 43 (ICFES).",
+  "enunciado": "El área de los rectángulos que se pueden construir a partir del origen, los ejes y un punto que pertenece a la gráfica de la función f(x) = \\frac{5}{x}, donde x > 0, se describe con la expresión A(x) = x·f(x). ¿Cuál de las siguientes gráficas corresponde a A(x)?",
+  "opciones": {
+   "A": "Gráfica A",
+   "B": "Gráfica B",
+   "C": "Gráfica C",
+   "D": "Gráfica D"
+  },
+  "clave": "B",
+  "competencia": "interpretacion",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-044|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 44. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "Material original del cuadernillo (ver imagen).",
+  "imagen_pie": "Material gráfico original de la pregunta 44 (ICFES).",
+  "enunciado": "En un parque hay una rueda giratoria de 3 m de radio. La rueda está diseñada para 10 personas, cada una en un sector circular de igual área, como muestra la figura. Para determinar el área que le corresponde a cada persona, se divide 2π entre 10 lo que determina el ángulo θ de cada sector y se usa la fórmula del área de un sector circular S: θ S = r2 donde r es el radio de la circunferencia. Utilizando una aproximación de π = 3, ¿cuál es el área aproximada que le corresponde a cada persona?",
+  "opciones": {
+   "A": "3,6 m2",
+   "B": "2,7 m2",
+   "C": "9,0 m2",
+   "D": "1,8 m2"
+  },
+  "clave": "B",
+  "competencia": "formulacion",
+  "contenido": "Relaciones de paralelismo y ortogonalidad entre rectas"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-045|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 45. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Un colegio necesita enviar 5 estudiantes como representantes a un foro sobre la contaminación del medio ambiente. Se decidió que 2 estudiantes sean de grado décimo y 3 de grado undécimo. En décimo hay 5 estudiantes preparados para el foro y en undécimo hay 4. ¿Cuántos grupos diferentes pueden formarse para enviar al foro?",
+  "opciones": {
+   "A": "9",
+   "B": "14",
+   "C": "20",
+   "D": "40"
+  },
+  "clave": "D",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-046|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 46. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "En una feria, un niño recibe como premio una consola de videojuegos si gana en cada uno de los siguientes juegos: Juego 1. Gana si al lanzar un dado obtiene un número par (la probabilidad de ganar es de ). Juego 2. Gana si logra sacar la única pelota amarilla que hay en una bolsa que contiene 6 pelotas en total (la probabilidad de ganar es de ). Para hallar la probabilidad de ganar la consola de videojuegos se proponen los siguientes procedimientos: Procedimiento 1. Sumar las probabilidades de ganar en los dos juegos. Procedimiento 2. Multiplicar las probabilidades de ganar en los dos juegos. Procedimiento 3. Restarle a 1 la probabilidad de perder en al menos uno de los dos juegos. Procedimiento 4. Restarle a 1 la probabilidad de perder exactamente en un juego. ¿Cuáles de los anteriores procedimientos permiten hallar la probabilidad de ganar la consola de videojuegos?",
+  "opciones": {
+   "A": "1 y 3.",
+   "B": "1 y 4.",
+   "C": "2 y 3.",
+   "D": "2 y 4."
+  },
+  "clave": "C",
+  "competencia": "formulacion",
+  "contenido": "Diferentes tipos de representación de datos (tablas y gráficas)"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-047|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 47. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "La expresión 10³ = I/I₀ relaciona la sonoridad de un sonido de 30 decibeles con su intensidad (I) y la menor intensidad (I₀) que percibe el oído humano. ¿Cuántas veces es el valor de I respecto a I₀?",
+  "opciones": {
+   "A": "Una milésima.",
+   "B": "Un tercio.",
+   "C": "Tres veces.",
+   "D": "Mil veces."
+  },
+  "clave": "D",
+  "competencia": "formulacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ },
+ {
+  "id": "sit-icfes-mate-2026-marzo-048|p01",
+  "prueba": "matematicas",
+  "grado": 11,
+  "contexto": "Cuadernillo de preguntas Saber 11.º 2026, prueba de Matemáticas, pregunta 48. Resuelve el ejercicio con los datos que aparecen en el enunciado.",
+  "recurso": "",
+  "imagen_pie": "",
+  "enunciado": "Entre los 16 estudiantes de un salón de clases se va a rifar una boleta para ingresar a un parque de diversiones. Cada estudiante debe escoger un número del 3 al 18. El sorteo se efectúa de la siguiente manera: se depositan 6 balotas en una urna, cada una numerada del 1 al 6; se extrae una balota, se mira el número y se vuelve a depositar en la urna. El experimento se repite dos veces más. La suma de los tres puntajes obtenidos determina el número ganador de la rifa. Si en la primera extracción del sorteo se obtuvo 2, ¿por qué es más probable que el estudiante que escogió el número 10 gane la rifa a que la gane el estudiante con el número 7?",
+  "opciones": {
+   "A": "Porque al ser mayor el número escogido, es mayor la probabilidad de ganar.",
+   "B": "Porque el primer estudiante tiene una posibilidad más de ganar que el segundo.",
+   "C": "Porque es más probable seguir obteniendo números pares.",
+   "D": "Porque es mayor la diferencia entre 10 y 18 que entre 2 y 7."
+  },
+  "clave": "B",
+  "competencia": "argumentacion",
+  "contenido": "Los números racionales expresados como fracciones, razones, números decimales o porcentajes"
+ }
+]

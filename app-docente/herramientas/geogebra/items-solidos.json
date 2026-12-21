@@ -1,0 +1,550 @@
+[
+ {
+  "titulo": "Volumen de un cubo",
+  "contexto": "En una feria matemática se construyó un dado gigante cúbico. Las medidas en centímetros aparecen en la figura y se usarán para forrar sus caras con papel.",
+  "enunciado": "¿Cuál es el volumen del cubo de la figura?",
+  "opciones": {
+   "A": "64 cm³",
+   "B": "16 cm³",
+   "C": "96 cm³",
+   "D": "65 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El volumen de un cubo es lado al cubo: 4³ = 4 × 4 × 4 = 64 cm³.",
+  "distractores": {
+   "B": "Confunde el volumen con el área de una sola cara.",
+   "C": "Calcula el área de una cara y no la multiplica por las seis.",
+   "D": "Multiplica solo cuatro caras laterales y olvida las tapas."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 4 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g8-01",
+  "grado": 8,
+  "dificultad": "baja",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Superficie de un cubo",
+  "contexto": "En una empresa de mudanzas se empacan objetos en cajas de cartón cuya forma aparece en la figura; las medidas están dadas en centímetros y sirven para calcular cuánto ocupa cada caja.",
+  "enunciado": "¿Cuál es el área total (superficie) del cubo de la figura?",
+  "opciones": {
+   "B": "150 cm²",
+   "A": "125 cm²",
+   "C": "25 cm²",
+   "D": "100 cm²"
+  },
+  "clave_resp": "B",
+  "justificacion": "El cubo tiene 6 caras cuadradas iguales. Cada cara mide 5² = 25 cm², así que el área total es 6 × 25 = 150 cm².",
+  "distractores": {
+   "A": "Confunde el volumen con el área de una sola cara.",
+   "C": "Calcula el área de una cara y no la multiplica por las seis.",
+   "D": "Multiplica solo cuatro caras laterales y olvida las tapas."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "b1=Segment((0,0,6),(6,0,6))",
+   "b2=Segment((6,0,6),(6,6,6))",
+   "b3=Segment((6,6,6),(0,6,6))",
+   "b4=Segment((0,6,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((6,0,0),(6,0,6))",
+   "v3=Segment((6,6,0),(6,6,6))",
+   "v4=Segment((0,6,0),(0,6,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado = 5 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g8-02",
+  "grado": 8,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un prisma rectangular",
+  "contexto": "En la construcción de un muro se usan ladrillos con la forma que muestra la figura; el maestro anotó el largo, el ancho y la altura en centímetros para cotizar el material.",
+  "enunciado": "¿Cuál es el volumen del prisma rectangular de la figura?",
+  "opciones": {
+   "C": "72 cm³",
+   "A": "12 cm³",
+   "B": "108 cm³",
+   "D": "13 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "El volumen de un prisma recto es área de la base por altura. La base mide 4 × 3 = 12 cm² y al multiplicar por la altura 6 cm se obtiene 72 cm³.",
+  "distractores": {
+   "A": "Calcula el área de la base y no la multiplica por la altura.",
+   "B": "Suma todas las medidas como si fuera un perímetro.",
+   "D": "Calcula el área total de las seis caras en lugar del volumen."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(4,0,0))",
+   "a2=Segment((4,0,0),(4,3,0))",
+   "a3=Segment((4,3,0),(0,3,0))",
+   "a4=Segment((0,3,0),(0,0,0))",
+   "b1=Segment((0,0,6),(4,0,6))",
+   "b2=Segment((4,0,6),(4,3,6))",
+   "b3=Segment((4,3,6),(0,3,6))",
+   "b4=Segment((0,3,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((4,0,0),(4,0,6))",
+   "v3=Segment((4,3,0),(4,3,6))",
+   "v4=Segment((0,3,0),(0,3,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "4 cm"
+   ],
+   [
+    "a2",
+    "3 cm"
+   ],
+   [
+    "v2",
+    "alto = 6 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g9-01",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un cilindro",
+  "contexto": "En la cocina del restaurante se compró un tarro cilíndrico para almacenar granos. La figura muestra el radio y la altura en centímetros tomados con una regla.",
+  "enunciado": "¿Cuál es el volumen del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "D": "62,8 cm³",
+   "A": "31,4 cm³",
+   "B": "12,56 cm³",
+   "C": "63,8 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "El volumen del cilindro es π × r² × h = 3,14 × 2² × 5 = 3,14 × 4 × 5 = 62,8 cm³.",
+  "distractores": {
+   "A": "Olvida elevar el radio al cuadrado o el factor 2 según la fórmula.",
+   "B": "Usa el área de la base como si fuera el volumen.",
+   "C": "Calcula el área del círculo de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "base=Circle((0,0,0),2.4)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(2.4,0,0))",
+   "sAltura=Segment((2.4,0,0),(2.4,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 2 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 5 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g9-02",
+  "grado": 9,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Área lateral de un cilindro",
+  "contexto": "En una finca del departamento se instaló un tanque cilíndrico para almacenar agua de lluvia. El administrador tomó las medidas en centímetros que aparecen en la figura para saber cuánta agua cabe.",
+  "enunciado": "¿Cuál es el área lateral del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "A": "150,72 cm²",
+   "B": "75,36 cm²",
+   "C": "226,08 cm²",
+   "D": "56,52 cm²"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área lateral del cilindro es 2 × π × r × h = 2 × 3,14 × 3 × 8 = 150,72 cm².",
+  "distractores": {
+   "B": "Olvida elevar el radio al cuadrado o el factor 2 según la fórmula.",
+   "C": "Usa el área de la base como si fuera el volumen.",
+   "D": "Calcula el área del círculo de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "base=Circle((0,0,0),2.25)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(2.25,0,0))",
+   "sAltura=Segment((2.25,0,0),(2.25,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 3 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 8 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-01",
+  "grado": 10,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un cono",
+  "contexto": "En la tienda escolar se venden conos de helado y la dueña quiere calcular cuánto producto cabe en cada cono; en la figura anotó el radio y la altura en centímetros.",
+  "enunciado": "¿Cuál es el volumen del cono de la figura? (usa π = 3,14)",
+  "opciones": {
+   "B": "37,68 cm³",
+   "A": "113,04 cm³",
+   "C": "12,56 cm³",
+   "D": "28,26 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El volumen del cono es un tercio del cilindro con la misma base y altura: π × r² × h ÷ 3 = 3,14 × 9 × 4 ÷ 3 = 37,68 cm³.",
+  "distractores": {
+   "A": "Calcula el volumen del cilindro completo y olvida dividir entre tres.",
+   "C": "Multiplica π por el radio y la altura sin elevar el radio al cuadrado.",
+   "D": "Calcula el área del círculo de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "base=Circle((0,0,0),3)",
+   "cono=Cone(base,4)",
+   "sRadio=Segment((0,0,0),(3,0,0))",
+   "sAltura=Segment((0,0,0),(0,0,4))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 3 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 4 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-02",
+  "grado": 10,
+  "dificultad": "media",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una pirámide",
+  "contexto": "Para la feria del colegio se va a armar una carpa con forma de pirámide de base cuadrada. En la figura aparecen las medidas en centímetros para calcular el espacio interior.",
+  "enunciado": "¿Cuál es el volumen de la pirámide de la figura?",
+  "opciones": {
+   "C": "60 cm³",
+   "A": "180 cm³",
+   "B": "10 cm³",
+   "D": "61 cm³"
+  },
+  "clave_resp": "C",
+  "justificacion": "El volumen de una pirámide es un tercio del área de la base por la altura: (6 × 6) × 5 ÷ 3 = 60 cm³.",
+  "distractores": {
+   "A": "Multiplica el área de la base por la altura y olvida dividir entre tres.",
+   "B": "Multiplica un solo lado por la altura en lugar del área de la base.",
+   "D": "Calcula el área de las cuatro caras laterales."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(6,0,0))",
+   "a2=Segment((6,0,0),(6,6,0))",
+   "a3=Segment((6,6,0),(0,6,0))",
+   "a4=Segment((0,6,0),(0,0,0))",
+   "e1=Segment((0,0,0),(3,3,5))",
+   "e2=Segment((6,0,0),(3,3,5))",
+   "e3=Segment((6,6,0),(3,3,5))",
+   "e4=Segment((0,6,0),(3,3,5))",
+   "sAltura=Segment((3,3,0),(3,3,5))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "lado de la base = 6 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 5 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g10-03",
+  "grado": 10,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de una esfera",
+  "contexto": "En la clase de educación física se infló un balón esférico. Los estudiantes midieron su radio en centímetros y lo anotaron en la figura para calcular cuánto aire contiene.",
+  "enunciado": "¿Cuál es el volumen de la esfera de la figura? (usa π = 3,14)",
+  "opciones": {
+   "D": "113,04 cm³",
+   "A": "84,78 cm³",
+   "B": "169,56 cm³",
+   "C": "114,04 cm³"
+  },
+  "clave_resp": "D",
+  "justificacion": "El volumen de la esfera es 4/3 × π × r³ = 4/3 × 3,14 × 27 = 113,04 cm³.",
+  "distractores": {
+   "A": "Olvida el factor 4/3 de la fórmula.",
+   "B": "Calcula la superficie de la esfera en lugar de su volumen.",
+   "C": "Duplica π en lugar de aplicar el factor 4/3."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "esf=Sphere((0,0,0),3)",
+   "sRadio=Segment((0,0,0),(3,0,0))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 3 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-01",
+  "grado": 11,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un prisma triangular",
+  "contexto": "En el polideportivo se construyó una rampa con forma de prisma triangular. Las medidas en centímetros aparecen en la figura y sirven para calcular el concreto utilizado.",
+  "enunciado": "¿Cuál es el volumen del prisma triangular de la figura?",
+  "opciones": {
+   "A": "120 cm³",
+   "B": "240 cm³",
+   "C": "12 cm³",
+   "D": "60 cm³"
+  },
+  "clave_resp": "A",
+  "justificacion": "El área del triángulo de la base es 6 × 4 ÷ 2 = 12 cm². Al multiplicarla por el largo del prisma, 10 cm, el volumen es 120 cm³.",
+  "distractores": {
+   "B": "Multiplica base, altura y largo sin dividir entre dos el triángulo.",
+   "C": "Se queda en el área del triángulo de la base.",
+   "D": "Multiplica la base por el largo y olvida la altura del triángulo."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "a1=Segment((0,0,0),(3.6,0,0))",
+   "a2=Segment((3.6,0,0),(0,2.4,0))",
+   "a3=Segment((0,2.4,0),(0,0,0))",
+   "b1=Segment((0,0,6),(3.6,0,6))",
+   "b2=Segment((3.6,0,6),(0,2.4,6))",
+   "b3=Segment((0,2.4,6),(0,0,6))",
+   "v1=Segment((0,0,0),(0,0,6))",
+   "v2=Segment((3.6,0,0),(3.6,0,6))",
+   "v3=Segment((0,2.4,0),(0,2.4,6))"
+  ],
+  "etiquetas": [
+   [
+    "a1",
+    "base = 6 cm"
+   ],
+   [
+    "a3",
+    "altura del triángulo = 4 cm"
+   ],
+   [
+    "v1",
+    "largo = 10 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-02",
+  "grado": 11,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ },
+ {
+  "titulo": "Volumen de un cilindro grande",
+  "contexto": "En una finca del departamento se instaló un tanque cilíndrico para almacenar agua de lluvia. El administrador tomó las medidas en centímetros que aparecen en la figura para saber cuánta agua cabe.",
+  "enunciado": "¿Cuál es el volumen del cilindro de la figura? (usa π = 3,14)",
+  "opciones": {
+   "B": "502,4 cm³",
+   "A": "125,6 cm³",
+   "C": "251,2 cm³",
+   "D": "50,24 cm³"
+  },
+  "clave_resp": "B",
+  "justificacion": "El volumen del cilindro es π × r² × h = 3,14 × 4² × 10 = 3,14 × 16 × 10 = 502,4 cm³.",
+  "distractores": {
+   "A": "Olvida elevar el radio al cuadrado o el factor 2 según la fórmula.",
+   "C": "Usa el área de la base como si fuera el volumen.",
+   "D": "Calcula el área del círculo de la base."
+  },
+  "competencia": "formulacion",
+  "evidencia": "2.2",
+  "categoria": "geometria",
+  "contenido": "Triángulos, círculos, paralelogramos, esferas, paralelepípedos rectos, cilindros y sus medidas",
+  "tipo_contenido": "generico",
+  "ggb": [
+   "base=Circle((0,0,0),2.4)",
+   "cil=Cylinder(base,6)",
+   "sRadio=Segment((0,0,0),(2.4,0,0))",
+   "sAltura=Segment((2.4,0,0),(2.4,0,6))"
+  ],
+  "etiquetas": [
+   [
+    "sRadio",
+    "radio = 4 cm"
+   ],
+   [
+    "sAltura",
+    "altura = 10 cm"
+   ]
+  ],
+  "modo": "solido",
+  "cuadrado": true,
+  "ventana": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "clave": "sit-math-sol-g11-03",
+  "grado": 11,
+  "dificultad": "alta",
+  "tipo_contexto": "laboral_ocupacional",
+  "afirmacion": "2"
+ }
+]

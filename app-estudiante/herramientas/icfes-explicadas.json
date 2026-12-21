@@ -1,0 +1,194 @@
+[
+ {
+  "prueba": "matematicas",
+  "numero": 1,
+  "clave": "B",
+  "competencia": "argumentacion",
+  "afirmacion_txt": "Valida procedimientos y  estrategias matemáticas utilizadas para dar solución a problemas. Evidencia: Establece la validez o pertinencia de una solución propuesta a un problema dado.",
+  "contexto": "De los 5 estudiantes de grado décimo preparados, se deben elegir 2, la cantidad total de posibilidades de elección es la combinación de 5 en 2: = = 10 ( ) 5 2 5! 2! 3! De los 4 estudiantes de grado undécimo preparados, se deben elegir 3, la cantidad total de posibilidades de elección es la combinación de 4 en 3: = = 4 ( ) 4 3 4! 3! 1! Finalmente, el total de grupos posibles de estudiantes preparados para asistir al foro es el producto entre la cantidad total de posibilidades de elegir 2 de 5 estudiantes de grado décimo y la cantidad total de posibilidades de elegir 3 de 4 estudiantes de grado undécimo, es decir, 10 x 4 = 40.",
+  "enunciado": "Entre los 16 estudiantes de un salón de clases se va a rifar una boleta para ingresar a un parque de diversiones. Cada estudiante debe escoger un número del 3 al 18. El sorteo se efectúa de la siguiente manera: se depositan 6 balotas en una urna, cada una numerada del 1 al 6; se extrae una balota, se mira el número y se vuelve a depositar en la urna. El experimento se repite dos veces más. La suma de los tres puntajes obtenidos determina el número ganador de la rifa. Si en la primera extracción del sorteo se obtuvo 2, es más probable que el estudiante que escogió el número 10 gane la rifa a que la gane el estudiante con el número 7, porque",
+  "opciones": {
+   "A": "al ser mayor el número escogido, es mayor la probabilidad de ganar",
+   "B": "el primer estudiante tiene una posibilidad más de ganar que el segundo",
+   "C": "es más probable seguir obteniendo números pares",
+   "D": "es mayor la diferencia entre 10 y 18 que entre 2 y 7"
+  },
+  "justificacion": "Un octágono regular es un polígono de ocho lados y ocho ángulos internos congruentes. La figura muestra un octágono regular inscrito en una circunferencia de radio 2. x =2sen45° Con la expresión se puede calcular en el octágono de la figura, la medida del sen67,5°",
+  "imagenes": [
+   "icfes-explicadas/matematicas-01/img1.jpg",
+   "icfes-explicadas/matematicas-01/img2.jpg",
+   "icfes-explicadas/matematicas-01/img3.png",
+   "icfes-explicadas/matematicas-01/img4.png",
+   "icfes-explicadas/matematicas-01/img5.png"
+  ],
+  "fuente": "ICFES. Preguntas explicadas Saber 11 (matematicas), pregunta 1."
+ },
+ {
+  "prueba": "lectura_critica",
+  "numero": 1,
+  "clave": "B",
+  "competencia": "",
+  "afirmacion_txt": "",
+  "contexto": "Esta pregunta se alinea con la afirmación 3, esto es, busca evaluar si el estudiante reflexiona a partir de un texto y evalúa su contenido. Específicamente, la pregunta se alinea con la siguiente evidencia: Reconoce las estrategias discursivas en un texto.",
+  "enunciado": "De acuerdo con el texto, ¿con qué propósito el autor introduce el relato sobre el anillo de Giges?",
+  "opciones": {
+   "A": "Promover en la audiencia la idea de que es más ventajoso para el bien común seguir el camino de la injusticia; pues, el caso de Gieges muestra cómo éste obtuvo beneficios injustamente gracias al anillo",
+   "B": "Convencer a la audiencia de que todo hombre cometerá injusticias cuando tenga la oportunidad; pues, como ilustra el caso de Giges, este cometió injusticias una vez descubrió el poder del anillo",
+   "C": "Reforzar en la audiencia la idea de que todos cometemos injusticias; ya que el caso de Giges ilustra cómo las personas aparentemente justas en realidad cometen grandes injusticias",
+   "D": "Persuadir a la audiencia de que actuar justamente requiere mucha fuerza de voluntad; ya que, como lo muestra el caso de Giges, la tentación derivada del poder del anillo doblegó su voluntad"
+  },
+  "justificacion": "Las preguntas de la prueba de lectura crítica se inscriben en tres niveles de dificultad: baja, media y alta. Estas dificultades dependen, entre otros factores, de las habilidades que se pretenden evaluar con la prueba y de la complejidad de los textos. A continuación, se exponen tres preguntas, una por cada nivel de dificultad, acompañadas de sugerencias para desarrollar las habilidades que se requieren para responderlas. Nadie es justo por voluntad, sino porque no tiene el poder de cometer injusticias. Esto lo percibiremos mejor si nos imaginamos las cosas del siguiente modo: demos tanto al justo como al injusto el poder de hacer lo que cada uno de ellos quiere, y a continuación sigámoslos para observar hasta dónde lo lleva a cada uno el deseo. Entonces, sorprenderemos al justo tomando el mismo camino que el injusto, siguiendo sus propios intereses, lo que toda criatura persigue por naturaleza como un bien, pero que la fuerza de la ley obliga a abandonar para seguir el camino del respeto por la igualdad. El poder del que hablo sería efectivo al máximo si aquellos hombres adquirieran una fuerza tal como la que se dice que cierta vez tuvo Giges, el antepasado del lidio. G",
+  "imagenes": [
+   "icfes-explicadas/lectura_critica-01/img1.jpg",
+   "icfes-explicadas/lectura_critica-01/img2.png",
+   "icfes-explicadas/lectura_critica-01/img3.png",
+   "icfes-explicadas/lectura_critica-01/img4.png",
+   "icfes-explicadas/lectura_critica-01/img5.png",
+   "icfes-explicadas/lectura_critica-01/img6.png",
+   "icfes-explicadas/lectura_critica-01/img7.png",
+   "icfes-explicadas/lectura_critica-01/img8.png",
+   "icfes-explicadas/lectura_critica-01/img9.png",
+   "icfes-explicadas/lectura_critica-01/img10.png"
+  ],
+  "fuente": "ICFES. Preguntas explicadas Saber 11 (lectura critica), pregunta 1."
+ },
+ {
+  "prueba": "lectura_critica",
+  "numero": 2,
+  "clave": "A",
+  "competencia": "",
+  "afirmacion_txt": "",
+  "contexto": "Específicamente, se pregunta por el papel que juega el relato de Giges en el argumento que esgrime en La república Glaucón, el hermano mayor de Platón.",
+  "enunciado": "¿Cuál de las siguientes afirmaciones contradice las ideas que presenta el autor?",
+  "opciones": {
+   "A": "Algunas personas actúan justamente, a pesar de poder actuar de manera injusta",
+   "B": "La injusticia, contrariamente a la justicia, es natural en el ser humano",
+   "C": "Actuar con justicia brinda menos ventajas que hacerlo con injusticia",
+   "D": "La injusticia, contrariamente a la justicia, se comete voluntariamente"
+  },
+  "justificacion": "Los estudiantes que eligieron la opción A, probablemente centraron su lectura en un elemento local, sin articularlo correctamente con el resto del escrito, pues, aunque al final de este se habla sobre la utilidad de obrar injustamente, la utilidad se refiere a los intereses individuales, no a los comunes. Los alumnos que eligieron la opción C no reconocieron las estrategias discursivas en el texto ni la tesis central del texto. El relato de Giges no intenta demostrar que todos obramos injustamente, sino que, si tuviéramos la oportunidad de hacerlo, lo haríamos. Finalmente, quienes eligieron la opción D quizás se guiaron solo por la palabra inicial, pues el relato de Giges efectivamente busca “persuadir”. No obstante, el relato no busca persuadir sobre la importancia de la fuerza de voluntad a la hora de obrar justamente, sino que, si actuamos justamente, es solo debido a las restricciones impuestas por las leyes. De nuevo, se centran en un elemento local sin articularlo con el contexto completo. Sugerencias Para desarrollar la habilidad que evalúa esta pregunta, se sugiere: 1. Analizar la estructura de diferentes tipos de textos, de tal manera que se identifiquen claramente",
+  "imagenes": [
+   "icfes-explicadas/lectura_critica-02/img1.png",
+   "icfes-explicadas/lectura_critica-02/img2.png",
+   "icfes-explicadas/lectura_critica-02/img3.png",
+   "icfes-explicadas/lectura_critica-02/img4.png"
+  ],
+  "fuente": "ICFES. Preguntas explicadas Saber 11 (lectura critica), pregunta 2."
+ },
+ {
+  "prueba": "lectura_critica",
+  "numero": 3,
+  "clave": "C",
+  "competencia": "",
+  "afirmacion_txt": "",
+  "contexto": "Esta pregunta se corresponde con la afirmación 2, esto es, busca evaluar si el estudiante Comprende cómo se articulan las partes de un texto para darle un sentido global. Específicamente, la pregunta se alinea con la siguiente evidencia: Comprende las relaciones entre diferentes partes o enunciados de un texto. A mucha gente le gusta ver en los cuadros lo que también le gustaría ver en la realidad. Se trata de una preferencia perfectamente comprensible. A todos nos atrae lo bello en la naturaleza y agradecemos a los artistas que lo recojan en sus obras. Esos mismos artistas no nos censurarían por nuestros gustos. Cuando el gran artista flamenco Rubens dibujó a su hijo, estaba orgulloso de sus agradables acciones y deseaba que también nosotros admiráramos al pequeño. Pero esta inclinación a los temas bonitos y atractivos puede convertirse en nociva si nos conduce a rechazar obras que representan asuntos menos agradables. El gran pintor alemán Alberto Durero seguramente dibujó a su madre con tanta devoción y cariño como Rubens a su hijo. Su verista estudio de la vejez y la decrepitud puede producirnos tan viva impresión que nos haga apartar los ojos de él y, sin embargo, si reaccionamos contra esta primera aversión, quedaremos recompensados con creces, pues el dibujo de Durero, en su tremenda sinceridad, es una gran obra. En efecto, de pronto descubrimos que la hermosura de un cuadro no reside realmente en la belleza de su tema. No sé si los golfillos que el pintor español Murillo se complacía en pintar eran estrictamente bellos o no, pero tal como fueron pintados por él, poseen desde luego gran encanto.",
+  "enunciado": "En el texto, el autor hace referencia a Rubens para mostrar que",
+  "opciones": {
+   "A": "a todos nos atrae lo bello y, por fortuna, el arte lo recoge en la pintura",
+   "B": "el público siempre exige que el artista refleje la realidad en los cuadros",
+   "C": "algunos artistas plasman en sus obras lo que nos gusta ver en la realidad",
+   "D": "la inclinación en el arte por los temas bonitos y atractivos es bastante nociva. Específicamente, con la siguiente evidencia: Identifica y caracteriza las ideas o afirmaciones presentes en un texto informativo. En este caso, el autor escribe que nos gusta lo bello y que nos gusta verlo reflejado en el arte. Luego afirma que Rubens retrató a su hijo, y que lo retrató con agradables facciones (es bello) y que podemos ver dichas facciones reflejadas en su obra. Así pues, de dicha afirmación se infiere que algunos autores (al menos uno) plasman lo bello en su obra, y que nos gusta ver lo bello en la realidad"
+  },
+  "justificacion": "Los estudiantes que eligieron la opción B identificaron una afirmación compatible con las ideas expuestas en el texto. Platón escribe que todas las criaturas por naturaleza persiguen sus propios intereses como un bien y, si la satisfacción de los propios intereses desemboca en una injusticia, podría llegar a concluirse que la injusticia, contrariamente a la justicia, es natural en el ser humano. Con respecto a la opción D, se puede decir que es incorrecta porque el enunciado pregunta por una afirmación que contradiga lo dicho por Platón y, en este caso, la afirmación coincide con lo expuesto en el texto. En este fragmento, Platón da por sentado que la injusticia se comete voluntariamente. Sugerencias Para desarrollar la habilidad que evalúa esta pregunta, se sugiere: 1. Analizar la estructura de diferentes textos argumentativos con sus estudiantes, de tal manera que se identifiquen las ideas o tesis centrales que estos textos defienden. 2. Discutir acerca de varios textos argumentativos y proponer afirmaciones que contradigan o concuerden con aquellas expuestas en los textos. 3. A la hora de escribir un texto argumentativo, realizar previamente un plan de trabajo en el que",
+  "imagenes": [
+   "icfes-explicadas/lectura_critica-03/img1.png",
+   "icfes-explicadas/lectura_critica-03/img2.png",
+   "icfes-explicadas/lectura_critica-03/img3.png",
+   "icfes-explicadas/lectura_critica-03/img4.png",
+   "icfes-explicadas/lectura_critica-03/img5.png",
+   "icfes-explicadas/lectura_critica-03/img6.png"
+  ],
+  "fuente": "ICFES. Preguntas explicadas Saber 11 (lectura critica), pregunta 3."
+ },
+ {
+  "prueba": "sociales_ciudadanas",
+  "numero": 1,
+  "clave": "B",
+  "competencia": "interpretacion",
+  "afirmacion_txt": "Contextualiza y evalúa usos de fuentes y argumentos.  Evidencia: Evalúa posibilidades y limitaciones del uso de una fuente para apoyar argumentos o explicaciones.",
+  "contexto": "Esta pregunta presenta la posición de dos personas que se pronuncian, por razones distintas, a favor del vegetarianismo. Como argumento a favor del vegetarianismo, una persona afirma que consumir carne es nocivo para los humanos, porque el animal, del cual se obtiene la carne, sufre en el proceso, y esto produce energías negativas que se transmiten al consumidor y perjudican su salud. Otra persona, igualmente a favor del vegetarianismo, sostiene que el consumo de productos de origen animal es un acto amoral, en la medida en que es el resultado del abuso e insensibilidad del ser humano ante los demás seres vivos. De acuerdo con lo anterior, ¿cuál de las siguientes afirmaciones sobre la relación entre las opiniones presentadas NO es correcta? A. Son similares, porque ambas van en contra del consumo de carne. B. Son complementarias, porque ambas promueven el vegetarianismo cuando argumentan la obligación de proteger a los animales. C. Son diferentes, porque la primera aboga por la salud del ser humano y la segunda, por el bienestar de los animales.",
+  "enunciado": "D. Son disímiles, porque la primera se centra en cómo el animal afecta al ser humano y la segunda, en cómo el ser humano afecta al animal.",
+  "opciones": {
+   "B": "Esta afirmación NO puede derivarse correctamente de la información presentada. Del hecho de que ambas personas se pronuncien a favor del vegetarianismo, NO se deduce que lo están promoviendo. Esta es, por lo tanto, la respuesta correcta. La opción",
+   "A": "Esta afirmación puede realizarse a la luz de la información presentada. Es cierto que las dos personas que debaten se pronuncian a favor del vegetarianismo. Esto equivale a decir que ambas se oponen al consumo de carne. La opción",
+   "C": "Esta afirmación también puede realizarse a partir de la información descrita. La primera persona que debate a favor del vegetarianismo, en efecto, sustenta su argumento en los efectos nocivos para la salud de los consumidores de carne. La segunda persona incorpora criterios éticos en favor de los animales en su argumentación. Luego, su preocupación no es por los efectos que trae consigo el consumo de carne para la salud humana, sino el bienestar de los animales. La opción",
+   "D": "Esta afirmación se deriva correctamente de la información presentada. Si bien ambas personas se manifiestan a favor del vegetarianismo, difieren en las razones por las cuales lo hacen. La primera persona resalta los efectos del consumo de carne animal sobre el ser humano. La segunda, enfatiza en lo que califica como amoral e insensible con los animales en lo que se refiere al consumo de carne"
+  },
+  "justificacion": "Esta pregunta presenta la posición de dos personas que se pronuncian, por razones distintas, a favor del vegetarianismo. Como argumento a favor del vegetarianismo, una persona afirma que consumir carne es nocivo para los humanos, porque el animal, del cual se obtiene la carne, sufre en el proceso, y esto produce energías negativas que se transmiten al consumidor y perjudican su salud. Otra persona, igualmente a favor del vegetarianismo, sostiene que el consumo de productos de origen animal es un acto amoral, en la medida en que es el resultado del abuso e insensibilidad del ser humano ante los demás seres vivos. De acuerdo con lo anterior, ¿cuál de las siguientes afirmaciones sobre la relación entre las opiniones presentadas NO es correcta?",
+  "imagenes": [
+   "icfes-explicadas/sociales_ciudadanas-01/img1.jpg",
+   "icfes-explicadas/sociales_ciudadanas-01/img2.png",
+   "icfes-explicadas/sociales_ciudadanas-01/img3.png",
+   "icfes-explicadas/sociales_ciudadanas-01/img4.png",
+   "icfes-explicadas/sociales_ciudadanas-01/img5.png"
+  ],
+  "fuente": "ICFES. Preguntas explicadas Saber 11 (sociales ciudadanas), pregunta 1."
+ },
+ {
+  "prueba": "sociales_ciudadanas",
+  "numero": 2,
+  "clave": "C",
+  "competencia": "interpretacion",
+  "afirmacion_txt": "Contextualiza y evalúa usos de fuentes y argumentos. Evidencia: Inscribe una fuente primaria dada en un contexto económico, político o cultural.",
+  "contexto": "La pregunta indaga por un enunciado que puede afirmarse a partir del debate presentado en el párrafo inmediatamente anterior. Dado que se solicita identificar cuál de las opciones de respuesta NO es correcta, es de esperarse que haya tres afirmaciones que pueden realizarse y una que no. La afirmación que NO puede realizarse a partir de la información presentada es la opción correcta. Este fragmento describe un suceso central en la historia política y social de Colombia, sin enunciarlo. Lea atentamente el siguiente fragmento: Es posible y conveniente para la nación y para el conservatismo buscar un entendimiento claro y firme con el Partido Liberal sobre la única base que éste somete a su consideración y a la discusión de todos los colombianos: la de que se regrese a la normalidad institucional mediante un acuerdo de los dos partidos tradicionales, que agrupan a la casi totalidad de colombianos en sus filas, por el cual se haga imposible que el gobierno civil y nacional que haya de suceder al de las Fuerzas Armadas se convierta en una hegemonía de partido, y recaiga la nación en los peligros y las tragedias anteriores. En esta pregunta se afirma que el fragmento anterior se refiere a un momento histórico particular y se le pide al estudiante identificar las razones por las cuales esa afirmación es verdadera. A partir del contenido de este fragmento, se puede afirmar que este pertenece al periodo del Frente Nacional en Colombia, porque A. el autor propone un acuerdo entre los partidos tradicionales como alternativa política ante la amenaza del fascismo, la dictadura militar y los totalitarismos. B. da cuenta de la voluntad de paz y conciliación de los colombianos en el periodo de la dictadura de las Fuerzas Armadas, encabezadas por el general Rojas Pinilla. C. da cuenta del acuerdo realizado por los partidos tradicionales como salida a la crisis social producida por la violencia y los sectarismos bipartidistas de la década de los años 1950.",
+  "enunciado": "D. el autor advierte de los peligros inherentes a un modelo democrático electoral polarizado por dos partidos políticos tradicionales, antagónicos y excluyentes.",
+  "opciones": {
+   "C": "Esta opción responde adecuadamente a la pregunta formulada, puede derivarse correctamente del contexto presentado y expone de manera general el propósito y marco temporal que animó la constitución del Frente Nacional (1958-1974). La opción",
+   "A": "No hay nada en el contexto presentado que permita inferir que el autor está proponiendo un acuerdo entre partidos por las razones aquí enunciadas. La opción",
+   "B": "Este enunciado presenta un desfase temporal entre la dictadura de Rojas Pinilla (1953-1957) y el periodo y propósitos que animaron el Frente Nacional, posterior a la dictadura. La opción",
+   "D": "Al igual que las demás opciones incorrectas, esta afirmación tampoco puede realizarse a partir de la información contenida en el fragmento presentado"
+  },
+  "justificacion": "La pregunta indaga por un enunciado que puede afirmarse a partir del debate presentado en el párrafo inmediatamente anterior. Dado que se solicita identificar cuál de las opciones de respuesta NO es correcta, es de esperarse que haya tres afirmaciones que pueden realizarse y una que no. La afirmación que NO puede realizarse a partir de la información presentada es la opción correcta. Este fragmento describe un suceso central en la historia política y social de Colombia, sin enunciarlo. Lea atentamente el siguiente fragmento: Es posible y conveniente para la nación y para el conservatismo buscar un entendimiento claro y firme con el Partido Liberal sobre la única base que éste somete a su consideración y a la discusión de todos los colombianos: la de que se regrese a la normalidad institucional mediante un acuerdo de los dos partidos tradicionales, que agrupan a la casi totalidad de colombianos en sus filas, por el cual se haga imposible que el gobierno civil y nacional que haya de suceder al de las Fuerzas Armadas se convierta en una hegemonía de partido, y recaiga la nación en los peligros y las tragedias anteriores. En esta pregunta se afirma que el fragmento ant",
+  "imagenes": [
+   "icfes-explicadas/sociales_ciudadanas-02/img1.png",
+   "icfes-explicadas/sociales_ciudadanas-02/img2.png",
+   "icfes-explicadas/sociales_ciudadanas-02/img3.png",
+   "icfes-explicadas/sociales_ciudadanas-02/img4.png"
+  ],
+  "fuente": "ICFES. Preguntas explicadas Saber 11 (sociales ciudadanas), pregunta 2."
+ },
+ {
+  "prueba": "sociales_ciudadanas",
+  "numero": 3,
+  "clave": "C",
+  "competencia": "pensamiento_social",
+  "afirmacion_txt": "Comprende modelos conceptuales, sus características y contextos de aplicación.  Evidencia: Conoce el modelo de Estado Social de Derecho y su aplicación en Colombia.",
+  "contexto": "En este contexto se presentan los intereses contrapuestos de dos actores involucrados en la decisión de construir una represa, y el consenso al llegan luego de debatir y conciliar. El Gobierno decidió construir una represa que es indispensable para generar electricidad para todo el país. La represa solo puede construirse en un sitio en el que hay un asentamiento indígena. En principio, al hacer las consultas respectivas con esta comunidad, ellos se negaban a la construcción de la represa. Sin embargo, después de un largo proceso de conciliación con la comunidad, se acordó la construcción de la represa y que los indígenas se asentaran en otro territorio. Según la Constitución política de Colombia, en esta situación, el Gobierno A. actuó en contra de los derechos de las comunidades indígenas. B. favoreció a la comunidad indígena en contra del interés general. C. mostró respeto por la comunidad indígena y actuó pensando en el bien común.",
+  "enunciado": "D. debió hacer una consulta popular para resolver este problema.",
+  "opciones": {
+   "C": "Esta es la opción de respuesta correcta pues en efecto el gobierno privilegió en su accionar el bien común. Al mismo tiempo se mostró respetuoso con la posición enunciada por la comunidad indígena involucrada. La reubicación de esta comunidad fue producto de un largo proceso de conciliación. La opción",
+   "A": "La información presentada en el contexto contradice esta afirmación. El gobierno evidenció con su actuar que respeta los derechos de las comunidades y por esta misma razón inició procesos de consulta para conocer sus opiniones. La opción",
+   "B": "El interés del gobierno fue claramente formulado: generar electricidad para todo el país. Luego del proceso de conciliación con la comunidad se decidió construir la represa y reubicar a la comunidad indígena. Por lo tanto, el gobierno NO actuó en contra del interés general como se afirma en esta opción de respuesta, sino en favor de él. La opción",
+   "D": "Si bien las consultas populares son un mecanismo de participación consagrado en la Constitución al que puede apelarse para que los ciudadanos decidamos sobre el destino del territorio que habitamos, esta opción de respuesta no responde a la pregunta formulada. La pregunta es por la actuación del gobierno en el caso particular en el enunciado, no sobre aquello que debió, o no debió hacer. Por lo tanto, esta opción de respuesta es incorrecta"
+  },
+  "justificacion": "En este contexto se presentan los intereses contrapuestos de dos actores involucrados en la decisión de construir una represa, y el consenso al llegan luego de debatir y conciliar. El Gobierno decidió construir una represa que es indispensable para generar electricidad para todo el país. La represa solo puede construirse en un sitio en el que hay un asentamiento indígena. En principio, al hacer las consultas respectivas con esta comunidad, ellos se negaban a la construcción de la represa. Sin embargo, después de un largo proceso de conciliación con la comunidad, se acordó la construcción de la represa y que los indígenas se asentaran en otro territorio. Según la Constitución política de Colombia, en esta situación, el Gobierno",
+  "imagenes": [
+   "icfes-explicadas/sociales_ciudadanas-03/img1.png",
+   "icfes-explicadas/sociales_ciudadanas-03/img2.png",
+   "icfes-explicadas/sociales_ciudadanas-03/img3.png",
+   "icfes-explicadas/sociales_ciudadanas-03/img4.png"
+  ],
+  "fuente": "ICFES. Preguntas explicadas Saber 11 (sociales ciudadanas), pregunta 3."
+ },
+ {
+  "prueba": "ingles",
+  "numero": 1,
+  "clave": "D",
+  "competencia": "",
+  "afirmacion_txt": "",
+  "contexto": "Sin embargo, aunque las tres opciones estén bien escritas, el estudiante debe seleccionar la opción que conteste la pregunta. En este caso, es la opción B, que responde sobre el costo de la sombrilla. A. Just a minute. B. Do it this way. C. Think about it. Respuesta: 0. A B C La opción A se refiere a algo que un vendedor puede preguntar al comprador después de haber seleccionado un artículo. La opción C puede ser algo que el vendedor dice al comprador cuando este último va a pagar. Con el fin de contestar de manera correcta las preguntas de parte 6, es necesario que el estudiante lea el texto completo, comprenda la idea general e identifique los aspectos y detalles más relevantes del mismo. Esto debido a que las preguntas exigen una comprensión inferencial del texto presentado. Lea el texto y responda la pregunta. En la pregunta 7, marque A, B, C o D en su hoja de respuestas. Para responder la primera pregunta, el estudiante debe haber comprendido la idea general del texto y la intención del autor.",
+  "enunciado": "7. What is the writer trying to do in this article?",
+  "opciones": {
+   "A": "convince people to buy a Colombian coffee farm",
+   "B": "tell readers torun a coffee business in Colombia",
+   "C": "invite tourists to write about places they visit in Colombia",
+   "D": "encourage tourists to visit Colombia Las opciones A, B y C hacen referencia a ideas mencionadas en el texto por el autor; por ejemplo, en el segundo párrafo se describe una finca cafetera pero el autor no pretende convencer a su lector de comprarla ni de administrarla. Por otro lado, en la opción C se habla de escribir sobre sitios turísticos de Colombia pero en el texto no se invita a que el lector escriba sobre ellos. PARTE 6 Únicamente la opción D recoge el propósito del autor, el cual es motivar a su lector a que visite Colombia"
+  },
+  "justificacion": "En las preguntas de la parte 1, el estudiante debe relacionar 5 definiciones con un conjunto de 7 palabras disponibles. La opción H no se utiliza pues es la respuesta del ejemplo. Es importante tener en cuenta que en esta parte, no se utilizan 2 de esas palabras. Lea las descripciones de la columna de la izquierda (1 - 5). ¿Cuál palabra de la columna de la derecha (A - G) concuerda con cada descripción? La opción H se usa para el ejemplo. Sobran dos opciones más. En este ejemplo de la parte 1, las definiciones pertenecen a 'prendas de vestir y accesorios'. En las preguntas 1 - 5, marque la letra correcta A - G en su hoja de respuestas. Clothes and accessories Ejemplo: 0. When you wear this, people can’t see your hair very well. Respuesta: 0. A B H G F E D C En la primera pregunta, se describe un objeto que suele ser usado por mujeres y que ellas usan para llevar sus cosas. 1. A woman carries her things in one of these. 2. Many girls wear this when they don't want to wear trousers. 3. With this, your neck won't be cold. Pregunta 1, clave: B 4. When people can't see well, they need these. 5. These are for your feet. PARTE 1 E. skirt F. socks G. watch H. hat Esta",
+  "imagenes": [
+   "icfes-explicadas/ingles-01/img1.png",
+   "icfes-explicadas/ingles-01/img2.png"
+  ],
+  "fuente": "ICFES. Preguntas explicadas Saber 11 (ingles), pregunta 1."
+ }
+]
