@@ -8,8 +8,8 @@ Todo lo que hay que pegar en Play Console cuando la cuenta de desarrollador est�
 |---|---|
 | Nombre (máx. 30) | `Simulacro Saber 11` |
 | Nombre del paquete | `com.bancosaber11.simulacro` |
-| Versión a subir | `1.26.0` (versionCode 46) |
-| Archivo | `apk/Simulacro-Saber11-1.26.0.aab` (94 600 778 B, firmado en release) |
+| Versión a subir | `1.27.0` (versionCode 47) |
+| Archivo | `apk/Simulacro-Saber11-1.27.0.aab` (99 091 310 B, firmado en release, con AdMob) |
 | Categoría | Educación |
 | Tipo | Aplicación (gratis) |
 | Correo de contacto | correo-de-contacto@ejemplo.com |
@@ -97,12 +97,21 @@ node herramientas/capturas-play.mjs /tmp/capturas https://localhost:8443/
 **Clasificación de contenido:** cuestionario de siempre; respuesta esperada «Apto para todos»
 (tiene preguntas de examen, no contenido sensible; admite usuarios de todas las edades).
 
-**Anuncios:** la app **no contiene anuncios** (marcar «No»).
+**Anuncios:** desde la 1.27.0 la app **sí contiene anuncios** (marcar «Sí»). Es un único anuncio
+con recompensa de **AdMob** (app `ca-app-pub-6530488241169693~3696995289`, unidad
+`ca-app-pub-6530488241169693/8430447217`): solo aparece si el estudiante pulsa «Ver un anuncio
+y recuperar 1 ⚡» cuando se queda sin energías, y se pide siempre **no personalizado** porque la
+app la usan menores.
 
 **Audiencia / Público objetivo:** estudiantes de secundaria. Al declarar que la app atiende
 menores hay que completar el formulario de *Contenido para niños* y aplicar la política de
-familias: aquí la app no muestra publicidad, no tiene compras, no pide datos de contacto y no
-tiene chats, así que no debería tener problema.
+familias: aquí no hay compras, no se piden datos de contacto, no hay chats y la publicidad es
+solo la de AdMob (SDK certificado) con anuncios no personalizados.
+
+**Estado de comerciante:** con publicidad la cuenta pasa a **comerciante** (app financiada con
+anuncios), así que el nombre legal, la dirección y el teléfono de contacto aparecen en la ficha
+pública. Es irreversible sin quitar los anuncios: si algún día se vuelve a una versión sin
+publicidad, hay que actualizar la declaración otra vez.
 
 **Seguridad de los datos (Data safety):**
 
@@ -113,8 +122,9 @@ tiene chats, así que no debería tener problema.
 | ¿Se comparten con terceros? | No |
 | ¿Cifrado en tránsito? | Sí |
 | ¿El usuario puede pedir borrado? | Sí (desde *Mi cuenta → Cerrar sesión* y *Borrar mis puntos*) |
-| ¿Se usa para publicidad? | No |
+| ¿Se usa para publicidad? | Sí, solo por el SDK de AdMob: anuncios **no personalizados** (ID de publicidad para frecuencia y antifraude) |
 | ¿Se recopila información de salud, ubicación o contactos? | No |
+| Identificadores del dispositivo | Sí, los del SDK de AdMob (ver arriba) |
 
 ## Comprobación de actualizaciones (ya incluida)
 
@@ -142,7 +152,7 @@ estén listas, *Crear app* se desbloquea: subir el AAB y pegar esta ficha.
 
 ## Notas técnicas antes de subir
 
-- **Firma:** el AAB `apk/Simulacro-Saber11-1.26.0.aab` ya va firmado con la *release key* de
+- **Firma:** el AAB `apk/Simulacro-Saber11-1.27.0.aab` ya va firmado con la *release key* de
   `apk/llaves/banco-saber11-release.jks` (SHA-1 `52:09:4C:26:…`). Activar **Play App Signing** al
   subir: Google guarda la clave de firma y la de subida queda solo en `apk/llaves/`. Si se pierde
   el keystore sin Play App Signing, la app no se puede volver a actualizar.

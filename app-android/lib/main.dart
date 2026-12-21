@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 
@@ -16,10 +17,16 @@ import 'package:webview_flutter/webview_flutter.dart';
 /// está hecha para usarse sin conexión.
 
 /// Versión de ESTA compilación. Tiene que coincidir con `version:` del pubspec.
-const String kVersion = '1.26.0';
+const String kVersion = '1.27.0';
 
 /// Dónde se publican las versiones (repositorio público de GitHub).
 const String kRepo = 'desarrolloiovt/simulacro-saber11';
+
+/// AdMob (cuenta iovalenciat@gmail.com): app «Simulacro Saber 11» y su unidad
+/// recompensada, la que recupera 1 energía cuando el estudiante se queda en 0.
+/// Los anuncios se piden siempre NO personalizados: la app la usan menores.
+const String kAdMobAppId = 'ca-app-pub-6530488241169693~3696995289';
+const String kUnidadRecompensada = 'ca-app-pub-6530488241169693/8430447217';
 
 /// Datos de la última versión publicada.
 class VersionPublicada {
@@ -80,7 +87,36 @@ Future<VersionPublicada?> buscarVersion() async {
   }
 }
 
-void main() => runApp(const SimulacroApp());
+void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  prepararAnuncios();
+  runApp(const SimulacroApp());
+}
+
+/// Consentimiento (UMP) e inicio del SDK de anuncios.
+/// Si el usuario no da consentimiento o el formulario falla, la app sigue
+/// funcionando igual: solo no se sirven anuncios.
+Future<void> prepararAnuncios() async {
+  final ConsentInformation consentimiento = ConsentInformation.instance;
+  Future<void> iniciar() async {
+    if (await consentimiento.canRequestAds()) {
+      await MobileAds.instance.initialize();
+    }
+  }
+
+  consentimiento.requestConsentInfoUpdate(
+    ConsentRequestParameters(),
+    () async {
+      try {
+        await ConsentForm.loadAndShowConsentFormIfRequired((FormError? _) {});
+      } catch (_) {/* sin formulario se sigue sin anuncios personalizados */}
+      await iniciar();
+    },
+    (FormError error) async {
+      await iniciar();
+    },
+  );
+}
 
 class SimulacroApp extends StatelessWidget {
   const SimulacroApp({super.key});
@@ -168,22 +204,50 @@ class _SimulacroViewState extends State<SimulacroView>
     }
   }
 
-  /// Anuncio con recompensa para recuperar 1 energía.
-  /// Mientras AdMob no esté configurado (falta registrar la app y su unidad),
-  /// se responde que no hubo anuncio y la app ofrece la práctica libre.
+  bool _anuncioEnCurso = false;
+
+  /// Anuncio con recompensa (AdMob) para recuperar 1 energía.
+  /// Al terminar se responde a la página con Saber11AlTerminarAnuncio(true) y
+  /// el estudiante suma la energía; si no se completa o no hay anuncio, false
+  /// y la app le ofrece practicar sin puntos.
   Future<void> _anuncioRecompensa() async {
-    // TODO(admob): cuando exista App ID y unidad de anuncio recompensado,
-    // cargar RewardedAd con google_mobile_ads y llamar a _responderAnuncio(true)
-    // dentro de onUserEarnedReward.
-    await _responderAnuncio(false);
-    if (mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Los anuncios todavía no están disponibles.'),
-          behavior: SnackBarBehavior.floating,
-        ),
-      );
-    }
+    if (_anuncioEnCurso) return;
+    _anuncioEnCurso = true;
+    await RewardedAd.load(
+      adUnitId: kUnidadRecompensada,
+      request: const AdRequest(nonPersonalizedAds: true),
+      rewardedAdLoadCallback: RewardedAdLoadCallback(
+        onAdLoaded: (RewardedAd anuncio) {
+          _anuncioEnCurso = false;
+          var premio = false;
+          anuncio.fullScreenContentCallback = FullScreenContentCallback(
+            onAdDismissedFullScreenContent: (RewardedAd a) {
+              a.dispose();
+              _responderAnuncio(premio);
+            },
+            onAdFailedToShowFullScreenContent: (RewardedAd a, AdError e) {
+              a.dispose();
+              _responderAnuncio(false);
+            },
+          );
+          anuncio.show(onUserEarnedReward: (AdWithoutView _, RewardItem r) {
+            premio = true;
+          });
+        },
+        onAdFailedToLoad: (LoadAdError error) {
+          _anuncioEnCurso = false;
+          _responderAnuncio(false);
+          if (mounted) {
+            ScaffoldMessenger.of(context).showSnackBar(
+              const SnackBar(
+                content: Text('No hay anuncios disponibles en este momento.'),
+                behavior: SnackBarBehavior.floating,
+              ),
+            );
+          }
+        },
+      ),
+    );
   }
 
   Future<void> _responderAnuncio(bool visto) async {

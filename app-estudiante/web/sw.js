@@ -3,7 +3,7 @@
    scripts y el banco de preguntas, que ya viaja dentro de banco-seed.js) y va
    guardando las figuras a medida que se piden. No toca nada de otros dominios
    (anuncios, Supabase, Google): esas peticiones pasan directo a la red. */
-const VERSION = "1.26.0";
+const VERSION = "1.27.0";
 const CACHE = "saber11-" + VERSION;
 const CACHE_IMG = "saber11-img";
 const MAX_IMG = 400;
@@ -12,14 +12,14 @@ const SHELL = [
   "/",
   "/index.html",
   "/estilos.css?v=1.26.0",
-  "/banco-seed.js?v=1.31.0",
-  "/taxonomia.js?v=1.31.0",
-  "/config-nube.js?v=1.31.0",
-  "/cuenta.js?v=1.31.0",
-  "/config-anuncios.js?v=1.31.0",
-  "/anuncios.js?v=1.31.0",
-  "/energia.js?v=1.31.0",
-  "/app.js?v=1.31.0",
+  "/banco-seed.js?v=1.32.0",
+  "/taxonomia.js?v=1.32.0",
+  "/config-nube.js?v=1.32.0",
+  "/cuenta.js?v=1.32.0",
+  "/config-anuncios.js?v=1.32.0",
+  "/anuncios.js?v=1.32.0",
+  "/energia.js?v=1.32.0",
+  "/app.js?v=1.32.0",
   "/manifest.json",
   "/imagenes/icono-192.png",
   "/imagenes/icono-512.png"

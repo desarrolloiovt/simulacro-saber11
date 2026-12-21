@@ -1,30 +1,18 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
-import 'package:flutter/material.dart';
+// Pruebas de la app. La parte de interfaz es un WebView con el banco dentro;
+// lo que se puede probar sin emulador es la lógica de versiones.
 import 'package:flutter_test/flutter_test.dart';
-
 import 'package:saber11_simulacro/main.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  test('esMasNueva compara versiones 1.2.3', () {
+    expect(esMasNueva('1.27.0', '1.26.0'), isTrue);
+    expect(esMasNueva('1.10.0', '1.9.0'), isTrue);
+    expect(esMasNueva('1.26.0', '1.27.0'), isFalse);
+    expect(esMasNueva('1.27.0', '1.27.0'), isFalse);
+    expect(esMasNueva('2.0.0', '1.99.99'), isTrue);
+  });
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
-
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
-
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+  test('la versión de la app coincide con el formato esperado', () {
+    expect(RegExp(r'^\d+\.\d+\.\d+$').hasMatch(kVersion), isTrue);
   });
 }

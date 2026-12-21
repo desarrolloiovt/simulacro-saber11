@@ -27,7 +27,7 @@ No es un servicio oficial del ICFES ni de ninguna institución educativa.
 |---|---|
 | `app-estudiante/` | App web del estudiante (HTML + JS sin framework): `web/` con el cliente, `generar-contenido.py` que produce las 70 páginas públicas de `/contenido/`, `herramientas/capturas-play.mjs` que captura las pantallas de tienda, `sincronizar-apk.sh` que copia la web dentro del APK y `servidor-https.py` para probar el acceso con Google en local |
 | `app-docente/` | App del docente para cargar y revisar el banco (JavaScript estático + `servidor.py`), con `datos/banco.json`, `supabase/` (esquema y migraciones) y las figuras |
-| `app-android/` | Proyecto Flutter que empaqueta la web como app Android (`lib/main.dart` con el canal `AppSaber11`, comprobación de versión y firma de release) |
+| `app-android/` | Proyecto Flutter que empaqueta la web como app Android (`lib/main.dart` con el canal `AppSaber11`, anuncio recompensado de AdMob, consentimiento UMP, comprobación de versión y firma de release) |
 | `tienda/` | Material de Google Play: ficha, textos, iconos, gráfica y capturas reales 412×915 |
 | `explicaciones-icfes/` | Lotes de justificaciones y distractores de las preguntas de cuadernillos ICFES y su validación |
 
@@ -62,7 +62,13 @@ confirma la instalación.
 
 https://banco-saber11.web.app/privacidad.html · No hay analítica ni rastreadores. Los puntos se
 guardan en el dispositivo; con cuenta de Google solo se usan nombre y correo para identificar al
-estudiante. Los anuncios existen únicamente en la versión web.
+estudiante.
+
+**Publicidad:** desde la versión 1.27.0 la app Android incluye un único anuncio **con recompensa**
+de AdMob: solo se muestra si el estudiante se queda sin energías y pulsa «Ver un anuncio y
+recuperar 1 ⚡». Los anuncios se piden **no personalizados** (la app la usan menores) y hay
+consentimiento UMP de Google antes de cargarlos. La versión web usa AdSense, pendiente de
+aprobación.
 
 ## Actualizaciones
 

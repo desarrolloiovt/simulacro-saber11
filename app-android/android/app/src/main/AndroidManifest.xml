@@ -28,6 +28,10 @@
         </activity>
         <!-- Don't delete the meta-data below.
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <!-- AdMob: identificador de la app «Simulacro Saber 11» -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-6530488241169693~3696995289" />
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />
