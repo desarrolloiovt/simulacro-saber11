@@ -8,8 +8,8 @@ Todo lo que hay que pegar en Play Console cuando la cuenta de desarrollador est�
 |---|---|
 | Nombre (máx. 30) | `Simulacro Saber 11` |
 | Nombre del paquete | `com.bancosaber11.simulacro` |
-| Versión a subir | `1.27.0` (versionCode 47) |
-| Archivo | `apk/Simulacro-Saber11-1.27.0.aab` (99 091 310 B, firmado en release, con AdMob) |
+| Versión a subir | `1.28.0` (versionCode 48) |
+| Archivo | `apk/Simulacro-Saber11-1.28.0.aab` (firmado en release, con AdMob y banco desde Supabase) |
 | Categoría | Educación |
 | Tipo | Aplicación (gratis) |
 | Correo de contacto | correo-de-contacto@ejemplo.com |
@@ -152,7 +152,7 @@ estén listas, *Crear app* se desbloquea: subir el AAB y pegar esta ficha.
 
 ## Notas técnicas antes de subir
 
-- **Firma:** el AAB `apk/Simulacro-Saber11-1.27.0.aab` ya va firmado con la *release key* de
+- **Firma:** el AAB `apk/Simulacro-Saber11-1.28.0.aab` ya va firmado con la *release key* de
   `apk/llaves/banco-saber11-release.jks` (SHA-1 `52:09:4C:26:…`). Activar **Play App Signing** al
   subir: Google guarda la clave de firma y la de subida queda solo en `apk/llaves/`. Si se pierde
   el keystore sin Play App Signing, la app no se puede volver a actualizar.

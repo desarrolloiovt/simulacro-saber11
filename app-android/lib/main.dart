@@ -17,7 +17,7 @@ import 'package:webview_flutter/webview_flutter.dart';
 /// está hecha para usarse sin conexión.
 
 /// Versión de ESTA compilación. Tiene que coincidir con `version:` del pubspec.
-const String kVersion = '1.27.0';
+const String kVersion = '1.28.0';
 
 /// Dónde se publican las versiones (repositorio público de GitHub).
 const String kRepo = 'desarrolloiovt/simulacro-saber11';

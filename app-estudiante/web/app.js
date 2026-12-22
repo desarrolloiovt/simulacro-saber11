@@ -14,7 +14,7 @@
   var CLAVE_GRADO = "simulacro.grado";
   var CLAVE_REPORTES = "simulacro.reportes.";
   var CORREO_REPORTES = "desarrolloiovt@gmail.com";
-  var VERSION_APP = "1.27.0";
+  var VERSION_APP = "1.28.0";
   var MOTIVOS_REPORTE = [
     "La respuesta correcta no parece serlo",
     "El enunciado no se entiende o le falta información",

@@ -21,6 +21,20 @@ cuenta; la práctica libre (sin puntos) siempre está disponible.
 
 No es un servicio oficial del ICFES ni de ninguna institución educativa.
 
+## De dónde salen las preguntas
+
+El banco puede vivir en **Supabase** y actualizarse sin publicar otra versión de la app:
+
+1. `app-docente/supabase/migracion-banco-publico.sql` crea la tabla `banco_publicado`
+   (lectura pública para `anon`, escritura solo con sesión) y abre la lectura de
+   `situaciones`, `preguntas` y `taxonomia`.
+2. `app-estudiante/herramientas/publicar-banco.py` sube `datos/banco.json` a esa tabla
+   (`SUPABASE_URL` y `SUPABASE_KEY` en el entorno).
+3. Al abrir, `app-estudiante/web/banco-carga.js` prueba en este orden: banco publicado en
+   Supabase → copia descargada antes en el teléfono → banco semilla incluido en la app
+   (`banco-seed.js`). Si llega uno más nuevo, lo guarda y recarga. Sin internet no se nota:
+   sigue con lo local.
+
 ## Estructura del repositorio
 
 | Carpeta | Qué es |
